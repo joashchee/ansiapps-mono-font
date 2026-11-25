@@ -9,6 +9,7 @@
     "build": "node tools/build.mjs",
     "check": "node tools/check.mjs",
     "test": "node --test test/",
-    "specimen": "node tools/specimen.mjs"
+    "specimen": "node tools/specimen.mjs",
+    "portrait": "node tools/portrait/analyse.mjs"
   }
 }

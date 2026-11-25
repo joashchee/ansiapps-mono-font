@@ -1,0 +1,58 @@
+name ada: a man in a flat cap and square glasses, pale skin, a faint smile
+skin EDC6A8
+hair 5A4630
+cloth 7A6A9E
+bg 6A8F5A
+lip B8606A
+........ ........ ........ ........
+~3
+........ ........ ....wwww wwwwwwww
+........ ......ww vvvvvvvv vvvvvvvv
+........ .....wvv vuuuuuuu uuuuuuuu
+........ ....wvvv vvuuuuuu uuuuuuuu
+........ ...wvvvv vvvvvvvv vvvvvvvv
+~4
+........ ...wvvvv vvvvvvvv vvvvvvvv
+........ ..wwwwww wwwwwwww wwwwwwww
+........ ..wvvvvv vvvvvvvv vvvvvvvv
+........ ..jjjjjj jjjjjjjj jjjjjjjj
+........ ....jiii bbbbbbbb bbbbbbbb
+........ ....kibb bbbbbbbb bbbbbbbb
+........ ....bbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb xxxxxxxx xxbbbbbb
+........ ..bbbbbb xbaaaaaa bxbbbbbb
+........ ..bbbbbb xbbxbbxb bxbbbbbb
+........ ..bbbbbb xbbxxbbb bxbbbbbb
+........ ..bbbbbb xbbbbbbb bxbbbbbb
+........ ..bbbbbb xxxxxxxx xxbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ cbbbbaaa bbbbbbbb bbbbbbbc
+~2
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+........ .bbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ ..bbbbbb bbbbbbbb bbbbbbcc
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~3
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+~2
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ ......bb bbbbbbbb bbqqqqqq
+........ ......bb bbbbbbbb bbbbbbbb
+........ ........ ..bbbbbb bbbbbbbb
+........ ........ ...bbbbb bbbbbbbb
+........ ........ ....bbbb bbbbbbbb
+........ ........ .....ccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ cccccccc
+........ ........ ........ dddddddd
+........ ......vv vvvvvvvv vvdddddd
+........ ....vvvv vvvvvvvv vvvddddd
+........ ..vvvvvv vvvvvvvv vvvvdddd
+........ .vvvvvvv vvvvvvvv vvvvvddd
+........ vvvvvvvv vvvvvvvv vvvvvvvv

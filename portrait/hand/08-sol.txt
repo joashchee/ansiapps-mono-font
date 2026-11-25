@@ -1,0 +1,51 @@
+name sol: a woman, a big round mass of curly brown hair, warm brown skin, a broad smile
+skin 8A5A3C
+hair 4A2A1C
+cloth E0D8C8
+bg 56706B
+lip B04A50
+........ ........ ...kkkkk kkkkkkkk
+........ ....kkki jiiiiiii iiiiiiii
+........ ..kkkiih hhiiiiii iiiiiiii
+........ .kiiihhh iiiiiiii iiiiiiii
+........ .kiiiiii hhiiiiii iiiiiiii
+........ kiiiiiii iiiiiiii iiiiiiii
+~9
+........ kiiiiiii iiiiiiii iiiiiiii
+........ kiiiiiij jjjjjjjj jjjjjjjj
+........ kiiiiiij bbbbbbbb bbbbbbbb
+........ kiiiiiib bbbbbbbb bbbbbbbb
+........ kiiiiiib aaaaaaaa bbbbbbbb
+........ kiiiiiib abkkkkkb bbbbbbbb
+........ kiiiiiib aaaaaaaa bbbbbbbb
+........ kiiiiiib bxxxxxxb bbbbbbbb
+........ kiiiiiib bbbxxbbb bbbbbbbb
+........ kiiiiiib bbbxxbbb bbbbbbbb
+........ kiiiiiib bbbbbbbb bbbbbbbb
+........ kiiiiiib bbbbbbbb bbbbbbbb
+........ kiiiiiib bbbbbbbb bbbbbbbc
+~5
+........ kiiiiiib bbbbaaaa bbbbbbbc
+~3
+........ kiiiiiib bbbbbbbb bbbbbbbc
+~1
+........ kiiiiiii bbbbbbbb bbbbbbcc
+........ kiiiiiii bbbbbbbb bbbbbbbb
+~3
+........ kiiiiiii ibbbbbbb bbbbbbbb
+~4
+........ kiiiiiii iibbbbbb bqbbbbbb
+........ kiiiiiii iibbbbbb qqbbbbbb
+........ kiiiiiii iibbbbbb bqqqqqqq
+........ kiiiiiii iiibbbbb bzzzzzzz
+........ kiiiiiii iiiibbbb bbqqqqqq
+........ kiiiiiii iiiiibbb bbbbbbbb
+........ kiiiiiii iiiiiicc cccccccc
+........ kiiiiiii iiiiiiic cccccccc
+........ kiiiiiii iiiiiiii dddddddd
+........ kiiiiiii iiiiiiii dddddddd
+........ kiiiiiii iiiivvvv vvdddddd
+........ kiiiiiii iivvvvvv vvvddddd
+........ kiiiiiii vvvvvvvv vvvvdddd
+........ kiiiivvv vvvvvvvv vvvvvddd
+........ kiivvvvv vvvvvvvv vvvvvvvv

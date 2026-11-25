@@ -1,0 +1,59 @@
+name bo: a bald man, deep brown skin, a moustache, a scar across the right cheek (those rows are drawn on both halves)
+skin 6B4430
+hair 1B1414
+cloth 3E6A5A
+bg 7A5A4F
+lip 8A4A44
+........ ........ ........ ........
+~3
+........ ........ ....bbbb bbbbbbbb
+........ ......bb aaaabbbb bbbbbbbb
+........ ....bbaa aaaaaabb bbbbbbbb
+........ ...bbaaa aaaaaaab bbbbbbbb
+........ ..bbbaaa aaaaaabb bbbbbbbb
+........ ..bbbbba aaaabbbb bbbbbbbb
+~4
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~4
+........ ..bbbbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb abkkkkkb bbbbbbbb
+........ ..bbbbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb bxxxxxxb bbbbbbbb
+........ ..bbbbbb bbbxxbbb bbbbbbbb
+........ ..bbbbbb bbbxxbbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb | cccccccc ccccclcc cccccc.. ........
+........ ..bbbbbb bbbbbbbb bbbbbbbb | cccccccc cccccclc cccccc.. ........
+........ cbbbbbbb bbbbbbbb bbbbbbbc | dccccccc cccccccl cccccccd ........
+........ cbbbbaaa bbbbbbbb bbbbbbbc | dccccccc cccccccc lccccccd ........
+........ cbbbbaaa bbbbbbbb bbbbbbbc | dccccccc cccccccc clcccccd ........
+........ cbbbbaaa bbbbbbbb bbbbbbbc | dccccccc cccccccc cclccccd ........
+........ cbbbbbbb bbbbbbbb bbbbbbbc | dccccccc cccccccc ccclcccd ........
+........ cbbbbbbb bbbbbbbb bbbbbbbc | dccccccc cccccccc cccclccd ........
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+~1
+........ .bbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ ..bbbbbb bbbbbbbb bbbbbbcc
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbiiiiii
+........ ....bbbb bbbbbbbb biiiiiii
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ ......bb bbbbbbbb bbqqqqqq
+........ ......bb bbbbbbbb bbbbbbbb
+........ ........ ..bbbbbb bbbbbbbb
+........ ........ ...bbbbb bbbbbbbb
+........ ........ ....bbbb bbbbbbbb
+........ ........ .....ccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ cccccccc
+........ ........ ........ dddddddd
+........ ......vv vvvvvvvv vvdddddd
+........ ....vvvv vvvvvvvv vvvddddd
+........ ..vvvvvv vvvvvvvv vvvvdddd
+........ .vvvvvvv vvvvvvvv vvvvvddd
+........ vvvvvvvv vvvvvvvv vvvvvvvv

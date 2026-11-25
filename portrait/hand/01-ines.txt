@@ -1,0 +1,47 @@
+name ines: a woman, long dark hair with a fringe, light skin, a small smile
+skin F3CFB3
+hair 2A1B1F
+cloth 4F7CA8
+bg 3A4668
+lip C4606A
+........ ........ ........ ........
+~3
+........ ........ ...kkkkk kkkkkkkk
+........ ....kkkk iiiiiiii iiiiiiii
+........ ..kkiiii iiihhhhh iiiiiiii
+........ .kiiiiii iihhhhii iiiiiiii
+........ .kiiiiii iiihhiii iiiiiiii
+........ kiiiiiii iiiiiiii iiiiiiii
+~6
+........ kiiiiiii iiiiiiii iiiiiiii
+........ kiiiiiij jjjjjjjj jjjjjjjj
+........ kiiiiiib aaaaaaaa bbbbbbbb
+........ kiiiiiib akkkkkkb bbbbbbbb
+........ kiiiiiib aaaaaaaa bbbbbbbb
+........ kiiiiiib bxxxxxxb bbbbbbbb
+........ kiiiiiib bbbxxbbb bbbbbbbb
+........ kiiiiiib bbbxxbbb bbbbbbbb
+........ kiiiiiib bbbbbbbb bbbbbbbb
+........ kiiiiiib bbbbbbbb bbbbbbbb
+........ kiiiiiib bbbbbbbb bbbbbbbc
+~10
+........ kiiiiiib bbbbbbbb bbbbbbcc
+........ kiiiiiib bbbbbbbb bbbbbbbb
+~4
+........ kiiiiiii bbbbbbbb bbbbbbbb
+~5
+........ kiiiiiii bbbbbbbb bqbbbbbb
+........ kiiiiiii ibbbbbbb bbqqqqqq
+........ kiiiiiii iibbbbbb bbbbbbbb
+........ kiiiiiii iiibbbbb bbbbbbbb
+........ kiiiiiii iiiibbbb bbbbbbbb
+........ kiiiiiii iiiiibbb bbbbbbbb
+........ kiiiiiii iiiiiicc cccccccc
+........ kiiiiiii iiiiiiic cccccccc
+........ kiiiiiii iiiiiiii dddddddd
+........ kiiiiiii iiiiiiii dddddddd
+........ kiiiiiii iiiivvvv vvdddddd
+........ kiiiiiii iivvvvvv vvvddddd
+........ kiiiiiii vvvvvvvv vvvvdddd
+........ kiiiivvv vvvvvvvv vvvvvddd
+........ kiivvvvv vvvvvvvv vvvvvvvv

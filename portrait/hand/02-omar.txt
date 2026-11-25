@@ -1,0 +1,59 @@
+name omar: a man, short black hair, brown skin, full beard, neutral
+skin 9A5E3C
+hair 141414
+cloth 6B6B6B
+bg 56706B
+lip B05A50
+........ ........ ........ ........
+~3
+........ ........ ....kkkk kkkkkkkk
+........ ......kk iiiiiiii iiiiiiii
+........ .....kii iihhhhii iiiiiiii
+........ ....kiii iiihhiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+~5
+........ ...kiiii iiiiiiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+........ ...kiijj jjjjjjjj jjjjjjjj
+........ ....kiii bbbbbbbb bbbbbbbb
+........ ....kibb bbbbbbbb bbbbbbbb
+........ ....bbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb abkkkkkb bbbbbbbb
+........ ..bbbbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb bxxxxxxb bbbbbbbb
+........ ..bbbbbb bbbxxbbb bbbbbbbb
+........ ..bbbbbb bbbxxbbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ cbbbbaaa bbbbbbbb bbbbbbbc
+~3
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+........ .bbbbbbb bbbbbbbb bbbbbbbc
+~1
+........ ..bbbbbb bbbbbbbb bbbbbbcc
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...biiii iiibbbbb bbbbbbbb
+~2
+........ ...biiii iiiiiibb bbbbbbbb
+........ ...biiii iiiiiiii iiiiiiii
+........ ....iiii iiiiiiii iiiiiiii
+........ ....iiii iiiiiiii iiiiiiii
+........ ....iiii iiiiiiii iiiiiiii
+........ ......ii iiiiiiii iiqqqqqq
+........ ......ii iiiiiiii iiiiiiii
+........ ........ iiiiiiii iiiiiiii
+........ ........ ..iiiiii iiiiiiii
+........ ........ ...iiiii iiiiiiii
+........ ........ ....iiii iiiiiiii
+........ ........ .....jjj jjjjjjjj
+........ ........ ......jj jjjjjjjj
+........ ........ ........ jjjjjjjj
+........ ........ ........ dddddddd
+........ ......vv vvvvvvvv vvdddddd
+........ ....vvvv vvvvvvvv vvvddddd
+........ ..vvvvvv vvvvvvvv vvvvdddd
+........ .vvvvvvv vvvvvvvv vvvvvddd
+........ vvvvvvvv vvvvvvvv vvvvvvvv

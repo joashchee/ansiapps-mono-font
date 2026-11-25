@@ -1,0 +1,73 @@
+== portrait gap analysis ==
+INFO corpus: 120 original stylised 64 x 64 true-colour portraits (tools/portrait/corpus.mjs, seeds 1-120), 3840 cells; synthetic, so the contours are the ones the generator draws
+INFO existing glyphs used: 1631 (text, symbols, blocks, shades, quadrants, sextants, octants, braille, box drawing); pictorial subset: 735
+INFO tolerance: a cell is within tolerance at an RMS colour error of 20 (of 255) per channel
+INFO cells within tolerance, all existing glyphs: 2705 of 3840 (70.4%); mean RMS 15.5, worst 81.4
+INFO cells within tolerance, pictorial glyphs only: 2702 of 3840 (70.4%); mean RMS 15.5
+INFO cells matched exactly (RMS under 0.5): 579 (15.1%), mostly flat backdrop and skin cells
+INFO at tolerance 12: 1810 of 3840 cells within (47.1%)
+INFO at tolerance 30: 3334 of 3840 cells within (86.8%)
+INFO cells over tolerance: 1135 (29.6%): shape gaps 822 (two colours would do; the set lacks the mask), colour gaps 313 (three or more colours in the cell)
+== by cell (row, column: slot) ==
+INFO row 0: hair 97.5% (1)  hair 83.3% (13)  hair 63.3% (18)  hair 81.7% (12)  hair 80.8% (13)  hair 71.7% (15)  hair 80.8% (12)  hair 95.0% (2)
+INFO row 1: side 90.8% (6)  cheek 29.2% (29)  eye 10.0% (43)  bridge 71.7% (18)  bridge 64.2% (21)  eye 18.3% (35)  cheek 48.3% (23)  side 90.8% (8)
+INFO row 2: side 94.2% (5)  cheek 46.7% (22)  cheek 73.3% (15)  nose 81.7% (15)  nose 45.8% (20)  cheek 85.0% (14)  cheek 75.8% (16)  side 93.3% (4)
+INFO row 3: neck 96.7% (9)  jaw 90.8% (10)  jaw 51.7% (22)  mouth 47.5% (22)  mouth 45.0% (23)  jaw 55.0% (21)  jaw 95.8% (5)  neck 98.3% (6)
+== gain ranking of the shape gaps (masks that remove the most cells over tolerance, greedy, each row after the ones above) ==
+INFO upper bound for any two-colour glyph set, however large: 3527 of 3840 cells within tolerance (91.8%); the rest need three or more colours in one cell
+INFO gain curve over the shape gaps of the first 80 portraits (548 cells; the masks were chosen on these, so this is the optimistic one): 10 masks fix 91 (16.6%); 25 masks fix 169 (30.8%); 50 masks fix 254 (46.4%); 100 masks fix 365 (66.6%); 200 masks fix 465 (84.9%); all 279 masks that help fix 493 (90.0%)
+INFO held-out: the same masks on the 274 shape-gap cells of the other 40 portraits (not seen when choosing): 10 masks fix 41 (15.0%); 25 masks fix 57 (20.8%); 50 masks fix 96 (35.0%); 100 masks fix 133 (48.5%); 200 masks fix 169 (61.7%); all 279: 176 (64.2%)
+INFO 287 candidate masks from 548 shape-gap cells; the first 279 masks fix 493 of 548 training shape-gap cells (90.0%)
+INFO #1: fixes 14 cells (cumulative 14, 2.6%); coverage 38%, centroid x 3.5 y 4.2, axis 90 degrees, elongation 2.2; slots hair 14
+INFO #2: fixes 14 cells (cumulative 28, 5.1%); coverage 84%, centroid x 3.3 y 7.2, axis 97 degrees, elongation 2; slots nose 14
+INFO #3: fixes 12 cells (cumulative 40, 7.3%); coverage 50%, centroid x 3.8 y 11.4, axis 126 degrees, elongation 1.3; slots hair 12
+INFO #4: fixes 10 cells (cumulative 50, 9.1%); coverage 53%, centroid x 3.2 y 11.2, axis 60 degrees, elongation 1.3; slots hair 10
+INFO #5: fixes 7 cells (cumulative 57, 10.4%); coverage 52%, centroid x 5 y 5.7, axis 81 degrees, elongation 2.5; slots cheek 7
+INFO #6: fixes 7 cells (cumulative 64, 11.7%); coverage 34%, centroid x 4.7 y 11.9, axis 118 degrees, elongation 1.6; slots hair 6, cheek 1
+INFO #7: fixes 7 cells (cumulative 71, 13.0%); coverage 35%, centroid x 5.3 y 4.2, axis 79 degrees, elongation 2.3; slots cheek 7
+INFO #8: fixes 7 cells (cumulative 78, 14.2%); coverage 42%, centroid x 3 y 11.9, axis 45 degrees, elongation 1.4; slots hair 7
+INFO #9: fixes 7 cells (cumulative 85, 15.5%); coverage 49%, centroid x 4.4 y 10.9, axis 114 degrees, elongation 1.9; slots cheek 7
+INFO #10: fixes 6 cells (cumulative 91, 16.6%); coverage 91%, centroid x 3.5 y 7.5, axis 90 degrees, elongation 2.1; slots eye 6
+INFO #11: fixes 6 cells (cumulative 97, 17.7%); coverage 81%, centroid x 4.1 y 6.6, axis 81 degrees, elongation 2.1; slots cheek 6
+INFO #12: fixes 6 cells (cumulative 103, 18.8%); coverage 30%, centroid x 2.2 y 2.8, axis 123 degrees, elongation 2; slots jaw 6
+INFO #13: fixes 6 cells (cumulative 109, 19.9%); coverage 6%, centroid x 6.6 y 1.6, axis 81 degrees, elongation 3; slots side 4, cheek 2
+INFO #14: fixes 6 cells (cumulative 115, 21.0%); coverage 88%, centroid x 3.4 y 6.6, axis 93 degrees, elongation 1.8; slots nose 6
+INFO #15: fixes 6 cells (cumulative 121, 22.1%); coverage 78%, centroid x 3.6 y 6.7, axis 92 degrees, elongation 1.8; slots nose 6
+INFO #16: fixes 5 cells (cumulative 126, 23.0%); coverage 86%, centroid x 3.5 y 7.9, axis 90 degrees, elongation 2; slots eye 5
+INFO #17: fixes 5 cells (cumulative 131, 23.9%); coverage 49%, centroid x 1.7 y 6.1, axis 99 degrees, elongation 3.6; slots cheek 5
+INFO #18: fixes 5 cells (cumulative 136, 24.8%); coverage 72%, centroid x 3.5 y 9.3, axis 89 degrees, elongation 1.6; slots eye 5
+INFO #19: fixes 5 cells (cumulative 141, 25.7%); coverage 70%, centroid x 3.4 y 9.8, axis 86 degrees, elongation 1.5; slots bridge 5
+INFO #20: fixes 5 cells (cumulative 146, 26.6%); coverage 70%, centroid x 3.5 y 9.6, axis 85 degrees, elongation 1.4; slots bridge 5
+INFO #21: fixes 5 cells (cumulative 151, 27.6%); coverage 12%, centroid x 5.7 y 13.7, axis 135 degrees, elongation 1.7; slots hair 3, cheek 2
+INFO #22: fixes 5 cells (cumulative 156, 28.5%); coverage 55%, centroid x 4.2 y 5.4, axis 99 degrees, elongation 1.6; slots jaw 5
+INFO #23: fixes 5 cells (cumulative 161, 29.4%); coverage 78%, centroid x 3.7 y 6.7, axis 88 degrees, elongation 1.7; slots nose 5
+INFO #24: fixes 4 cells (cumulative 165, 30.1%); coverage 85%, centroid x 3.6 y 7.7, axis 90 degrees, elongation 2.1; slots eye 4
+INFO #25: fixes 4 cells (cumulative 169, 30.8%); coverage 34%, centroid x 5.4 y 10.6, axis 105 degrees, elongation 3.2; slots cheek 4
+INFO #26: fixes 4 cells (cumulative 173, 31.6%); coverage 59%, centroid x 2.7 y 10.1, axis 71 degrees, elongation 2.1; slots cheek 4
+INFO #27: fixes 4 cells (cumulative 177, 32.3%); coverage 64%, centroid x 3.5 y 9.5, axis 90 degrees, elongation 1.7; slots eye 4
+INFO #28: fixes 4 cells (cumulative 181, 33.0%); coverage 93%, centroid x 3.5 y 7.8, axis 89 degrees, elongation 1.9; slots bridge 4
+INFO #29: fixes 4 cells (cumulative 185, 33.8%); coverage 91%, centroid x 3.4 y 6.8, axis 94 degrees, elongation 1.9; slots nose 3, cheek 1
+INFO #30: fixes 4 cells (cumulative 189, 34.5%); coverage 27%, centroid x 4.4 y 12, axis 100 degrees, elongation 2.2; slots jaw 4
+INFO #31: fixes 4 cells (cumulative 193, 35.2%); coverage 16%, centroid x 6.5 y 10.1, axis 93 degrees, elongation 5.4; slots cheek 2, hair 2
+INFO #32: fixes 4 cells (cumulative 197, 35.9%); coverage 63%, centroid x 3.1 y 5.5, axis 77 degrees, elongation 1.4; slots jaw 3, mouth 1
+INFO #33: fixes 4 cells (cumulative 201, 36.7%); coverage 88%, centroid x 3.8 y 6.6, axis 83 degrees, elongation 2; slots cheek 2, hair 2
+INFO #34: fixes 4 cells (cumulative 205, 37.4%); coverage 10%, centroid x 0.8 y 1.8, axis 101 degrees, elongation 1.9; slots side 4
+INFO #35: fixes 4 cells (cumulative 209, 38.1%); coverage 97%, centroid x 3.6 y 7.3, axis 87 degrees, elongation 2; slots side 2, cheek 1, hair 1
+INFO #36: fixes 3 cells (cumulative 212, 38.7%); coverage 61%, centroid x 4.3 y 5.1, axis 71 degrees, elongation 2.1; slots cheek 3
+INFO #37: fixes 3 cells (cumulative 215, 39.2%); coverage 38%, centroid x 1.3 y 5.5, axis 99 degrees, elongation 4.1; slots cheek 3
+INFO #38: fixes 3 cells (cumulative 218, 39.8%); coverage 55%, centroid x 3.5 y 4.1, axis 98 degrees, elongation 1.1; slots cheek 3
+INFO #39: fixes 3 cells (cumulative 221, 40.3%); coverage 83%, centroid x 3.5 y 7.9, axis 89 degrees, elongation 2; slots eye 3
+INFO #40: fixes 3 cells (cumulative 224, 40.9%); coverage 44%, centroid x 5.5 y 8.5, axis 90 degrees, elongation 3.6; slots side 3
+== hand-drawn corpus (portrait/hand: 12 portraits drawn pixel by pixel by Claude, 384 cells) ==
+INFO existing glyphs: 270 of 384 cells within tolerance (70.3%), mean RMS 14.5; any two-colour glyph set at most 359 (93.5%)
+INFO over tolerance: shape gaps 89, colour gaps 25
+INFO by cell, share within tolerance: row 0: 100.0% 66.7% 100.0% 100.0% 100.0% 100.0% 75.0% 100.0% | row 1: 100.0% 25.0% 8.3% 58.3% 58.3% 8.3% 33.3% 100.0% | row 2: 100.0% 33.3% 91.7% 91.7% 100.0% 100.0% 58.3% 100.0% | row 3: 100.0% 33.3% 41.7% 25.0% 25.0% 58.3% 58.3% 100.0%
+INFO the masks chosen on the first 80 generated portraits, on the 89 shape-gap cells of the hand-drawn ones (a different source of contours): 10 masks fix 1 (1.1%); 25 masks fix 1 (1.1%); 50 masks fix 5 (5.6%); 100 masks fix 7 (7.9%); 200 masks fix 8 (9.0%); all 279: 9 (10.1%)
+INFO masks chosen on hand-drawn portraits only, counted on hand-drawn portraits they were not chosen on (4 folds, 89 cells; twelve portraits is thin): 10 masks fix 21 (23.6%); 25 masks fix 23 (25.8%); 50 masks fix 30 (33.7%); 100 masks fix 30 (33.7%)
+== colour gaps (a cell with three or more colours; the fix is a better split across neighbouring cells, or the Text style, not a glyph) ==
+INFO by slot: eye 87 (best two-colour RMS 25), mouth 81 (best two-colour RMS 26), jaw 55 (best two-colour RMS 25), cheek 37 (best two-colour RMS 26), nose 28 (best two-colour RMS 25), hair 14 (best two-colour RMS 23), bridge 8 (best two-colour RMS 25), neck 3 (best two-colour RMS 26)
+== not run ==
+SKIP existing-first rate and edge penalties: they need supplementary glyphs and edge profiles, which do not exist yet
+SKIP the Text style (letters matched perceptually): not fitted here
+SKIP legibility at 1x of any fitted portrait: needs people
+end

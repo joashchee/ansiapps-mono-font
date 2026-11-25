@@ -1,0 +1,59 @@
+name kai: a young man, a swept-up teal crest, medium skin, a wide grin
+skin D2976A
+hair 22A59B
+cloth C9A04A
+bg 4A4A66
+lip B84E50
+........ ........ ........ ....kkkk
+........ ........ ........ ..kkhhhh
+........ ........ ......kk hhiiiiii
+........ ........ ....kkhh iiiiiiii
+........ ........ ...kihhh iiiiiiii
+........ ......kk iiiiiiii iiiiiiii
+........ .....kii iihhhhii iiiiiiii
+........ ....kiii iiihhiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+~4
+........ ...kiiii iiiiiiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+........ ...kiijj jjjjjjjj jjjjjjjj
+........ ....kiii bbbbbbbb bbbbbbbb
+........ ....kibb bbbbbbbb bbbbbbbb
+........ ....bbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb abkkkkkb bbbbbbbb
+........ ..bbbbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb bxxxxxxb bbbbbbbb
+........ ..bbbbbb bbbxxbbb bbbbbbbb
+........ ..bbbbbb bbbxxbbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ cbbbbaaa bbbbbbbb bbbbbbbc
+~3
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+........ .bbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ ..bbbbbb bbbbbbbb bbbbbbcc
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~3
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+~2
+........ ....bbbb bbbbbbbb bqqbbbbb
+........ ......bb bbbbbbbb qqqqqqqq
+........ ......bb bbbbbbbb zzzzzzzz
+........ ........ ..bbbbbb zzzzzzzz
+........ ........ ...bbbbb bqqqqqqq
+........ ........ ....bbbb bbbbbbbb
+........ ........ .....ccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ cccccccc
+........ ........ ........ dddddddd
+........ ......uu uuuuuuuu uudddddd
+........ ....uuuu uuuuuuuu uuuddddd
+........ ..uuuuuu uuuuuuuu uuuudddd
+........ .uuuuuuu uuuuuuuu uuuuuddd
+........ uuuuuuuu uuuuuuuu uuuuuuuu

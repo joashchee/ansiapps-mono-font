@@ -1,0 +1,55 @@
+name zed: a man, untidy black hair, an eyepatch on the right eye with its strap, a green scarf (rows with a bar are drawn on both halves)
+skin C8946A
+hair 1E1A1A
+cloth 3E8E5E
+bg 2B3A55
+lip A8584E
+........ ........ ........ ........
+~3
+........ ........ ....kkkk kkkkkkkk
+........ ......kk iiiiiiii iiiiiiii
+........ .....kii hhhhhhii iiiiiiii
+........ ....kiii iiiihhii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+~5
+........ ...kiiii iiiiiiii iiiiiiii
+........ ..kiiiii iiiiiiii iiiiiiii
+........ ..kiiijj jjjjjjjj jjjjjjjj
+........ ....kiii bbbbbbbb bbbbbbbb
+........ ....kibb bbbbbbbb bbbbbbbb
+........ ....bbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb abkkkkkb bbbbbbbb | cccccccc xxxxxxxx xxxxxxx. ........
+........ ..bbbbbb aaaaaaaa bbbbbbbb | cccccccc cxxxxxxc cccccc.. ........
+........ ..bbbbbb bxxxxxxb bbbbbbbb | cccccccc cxxxxxxc cccccc.. ........
+........ ..bbbbbb bbbxxbbb bbbbbbbb | cccccccc cxxxxxxc cccccc.. ........
+........ ..bbbbbb bbbxxbbb bbbbbbbb | cccccccc cxxxxxxc cccccc.. ........
+........ ..bbbbbb bbbbbbbb bbbbbbbb | cccccccc cxxxxxxc cccccc.. ........
+........ ..bbbbbb bbbbbbbb bbbbbbbb | cccccccc cxxxxxxc cccccc.. ........
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ cbbbbaaa bbbbbbbb bbbbbbbc
+~3
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+........ .bbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ ..bbbbbb bbbbbbbb bbbbbbcc
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~3
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+~3
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ ......bb bbbbbbbb bbbqqqqq
+........ ......bb bbbbbbbb bbbbbbbb
+........ ........ ..bbbbbb bbbbbbbb
+........ ........ ...bbbbb bbbbbbbb
+........ ........ ....bbbb bbbbbbbb
+........ ........ .....ccc cccccccc
+........ ........ ......cc cccccccc
+........ ......uu uuuuuuuu uuuuuuuu
+........ ....uuuu uuuuuuuu uuuuuuuu
+........ ..uuuuuu uuuuuuuu uuuuuuuu
+........ .uuuuuuu uuuuuuuu uuuuuuuu
+........ uuuuuuuu uuuuuuuu uuuuuuuu

@@ -1,0 +1,58 @@
+name mara: a woman, auburn hair swept over the left of the forehead, a gold earring on the right ear, a smile (rows with a bar are drawn on both halves)
+skin C9926A
+hair 7A3A2A
+cloth 3E7E8E
+bg 4A4A66
+lip C05060
+........ ........ ........ ........
+~3
+........ ........ ....kkkk kkkkkkkk
+........ ......kk iiiiiiii iiiiiiii
+........ .....kii iihhhhii iiiiiiii
+........ ....kiii iiihhiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+~5
+........ ...kiiii iiiiiiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+........ ...kiijj jjjjjjjj jjjjjjjj
+........ ....kiii iiiiibbb bbbbbbbb | cccccccc cccccccc jjjk.... ........
+........ ....kiii iiiiiibb bbbbbbbb | cccccccc cccccccc ccjk.... ........
+........ ....bbbb iiiiiaaa aaaaaaaa | cccccccc bbbbbbbb cccc.... ........
+........ ..bbbbbb abkkkkkb bbbbbbbb
+........ ..bbbbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb bxxxxxxb bbbbbbbb
+........ ..bbbbbb bbbxxbbb bbbbbbbb
+........ ..bbbbbb bbbxxbbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ cbbbbaaa bbbbbbbb bbbbbbbc
+~2
+........ cbbbbbbb bbbbbbbb bbbbbbbc | dccccccc cccccccc ccccccce ........
+........ .bbbbbbb bbbbbbbb bbbbbbbc | cccccccc cccccccc cccccece ........
+........ .bbbbbbb bbbbbbbb bbbbbbbc | cccccccc cccccccc cccccc.e ........
+........ ..bbbbbb bbbbbbbb bbbbbbbc
+........ ..bbbbbb bbbbbbbb bbbbbbcc
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~3
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+~2
+........ ....bbbb bbbbbbbb bqbbbbbb
+........ ......bb bbbbbbbb bbqqqqqq
+........ ......bb bbbbbbbb bbbbbbbb
+........ ........ ..bbbbbb bbbbbbbb
+........ ........ ...bbbbb bbbbbbbb
+........ ........ ....bbbb bbbbbbbb
+........ ........ .....ccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ cccccccc
+........ ........ ........ dddddddd
+........ ......vv vvvvvvvv vvdddddd
+........ ....vvvv vvvvvvvv vvvddddd
+........ ..vvvvvv vvvvvvvv vvvvdddd
+........ .vvvvvvv vvvvvvvv vvvvvddd
+........ vvvvvvvv vvvvvvvv vvvvvvvv

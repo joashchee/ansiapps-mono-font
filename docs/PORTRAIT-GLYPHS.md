@@ -1,6 +1,6 @@
 # Portrait glyphs: a supplementary set for an ASCII portrait maker
 
-**Status: planned and approved (2026-11-25); nothing drawn.** The Plane 15
+**Status: planned and approved (2026-11-25); nothing drawn. First gap analysis run 2026-11-25 (`docs/PORTRAIT-GAP-ANALYSIS.md`): it does not argue for all of the estimates below.** The Plane 15
 blocks U+F0A00 to U+F10FF, stylised proportions, the colour model and the
 Text style are decided (section 7). Counts are estimates until the gap
 analysis (section 5) replaces them with a ranking.

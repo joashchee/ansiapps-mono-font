@@ -76,11 +76,25 @@ has the principles each item serves.
   (the large ones are 16 x 16 sprites doubled, so chunky; redraw any at true 32 x 32 that read
   badly), the seam picture page, and fixes from looking. Drawn clean-room from the names only.
   Themes, colours, simulation and architecture stay in the game's repo.
-- [ ] [M] Portrait gap analysis: an original true-colour corpus of 64 x 64
-  portraits, the
-  fitter (existing glyphs first) and the gain ranking of what is missing
-  (blocked on Phase 1 approved and the legacy set including octants).
-- [ ] [XL] Portrait supplementary glyphs, about 420-610 in seven families
+- [x] Portrait gap analysis, first run (2026-11-25, `docs/PORTRAIT-GAP-ANALYSIS.md`, `npm run portrait`):
+  a synthetic corpus of 120 original 64 x 64 portraits, the fitter (closed-form colours, existing
+  glyphs first) and the gain ranking with a held-out check. Existing glyphs reach 69.6% of cells
+  within tolerance; 11.5% of cells are colour gaps no glyph fixes (the eyes above all); about 100
+  chosen shapes fix a bit over half of the reachable shape gaps on unseen portraits, about 200 two
+  thirds. The corpus is the generator's, not a person's, so the ranking is provisional.
+- [x] Eyes are ink-only (decided by the maintainer 2026-11-25): a dark lid line and pupil on the
+  skin, no white and no iris colour. The generated corpus follows it.
+- [x] Hand-drawn portrait corpus, first 12 (2026-11-25, `portrait/hand/`, drawn by Claude pixel by
+  pixel) and the second run of the analysis with `portrait/visual-check.png` to look at. Result:
+  the rankings learned on the generated corpus fix only 10% of the hand-drawn shape gaps, so
+  nothing is to be drawn from them; twelve portraits sharing one skeleton are too few to rank.
+- [ ] [M] More hand-drawn portraits, 30 to 40 in all, with varied head shapes, sizes and layouts
+  (not only the plan's proportions), then a third run; only then rank the glyphs to draw.
+- [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
+  portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
+  approved them as the targets. The gap between left and right is what the supplementary glyphs and the
+  eye, nose and mouth design have to close.
+- [ ] [XL] Portrait supplementary glyphs, in seven families (blocked on the larger hand-drawn corpus and its ranking; the first runs do not argue for all 420-610 and their rankings do not transfer)
   (contours, tone, eyes and brows, nose and cheek, mouth and chin, hair and
   ears, accessories), drawn clean-room as layers and emitted as products,
   highest gain first, with `portrait-glyphs.json` (blocked on the gap

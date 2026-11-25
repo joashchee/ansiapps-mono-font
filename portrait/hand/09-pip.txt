@@ -1,0 +1,59 @@
+name pip: a child, short ginger hair, round face, freckles, big eyes, an open mouth
+skin F6D6BC
+hair B5532A
+cloth 4E9E5B
+bg C8B68A
+lip D05A5A
+........ ........ ........ ........
+~3
+........ ........ ....kkkk kkkkkkkk
+........ ......kk iiiiiiii iiiiiiii
+........ .....kii hhhhhhii iiiiiiii
+........ ....kiii iiiihhii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+~5
+........ ...kiiii iiiiiiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+........ ...kiiij iiijjjjj jjjjjjjj
+........ ....kbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ ....bbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb abkkkkkb bbbbbbbb
+........ ..bbbbbb aaaaaaaa bbbbbbbb
+........ ..bbbbbb bxxxxxxb bbbbbbbb
+........ ..bbbbbb bbxxxxbb bbbbbbbb
+........ ..bbbbbb bbxxxxbb bbbbbbbb
+........ ..bbbbbb bbxxxxbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ cbbbbbbb bcbbbbbb bbbbbbbc
+........ cbbbbbcb bbbbbbbb bbbbbbbc
+........ cbbcbbbb bbbbcbbb bbbbbbbc
+........ cbbbbbbc bbbbbbbb bbbbbbbc
+........ cbbbbbbb bbcbbbbb bbbbbbbc
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+........ .bbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ ..bbbbbb bbbbbbbb bbbbbbcc
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~3
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbqqqqqq
+........ ......bb bbbbbbbb bqqqqqqq
+........ ......bb bbbbbbbb bqppppqq
+........ ........ ..bbbbbb bbqqqqqq
+........ ........ ...bbbbb bbbbbbbb
+........ ........ ....bbbb bbbbbbbb
+........ ........ .....ccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ cccccccc
+........ ........ ........ dddddddd
+........ ......uu uuuuuuuu uudddddd
+........ ....uuuu uuuuuuuu uuuddddd
+........ ..uuuuuu uuuuuuuu uuuudddd
+........ .uuuuuuu uuuuuuuu uuuuuddd
+........ uuuuuuuu uuuuuuuu uuuuuuuu

@@ -1,0 +1,51 @@
+name yuki: a girl, black bob with a straight fringe, narrow face, light skin, a small mouth
+skin F5DCC8
+hair 141218
+cloth B8484E
+bg 7A8FB0
+lip D07080
+........ ........ ........ ........
+~3
+........ ........ ...kkkkk kkkkkkkk
+........ ....kkkk iiiiiiii iiiiiiii
+........ ...kiiii iihhhhhh iiiiiiii
+........ ..kiiiii hhhhiiii iiiiiiii
+........ ..kiiiii iiiiiiii iiiiiiii
+~8
+........ ..kiiiii iiiiiiii iiiiiiii
+........ ..kiiiii jjjjjjjj jjjjjjjj
+........ ..kiiiib aaaaaaaa bbbbbbbb
+........ ..kiiiib abkkkkkb bbbbbbbb
+........ ..kiiiib aaaaaaaa bbbbbbbb
+........ ..kiiiib bxxxxxxb bbbbbbbb
+........ ..kiiiib bbbxxbbb bbbbbbbb
+~1
+........ ..kiiiib bbbbbbbb bbbbbbbb
+~1
+........ ..kiiiib bbbbbbbb bbbbbbbc
+~7
+........ ..kiiiii bbbbbbbb bbbbbbbc
+~2
+........ ..kiiiii bbbbbbbb bbbbbbcc
+........ ..kiiiij bbbbbbbb bbbbbbbb
+~2
+........ ...kiiij bbbbbbbb bbbbbbbb
+........ ....kiij bbbbbbbb bbbbbbbb
+........ .....kij bbbbbbbb bbbbbbbb
+........ ......kb bbbbbbbb bbbbbbbb
+........ ......bb bbbbbbbb bbbbbbbb
+~3
+........ ......bb bbbbbbbb bbbbbqqq
+........ ........ bbbbbbbb bbbbbbbb
+........ ........ .bbbbbbb bbbbbbbb
+........ ........ ..bbbbbb bbbbbbbb
+........ ........ ...bbbbb bbbbbbbb
+........ ........ ....cccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ dddddddd
+~1
+........ ......uu uuuuuuuu uudddddd
+........ ....uuuu uuuuuuuu uuuddddd
+........ ..uuuuuu uuuuuuuu uuuudddd
+........ .uuuuuuu uuuuuuuu uuuuuddd
+........ uuuuuuuu uuuuuuuu uuuuuuuu
