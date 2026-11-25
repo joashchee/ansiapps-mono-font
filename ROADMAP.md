@@ -60,13 +60,12 @@ has the principles each item serves.
   drafted (bands of 5, 6 and 5 rows). Left: octants (Unicode 16; blocked on adding its
   character names to `data/`, the generator uses Python's Unicode 13), the rest of the
   eighths, the remaining arrows and technical symbols.
-- [ ] [L] Game glyphs for R36S Rogue in Plane 15 (started 2026-11-25: terrain block (32, approved) and walls block (30, approved) and exits and landmarks block (31, approved), 93 of 325; actors, items, effects, status marks and tiles left), after Phase 1 and the
-  legacy set (unblocked: layout approved; waits on the maintainer's approval of Phase 1
-  so the rest is drawn in the approved style): the 325 single-cell glyph IDs
-  (terrain, walls, landmarks, actors, items, effects, status marks), then
-  the 24 square (16 x 16) and 16 large square (32 x 32) tiles as fragment
-  glyphs under the seam test,
-  each with a single-cell fallback; drawn clean-room from the names only.
+- [ ] [L] Game glyphs for R36S Rogue in Plane 15 (2026-11-25: **all 325 single-cell glyphs
+  drawn**: terrain 32, walls 30 and exits and landmarks 31 are approved; player and humanoids 30,
+  animals and monsters 39, undead, constructs and elementals 29, items 47, effects 51 and status
+  marks 36 (232) are approved). Left: the 24 square (16 x 16) and 16 large
+  square (32 x 32) tiles as fragment glyphs under the seam test, each with a single-cell
+  fallback (block U+F0900), and fixes from looking. Drawn clean-room from the names only.
   Themes, colours, simulation and architecture stay in the game's repo.
 - [ ] [M] Portrait gap analysis: an original true-colour corpus of 64 x 64
   portraits, the

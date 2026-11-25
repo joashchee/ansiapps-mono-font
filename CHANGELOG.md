@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-11-25: Plane 15 single-cell game glyphs finished in draft: player and humanoids (U+F0300), animals and monsters (F0400), undead, constructs and elementals (F0500), items and equipment (F0600), effects and hazards (F0700) and status marks (F0800), 232 glyphs in six `src/glyphs/game-*.glyphs` files, named by game ID. All 325 single-cell IDs exist now; six provenance rows pending. 1545 glyphs, 0 FAIL, 8 tests pass. Tiles (block F0900) are left.
+
 - 2026-11-25: Plane 15 exits and landmarks block U+F0200-F021E drafted (31 of the 325 IDs, `src/glyphs/game-landmarks.glyphs`), pending approval. 1313 glyphs, 0 FAIL.
 
 - 2026-11-25: Plane 15 walls and barriers block U+F0100-F011D drafted (30 of the 325 IDs, `src/glyphs/game-walls.glyphs`), pending approval. 1282 glyphs, 0 FAIL.
