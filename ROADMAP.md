@@ -33,11 +33,10 @@ has the principles each item serves.
 - [ ] [M] Font Browser pages that follow the glyphs: a person looks at Confusables, Text,
   Scales and Colour (drawn, `SKIP` until looked at); the Seams picture page; Game glyphs
   with the Plane 15 item; Portrait with the portrait items. Waits on the maintainer.
-- [ ] [M] Phase 1, drafted (`provenance/LOG.md`, every batch pending the maintainer's
-  approval): ASCII, Latin-1 (96 of 96), Latin Extended-A (115 of 128; `ĳ Ĳ ŀ Ŀ ŉ ſ` and the
+- [ ] [M] Phase 1, drafted and **approved 2026-11-25** (`provenance/LOG.md`, all ten batches): ASCII, Latin-1 (96 of 96), Latin Extended-A (115 of 128; `ĳ Ĳ ŀ Ŀ ŉ ſ` and the
   accented tall letters `ď ĥ ĵ ĺ ľ ť` and `ģ` are not made), Box Drawing 128 of 128, Blocks
   32 of 32, Braille 256 of 256 and 13 Geometric Shapes; the confusables were drawn first.
-  Left: the maintainer's approval of each batch, the missing Latin letters (side marks for
+  Letters were redrawn 6 wide for more space between them (2026-11-25; look at Text and Scales). Left: the missing Latin letters (side marks for
   tall letters), the rest of the geometric shapes the UI uses, and fixes from looking.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,

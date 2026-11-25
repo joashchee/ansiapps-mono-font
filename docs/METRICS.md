@@ -14,7 +14,7 @@ quotes), then everything else; `tools/check.mjs` measures them back from the gly
 | x-height top | 5 | **8** |
 | Baseline (last row of ink for most letters) | 12 | |
 | Descenders | 13 and 14 | **2** (the brief proposed 3; row 15 stays empty so lines cannot fuse) |
-| Cell | 8 columns, ink in 0 to 6, **column 7 empty** (one pixel of right bearing) | |
+| Cell | 8 columns, **column 7 empty** (one pixel of right bearing). Digits and symbols: ink in 0 to 6. **Letters (A-Z, a-z and the Latin letters drawn like them) are 6 wide, ink in columns 1 to 6, so two letters side by side have a 2 pixel gap** (changed 2026-11-25: 7-wide letters with a 1 pixel gap looked cramped in Text and Scales). `I T i j l t f m` keep 1 pixel stems on column 3 or 2 (`m` is 5 wide) | |
 
 Outlines (OpenType): 1024 units to the em, one pixel is 64 units, advance 512,
 ascent 832 (13 rows above the baseline), descent 192 (3 rows below it).
