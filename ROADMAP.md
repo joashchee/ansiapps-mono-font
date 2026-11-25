@@ -52,12 +52,13 @@ has the principles each item serves.
   First step done (2026-11-25, read only): **138 of the 884 names appear literally** in r3i6nos's apps and tools (outside the font and docs;
   a lower bound, since names built at run time such as `ui.wait.hourglass.N` are not found), mostly `icon.file` 17, `sys.bat` 6, `ui.frame`, `ui.pill`,
   `pad.pill` 6 each, `ui.scroll` 5, `staff.*`. Next: draw those 138 first (names only, never shapes).
-  **Drawing the called names started (2026-11-25):** 96 of the 138 were undrawn; batch 1 (17 file icons, 6 thin frame cells) is drafted, pending approval
-  (`docs/UI-GLYPHS.md`, "Names the apps call"); batch 2 (18 gamepad caps) is drafted, pending approval; batch 3 (UI and system: sys, sliders, switch, wait frames, 28 names) is drafted, pending approval; batch 4 (music and keys, 36 names) is drafted, pending approval; two remain, and a wide size of the notation and the piano keys is drafted (28 names, pending approval), a tall piano (two cells tall, 3 names, committed) and the tall staff (25 names, pending approval); the tall piano and staff wait on the maintainer's look (`icon.app.hydrolik`, `icon.app.klamansi`, which need a picture of each app). The maintainer asked for
-  the 138 only; how much of the rest of the 884 to cover is still to say.
+  **The 138 called names are drawn and approved (2026-11-25, `docs/UI-GLYPHS.md`, "Names the apps call"):** batches 1 to 7: file icons and thin frame, gamepad caps and piano keys,
+  UI and system (sliders, switch, wait frames), music and keys, the `.wide` and `.tall` sizes of the notation and the piano (ansiapps names from U+10FE00, `data/ansiapps-names.json`).
+  Left of the 138: `icon.app.hydrolik` and `icon.app.klamansi` (need a picture of each app). How much of the rest of the 884 to cover is still to say; the one-size marks (`mus.*`) have no
+  wide or tall size yet.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,
-  the two-cell wait frames, thin frames and the rest of the `code.*` and `sys.*` names.
+  the rest of the `code.*` and `sys.*` names, rings and the unnamed families (sliders, switches, wait frames and thin frames are drawn and approved: see the 138 called names above).
 - [ ] [L] Legibility testing with people: low-vision readers and a dyslexic reader at 1x and each integer scale on a Retina and a non-Retina
   screen, on an iPhone and an iPad; fix what they find. Untested until done. Waits on
   people and on the maintainer's approval of Phase 1.
