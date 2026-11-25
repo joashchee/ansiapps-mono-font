@@ -81,6 +81,16 @@ guideline:
   italic that is a real redraw, are later options; a text-mode screen
   still uses color and position for hierarchy first.
 
+## Colour
+
+The font is **one-bit and monocolour**; apps are expected to draw it in
+**true colour** (any foreground over any background), so legibility cannot
+assume black on white. The font ships no colour tables. Checks: glyphs
+render as pure masks with smoothing off; the Font Browser's Colour page
+shows contrast ratios and seams between cells of different backgrounds at
+integer scales; and the design principle that nothing important is carried
+by colour alone stands (a state also has a word or shape).
+
 ## Metrics (to be fixed and approved)
 
 Cell 8 x 16, advance 8. Proposed starting point: x-height 8 rows,

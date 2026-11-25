@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- 2026-11-25: true colour expected: the font stays one-bit with no colour tables; the portrait maker's cells hold RGB (quantised on export), the fitter solves for colour, the Tone family favours fine coverage steps, and the Font Browser gains a Colour page.
+- 2026-11-25: portrait glyph set approved (U+F0A00 to U+F10FF; stylised, eyes in row 1; glyph plus fg and bg palette colours per cell; no photo conversion; Text style allowed); the maker is a layered part picker modelled on a public itch.io tool as a feature reference only, none of its assets used.
+- 2026-11-25: portrait glyph set planned (`docs/PORTRAIT-GLYPHS.md`): 64 x 64 px portraits are 8 x 4 cells, existing glyphs first, a layered supplementary set (about 420-610 glyphs) chosen by gap analysis; four roadmap items added, octants added to the legacy-computing item. Nothing drawn.
 - 2026-11-25: Font Browser specified (`docs/FONT-BROWSER.md`): a macOS tool, modelled on r3i6nos's IO Checker, that shows every aspect of the font across all output formats and writes a report; two roadmap items added. Nothing built.
 - 2026-11-25: repository created; design brief and roadmap moved from BitArmy's roadmap (section 3b). No glyphs yet.
 - 2026-11-25: validated Perplexity's `docs/making-r36s-rogue.md`; only its font-relevant part (game tile glyphs, multi-cell tile fragments) added to the roadmap, pending the maintainer's scope decision.

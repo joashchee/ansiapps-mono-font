@@ -37,8 +37,10 @@ has the principles each item serves.
 - [ ] [L] Phase 2: complete Greek and Cyrillic, WGL4 and CP437 coverage by
   code point, Latin Extended-B, IPA, Vietnamese, typographic punctuation,
   currency and math; the Powerline and file-tree private-use glyphs.
-- [ ] [M] Symbols for Legacy Computing, sextants and the eighths, the
-  remaining arrows and technical symbols.
+- [ ] [M] Symbols for Legacy Computing, sextants, octants (Unicode 16, the
+  best existing pixel source for portraits; confirm code points in the
+  coverage report) and the eighths, the remaining arrows and technical
+  symbols.
 - [ ] [L] Game glyphs for R36S Rogue in Plane 15, after Phase 1 and the
   legacy set (unblocked: layout approved): the 325 single-cell glyph IDs
   (terrain, walls, landmarks, actors, items, effects, status marks), then
@@ -46,6 +48,19 @@ has the principles each item serves.
   glyphs under the seam test,
   each with a single-cell fallback; drawn clean-room from the names only.
   Themes, colours, simulation and architecture stay in the game's repo.
+- [ ] [M] Portrait gap analysis: an original true-colour corpus of 64 x 64
+  portraits, the
+  fitter (existing glyphs first) and the gain ranking of what is missing
+  (blocked on Phase 1 and the legacy set).
+- [ ] [XL] Portrait supplementary glyphs, about 420-610 in seven families
+  (contours, tone, eyes and brows, nose and cheek, mouth and chin, hair and
+  ears, accessories), drawn clean-room as layers and emitted as products,
+  highest gain first, with `portrait-glyphs.json` (blocked on the gap
+  analysis and the Seams and edge-profile checks).
+- [ ] [M] Font Browser Portrait page: the corpus fitted with existing and
+  supplementary glyphs colour-coded, the residual map and the Builder's
+  compatibility matrix, plus the Colour page (24-bit pairs, contrast, seams,
+  quantised views) with the Font Browser pages.
 - [ ] [L] Phase 3: Hebrew and pre-composed combining marks.
 - [ ] [XL] Phase 4: double-width kana and Hangul; then Han as far as is
   sensible. Arabic and Indic scripts stay out of scope.
@@ -62,3 +77,8 @@ has the principles each item serves.
   (2026-11-25).
 - [x] Approved the Plane 15 block layout for R36S Rogue's glyphs, tile sizes
   and clean-room rules in `docs/making-r36s-rogue.md` (2026-11-25).
+- [x] Approved the portrait glyph set: Plane 15 blocks U+F0A00 to U+F10FF,
+  stylised proportions (eyes in row 1), one glyph plus foreground and
+  background palette colours per cell, no photo conversion, Text style
+  allowed; the maker works as a layered part picker
+  (`docs/PORTRAIT-GLYPHS.md`, 2026-11-25).
