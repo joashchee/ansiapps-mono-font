@@ -1,0 +1,55 @@
+name grok: an orc, green skin, a black topknot, a heavy brow ridge, small deep eyes, a flat wide nose, a big jaw with two tusks, pointed ears
+skin 6E9A4A
+hair 1A1A1A
+cloth 5A4030
+bg 4A3A3A
+lip 5A2A2A
+........ ........ ........ ........
+~1
+........ ........ ........ ....kkkk
+........ ........ ........ ..kkiiii
+........ ........ ........ ..kiiiii
+~2
+........ ........ ........ ..kiiiii
+........ ........ ....bbbb bbbbbbbb
+........ ........ ..bbbbbb bbbbbbbb
+........ ......bb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb kkkkkkkk kkkkkkbb
+........ ...bbbbb kkkkkkkk kkkkkkbb
+........ ...bbbbb cccccccc ccccbbbb
+........ ...bbbbb bxxxxxbb bbbbbbbb
+........ ...bbbbb bbxxxbbb bbbbbbbb
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~2
+......cb bbbbbbbb bbbbbbbb bbbbbbbb
+....cbbb bbbbbbbb bbbbbbbb bbbbbbbc
+....cbbb bbbbbbbb bbbbbbbb bbbbbbbc
+......cb bbbbbbbb bbbbbbbb bbbbbbbc
+~2
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+........ .bbbbbbb bbbbbbbb bbbbbbbc
+~4
+........ .bbbbbbb bbbbbbbb bbbbdddd
+........ .bbbbbbb bbbbbbbb bbbbbbbb
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~3
+........ ..bbbbbb bbbbbbzz bbbbbbbb
+........ ..bbbbbb bbbbbbzz qqqqqqqq
+........ ..bbbbbb bbbbbbzz qqqqqqqq
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~2
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ .....bbb bbbbbbbb bbbbbbbb
+........ ......bb bbbbbbbb bbbbbbbb
+........ ........ bbbbbbbb bbbbbbbb
+........ ........ .ccccccc cccccccc
+........ ........ ..cccccc cccccccc
+........ ........ ....cccc cccccccc
+........ ........ ......dd dddddddd
+........ ....vvvv vvvvvvvv vvvvdddd
+........ ..vvvvvv vvvvvvvv vvvvvvvv
+~5

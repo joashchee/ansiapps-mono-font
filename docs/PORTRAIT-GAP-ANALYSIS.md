@@ -14,12 +14,13 @@ glyphs: **look at this one**) and the hand-drawn portraits in `portrait/hand/`.
   0% to 10 and 18%. Eye cells still mostly miss tolerance: skin tones, the brow and the lid are more
   than two colours, and the fitted eyes in the visual check are the weak point (an eye is a few
   pixels, and the best glyph in its cell blurs or drops it).
-- **A hand-drawn corpus now exists** (`portrait/hand/`, 12 portraits drawn pixel by pixel as text by
-  Claude, not by a generator: varied hair, face shapes, ages, expressions, glasses, an eyepatch,
-  a scar, freckles, an earring). The loader is `tools/portrait/hand.mjs`; half a face is drawn and
-  mirrored one tone darker unless a row is drawn on both halves. **It is small and it reuses a common
-  skeleton of face rows** (the same layout of ears, cheeks and jaw), so it is repetitive, which flatters
-  any measure that learns from it. It is still the better test of the generator's corpus, below.
+- **A hand-drawn corpus now exists** (`portrait/hand/`, **25 portraits** drawn pixel by pixel as text by
+  Claude, not by a generator: the first 12 share a skeleton of face rows; the next 13 were drawn to
+  differ in layout on purpose: a small head with much backdrop, a face cropped by the frame, a long narrow
+  face, a wide squat head, a three-quarter view, a bald elder, a baby, an afro, a knight's helm, an elf,
+  an orc, a hooded figure, a dwarf with a beard to the bottom of the frame). The loader is `tools/portrait/hand.mjs`; half a face is drawn and
+  mirrored one tone darker unless a row is drawn on both halves. **It is still small** (25), and half
+  of it still draws a face on the plan's grid; it is the better test of the generator's corpus, below.
 
 ## Approved targets (2026-11-25)
 
@@ -48,16 +49,16 @@ Every cell of every portrait is fitted with the best of 1,631 existing glyphs (t
 shades, quadrants, sextants, octants, braille, box drawing) and its best foreground and background
 colour (the mean over the glyph's ink pixels and over its paper pixels).
 
-| | Generated (120 portraits, 3,840 cells) | Hand-drawn (12 portraits, 384 cells) |
+| | Generated (120 portraits, 3,840 cells) | Hand-drawn (25 portraits, 800 cells) |
 |---|---:|---:|
-| Within tolerance 20 (RMS per channel, of 255) | 2,705 (70.4%) | 270 (70.3%) |
-| Mean error | 15.5 | 14.5 |
-| Shape gaps (two colours would do) | 822 | 89 |
-| Colour gaps (three or more colours) | 313 | 25 |
-| **Upper bound for any two-colour glyph set** | 3,527 (91.8%) | 359 (93.5%) |
+| Within tolerance 20 (RMS per channel, of 255) | 2,705 (70.4%) | 558 (69.8%) |
+| Mean error | 15.5 | 14.1 |
+| Shape gaps (two colours would do) | 822 | 188 |
+| Colour gaps (three or more colours) | 313 | 54 |
+| **Upper bound for any two-colour glyph set** | 3,527 (91.8%) | 746 (93.3%) |
 | Tolerance 12 / 30 (generated) | 47.1% / 86.8% | |
 
-- **The two corpora agree on the baseline**: 70% of cells are reachable with what exists, and 92-94%
+- **The two corpora agree on the baseline**: 70% of cells are reachable with what exists, and 92-93%
   is the most any glyph with two colours could reach.
 - **The letters add three cells in 3,840**: the existing set is, in effect, blocks, shades, quadrants,
   sextants, octants and braille.
@@ -74,27 +75,37 @@ colour (the mean over the glyph's ink pixels and over its paper pixels).
 The hand-drawn set shows the same places (its eye cells 8% within tolerance, the cheeks beside them
 25 and 33%, mouth and jaw 25-58%); hair edges, backdrop, sides and neck are fine in both.
 
-## What the glyphs to draw would buy
+## What glyphs to draw would buy
 
-Masks are chosen greedily, each the one that brings the most failing cells inside tolerance after the
-ones before it. Three counts of how many shape-gap cells a set of masks fixes:
+Five ways of choosing glyphs, each counted as the share of the hand-drawn corpus's shape-gap cells
+(188 of 800) that end within tolerance. Only rows 2 to 5 are tests on portraits the glyphs were not chosen on.
 
-| Masks drawn | Chosen and counted on the generator's first 80 portraits | Counted on its other 40 (unseen) | **Counted on the hand-drawn portraits** | Chosen and counted on hand-drawn portraits (4-fold) |
+| Glyphs drawn | Chosen on the generator's portraits | Chosen on hand-drawn (4-fold) | The plan's vocabulary, chosen on 3 folds (4-fold) | Same vocabulary, chosen and counted on all |
 |---:|---:|---:|---:|---:|
-| 10 | 17% | 15% | **1%** | 24% |
-| 25 | 31% | 21% | **1%** | 26% |
-| 50 | 46% | 35% | **6%** | 34% |
-| 100 | 67% | 49% | **8%** | 34% |
-| all that help | 90% (279) | 64% | **10%** | |
+| 10 | 1% | 10% | 12% | 19% |
+| 25 | 1% | 13% | 13% | 28% |
+| 50 | 4% | 15% | 16% | 33% |
+| 100 | 7% | 24% | 18% | (saturated at 62 cells, 33%) |
+| 200 | 7% | 24% | 18% | |
 
-- **The ranking learned on the generator does not transfer.** The masks it chose fix 10% of the
-  hand-drawn shape gaps, against 64% on its own unseen portraits. The generator's contours are the
-  generator's. **Do not draw glyphs from the first ranking.**
-- **The hand-drawn ranking is not a good answer either**, only a better question: twelve portraits
-  that share one skeleton of face rows make a few masks look very good (24% from ten masks) because
-  the same cells repeat. It needs more portraits, drawn with different skeletons, before it ranks anything.
-- What holds in both corpora: **the first ten or so masks are worth most, and the curve is long-tailed**:
-  the plan's 420 to 610 glyphs is not supported by anything measured here.
+The vocabulary is 1,219 candidates made from geometry, learned from no portrait: straight edges at slopes
+(1:4, 1:2, 1:1, 2:1, 4:1 and the mirrors) in every half-pixel position, thin lines, discs and rings of radius 4, 8
+and 16, and ordered-dither fills. Of the cells it fixes on the corpus, edges give 50, discs 7, lines 5, rings none.
+
+- **Nothing learned on one corpus carries to another.** The generator's ranking fixes 8% of the hand-drawn
+  shape gaps (64% of its own unseen portraits). The first 12 hand-drawn portraits gave 24% from ten masks;
+  with 25 portraits of different layouts the same test gives 10%, so the earlier figure was leakage from a shared skeleton.
+- **No set of 100 to 300 glyphs, learned or systematic, fixes more than about a quarter of the shape gaps** on
+  portraits it has not seen. That is about 45 of 800 cells: **about 5 points of cells within tolerance, from
+  70% to 75%**, for 100 glyphs. The shape gaps are mostly contours specific to a cell (a nose's side, a cheek
+  against a collar, a mouth corner), not a short list of slopes.
+- **What this does and does not say.** It says the *Fitter* (approximate: take any 64 x 64 image and
+  find glyphs) cannot be made good by a modest set of supplementary glyphs; its error is spread over
+  too many different cells. It does not say the *Builder* (exact: pick one part per slot and compose) is
+  pointless: a part set drawn as designed parts, with edge profiles so they join, is a different job, and no
+  measurement here tests it. Nor does it say the existing glyphs are enough: the visual check shows what they lose.
+- **The plan's 420 to 610 glyphs has no support from this analysis for fitting.** Any glyph count should come
+  from the Builder's design (how many brows, eyes, noses, mouths a maker needs), not from gain.
 
 ## The colour gaps
 
@@ -105,11 +116,15 @@ the plan: a better split across neighbouring cells, or the Text style.
 
 ## What follows from it
 
-- **More hand-drawn portraits with different skeletons** before ranking any glyph: 30 to 40, varied in
-  head shape, size and layout (not only the stylised proportions of the plan). That is the next item.
-- **Draw nothing from the rankings yet.** The first ten masks look robust in the sense that both
-  corpora have a short head to the curve, but their shapes are not established.
-- **The eye is the hard cell** (mean error 35 to 43 even ink-only). The Eyes and brows family needs
-  a design pass of its own, in glyphs, by looking at the visual check, not by ranking.
-- Still to build, per the roadmap: the edge-profile and Seams checks the contours need, the Font
-  Browser Portrait page, and a run with the supplementary glyphs in to measure the existing-first rate.
+- **Decide Fitter or Builder before drawing a glyph.** If portraits are made by the Fitter from any image, the
+  supplementary glyphs buy about 5 points at 100 glyphs and the plan should say so. If they are made by the
+  Builder from parts (the plan's section 4 and the part-picker of section 6), the parts are designed, not
+  ranked, and the first piece of work is the part list and the edge profiles, with the corpus used to check
+  that every portrait in it can be assembled. A decision for the maintainer.
+- **Eyes and the cells beside them stay the weak point** in both corpora (eye cells 8 to 24% within
+  tolerance, cheeks beside them 25 to 56%). The Eyes and brows family needs a design pass of its own, by
+  looking at `portrait/visual-check.png`.
+- **More portraits help the baseline and the colour-gap count, not the ranking**: the ranking has no stable
+  head to learn from. 25 is enough to say that; 40 would not change it.
+- Still to build, per the roadmap: the edge-profile and Seams checks the parts need, the Font Browser
+  Portrait page, and a run with supplementary glyphs in to measure the existing-first rate.

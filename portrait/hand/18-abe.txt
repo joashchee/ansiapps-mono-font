@@ -1,0 +1,48 @@
+name abe: an old man, bald dome with white hair at the sides, big ears, a long nose, deep forehead lines, a downturned mouth
+skin E0B898
+hair E8E4DC
+cloth 7A5A3A
+bg 8AA09A
+lip A8605A
+........ ........ ........ ........
+~5
+........ ........ ....bbbb bbbbbbbb
+........ ......bb bbaaaaaa aabbbbbb
+........ .....bba aaaaaaaa aaabbbbb
+........ ....bbaa aaaaaaaa aaaabbbb
+........ ...bbbaa aaaaaaaa aabbbbbb
+~5
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ...bbbbb bbcccccc ccbbbbbb
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ...bbbbb bbcccccc ccbbbbbb
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~2
+........ ...bbbbb kkkkkkkk kkkbbbbb
+........ ...bbbbb kkkkkkkk kkbbbbbb
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ...bbbbb bxxxxxxb bbbbbbbb
+........ ...bbbbb bbbxxbbb bbbbbbbb
+........ ...bbbbb bbcccccc bbbbbbbb
+........ ...bbbbb bbbbbbbb bbbbbbbc
+........ bbbhhhbb bbbbbbbb bbbbbbbc
+~8
+........ bbbhhhbb bbbbbbbb bbbbbbcc
+........ ....bbbb bbbbbbbb bbbbbbbb
+~7
+........ ....bbbb bbbbbbbb bbbbqqqq
+........ ....bbbb bbbbbbbb bbqqbbbb
+........ .....bbb bbbbbbbb bbbbbbbb
+~1
+........ ......bb bbbbbbbb bbbbbbbb
+........ ........ bbbbbbbb bbbbbbbb
+........ ........ .bbbbbbb bbbbbbbb
+........ ........ ..cccccc cccccccc
+........ ........ ....cccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ ..dddddd
+~1
+........ ........ ......vv vvdddddd
+........ ....vvvv vvvvvvvv vvvvdddd
+........ ..vvvvvv vvvvvvvv vvvvvvdd
+........ .vvvvvvv vvvvvvvv vvvvvvvv

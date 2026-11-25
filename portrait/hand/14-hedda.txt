@@ -1,0 +1,42 @@
+name hedda: a woman, a large face cropped at the top of the frame, high eyes, wide smile, dark curls at the sides
+skin D9A27A
+hair 3A2418
+cloth C25A5A
+bg 4A6A6A
+lip B04858
+kiiiiiii iiiiiiii hhhhhhhh iiiiiiii
+kiiiiiii iiiiiiii iihhhhii iiiiiiii
+kiiiiiii iiiiiiii iiiiiiii iiiiiiii
+~3
+kkiiiiii iiiiiiii jjjjjjjj jjjjjjjj
+kkkiiiii iiiibbbb bbbbbbbb bbbbbbbb
+......ib bbbbbbbb aaaaaaaa bbbbbbbb
+~6
+......ib bbbkkkkk kkkkkkbb bbbbbbbb
+......ib bbbkkkkk kkkkkkbb bbbbbbbb
+......ib bbbbbbbb bbbbbbbb bbbbbbbb
+......ib bbbbbbbb bbbbbbbb bbbbbbbb
+......ib bxxxxxxb bbbbbbbb bbbbbbbb
+......ib bbbxxbbb bbbbbbbb bbbbbbbb
+......ib bbbxxbbb bbbbbbbb bbbbbbbb
+......ib bbbbbbbb bbbbbbbb bbbbbbbb
+......ib bbbbbbbb bbbbbbbb bbbbbbbb
+......ib bbbbbbbb bbbbbbbb bbbbbbbc
+~11
+......ib bbbbbbbb bbbbbbbb bbbbbbcc
+......ib bbbbbbbb bbbbbbbb bbbbbbbb
+~4
+......ib bbbbbbbb bbbbbbbb bqqqqqqq
+......ib bbbbbbbb bbbbbbbb bbbbbbbb
+......ib ibbbbbbb bbbbbbbb bbbbbbbb
+~6
+......ii iibbbbbb bbbbbbbb bbbbbbbb
+......ii iiibbbbb bbbbbbbb bbbbbbbb
+......ii iiiibbbb bbbbbbbb bbbbbbbb
+......ii iiiiibbb bbbbbbbb bbbbbbbb
+......ii iiiiiicc cccccccc cccccccc
+......ii iiiiiiic cccccccc cccccccc
+......ii iiiiiiii dddddddd dddddddd
+......ii iiiiiivv vvvvdddd dddddddd
+......ii iivvvvvv vvvvvvvv vvvvvvvv
+~4

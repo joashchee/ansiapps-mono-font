@@ -1,0 +1,46 @@
+name ael: an elf, long straight silver hair on both sides, tall pointed ears poking out through it, a long fine face, a pale small mouth
+skin F0D8C8
+hair C8CCD8
+cloth 3A7A5A
+bg 2E3A48
+lip C88890
+........ ........ ........ ........
+~3
+........ ........ ....kkkk kkkkkkkk
+........ ......kk iiiiiiii hhhhhhhh
+........ ....kkii iiiiiiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+~6
+........ ...kiiii iiiijjjj jjjjjjjj
+........ ...kiiii iiibbbbb bbbbbbbb
+........ ...kiiii iiibbbbb aaaaaaaa
+......c. ...kiiii iiibbbbb aaaaaaaa
+.....cb. ...kiiii iiibbbbb bbbbbbbb
+....cbb. ...kiiii iiibbkkk kkkkbbbb
+...cbbb. ...kiiii iiibbbbb bbbbbbbb
+...cbbb. ...kiiii iiibbbbb xxxxxxbb
+..cbbbb. ...kiiii iiibbbbb bbxxbbbb
+..cbbbb. ...kiiii iiibbbbb bbxxbbbb
+..bbbbb. ...kiiii iiibbbbb bbbbbbbb
+.cbbbb.. ...kiiii iiibbbbb bbbbbbbb
+.cbbb... ...kiiii iiibbbbb bbbbbbbb
+..cb.... ...kiiii iiibbbbb bbbbbbbb
+........ ...kiiii iiibbbbb bbbbbbbc
+~7
+........ ...kiiii iiibbbbb bbbbbbcc
+........ ...kiiii iiibbbbb bbbbbbbb
+~5
+........ ...kiiii iiibbbbb bbbbqqqq
+........ ...kiiii iiibbbbb bbbbbbbb
+~4
+........ ...kiiii iiiibbbb bbbbbbbb
+........ ...kiiii iiiiibbb bbbbbbbb
+........ ...kiiii iiiiiicc cccccccc
+........ ...kiiii iiiiiiic cccccccc
+........ ...kiiii iiiiiiii dddddddd
+........ ...kiiii iiiiiiii dddddddd
+~1
+........ ...kiiii iiiivvvv vvdddddd
+........ ...kiiii iivvvvvv vvvvdddd
+........ ...kiivv vvvvvvvv vvvvvvvv
+~5

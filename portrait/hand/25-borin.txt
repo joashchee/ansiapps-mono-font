@@ -1,0 +1,36 @@
+name borin: a dwarf, a broad face under a red fringe, huge bushy brows over tiny eyes, a big round nose, a vast braided beard to the bottom of the frame
+skin D89A78
+hair B0502A
+cloth 6A5A4A
+bg 3A3C48
+lip 8A4040
+........ ........ ........ ........
+~7
+........ ........ ....kkkk kkkkkkkk
+........ ......kk iiiiiiii hhhhhhhh
+........ ....kkii iiiiiiii iiiiiiii
+........ ...kiiii iiiiiiii iiiiiiii
+~6
+........ ...kiiii bbbbbbbb bbbbbbbb
+........ ...kiibb bbbbbbbb bbbbbbbb
+~2
+........ ...kiibb kkkkkkkk kkkkkkkk
+........ ...kiibb kkkkkkkk kkkkkkkk
+........ ...kiibb bxxbbbbb bbbbbbbb
+........ ...kiibb bbbbbbbb bbbbbbbb
+~1
+........ ...kiibb bbbbbbbb bbbbbbbb
+........ ...kiibb bbbbbbbb bbbbbbbc
+........ ...kiibb bbbbbbbb bbbbaaaa
+~4
+........ ...kiibb bbbbbbbb bbbbbbbb
+........ ...kiiii iibbbbbb bbbbbbbb
+........ ...kiiii iiiiibbb bbbbbbbb
+........ ...kiiii iiiiiiii iiiiiiii
+~1
+........ ..kiiiii ijijijij ijijijij
+~11
+........ ....kiii ijijijij ijijijij
+~5
+........ ......ki ijijijij ijijijij
+~6

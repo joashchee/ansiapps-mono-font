@@ -1,0 +1,22 @@
+== pieces each slot asks for (cells with a real shape; masks within 6 of 128 pixels are one piece, either polarity) ==
+INFO hand-drawn (25 portraits)
+INFO   bridge     48 cells with a shape,   25 distinct pieces,   16 cover 80%,   16 appear once
+INFO   cheek     116 cells with a shape,   56 distinct pieces,   33 cover 80%,   32 appear once
+INFO   eye        50 cells with a shape,   29 distinct pieces,   19 cover 80%,   13 appear once
+INFO   hair      147 cells with a shape,   51 distinct pieces,   23 cover 80%,   28 appear once
+INFO   jaw        98 cells with a shape,   46 distinct pieces,   27 cover 80%,   25 appear once
+INFO   mouth      48 cells with a shape,   26 distinct pieces,   17 cover 80%,   12 appear once
+INFO   neck        2 cells with a shape,    2 distinct pieces,    2 cover 80%,    2 appear once
+INFO   nose       49 cells with a shape,   15 distinct pieces,    7 cover 80%,    8 appear once
+INFO   side        8 cells with a shape,    6 distinct pieces,    5 cover 80%,    4 appear once
+INFO generated (120 portraits)
+INFO   bridge    240 cells with a shape,   40 distinct pieces,   15 cover 80%,   12 appear once
+INFO   cheek     717 cells with a shape,  192 distinct pieces,   72 cover 80%,   97 appear once
+INFO   eye       240 cells with a shape,  123 distinct pieces,   75 cover 80%,   78 appear once
+INFO   hair      719 cells with a shape,   49 distinct pieces,   13 cover 80%,   12 appear once
+INFO   jaw       480 cells with a shape,   49 distinct pieces,   13 cover 80%,   16 appear once
+INFO   mouth     240 cells with a shape,   88 distinct pieces,   40 cover 80%,   55 appear once
+INFO   neck      240 cells with a shape,   10 distinct pieces,    2 cover 80%,    1 appear once
+INFO   nose      240 cells with a shape,   22 distinct pieces,    8 cover 80%,    7 appear once
+INFO   side      250 cells with a shape,   24 distinct pieces,    8 cover 80%,    5 appear once
+end

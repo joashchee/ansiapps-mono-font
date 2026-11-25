@@ -1,0 +1,45 @@
+name dre: a huge round afro of dark hair, a smaller face low in the frame, brown skin, a steady look
+skin A8704C
+hair 1E1814
+cloth 4A8A6A
+bg 7A5A9A
+lip 8A4A50
+........ ........ ........ ........
+~1
+........ ........ ......kk kkkkkkkk
+........ ......kk iiiiiiii hhhhhhhh
+........ ....kkii iiiiiiii iiiiiiii
+........ ...kiiii hhhhiiii iiiiiiii
+........ ..kiiiii iiiiiiii iiiiiiii
+........ .kiiiiii iiiiiiii iiiiiiii
+~2
+........ kiiiiiii iiiiiiii iiiiiiii
+~16
+........ kiiiiiii iiiijjjj jjjjjjjj
+........ kiiiiiii bbbbbbbb bbbbbbbb
+~1
+........ kiiiiiii bkkkkkkb bbbbbbbb
+........ kiiiiiii bbbbbbbb bbbbbbbb
+........ kiiiiiii bxxxxxxb bbbbbbbb
+........ kiiiiiii bbbxxbbb bbbbbbbb
+~1
+........ kiiiiiii bbbbbbbb bbbbbbbb
+~1
+........ kiiiiiii bbbbbbbb bbbbbbbc
+~8
+........ kiiiiiii bbbbbbbb bbbbbbcc
+........ kiiiiiii bbbbbbbb bbbbbbbb
+~1
+........ kiiiiiii bbbbbbbb bbqqqqqq
+........ kiiiiiii ibbbbbbb bbbbbbbb
+~1
+........ kiiiiiii iibbbbbb bbbbbbbb
+........ kiiiiiii iiibbbbb bbbbbbbb
+........ kiiiiiii iiiibbbb bbbbbbbb
+........ kiiiiiii iiiiiccc cccccccc
+........ kiiiiiii iiiiiiic cccccccc
+........ kiiiiiii iiiiiiii dddddddd
+........ ......ii iiiiiivv vvdddddd
+........ ....iivv vvvvvvvv vvvvdddd
+........ ..vvvvvv vvvvvvvv vvvvvvdd
+~3

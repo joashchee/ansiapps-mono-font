@@ -1,0 +1,114 @@
+{
+ "hand-drawn (25 portraits)": {
+  "bridge": {
+   "cellsWithShape": 48,
+   "pieces": 25,
+   "piecesForEightyPercent": 16,
+   "singletons": 16
+  },
+  "cheek": {
+   "cellsWithShape": 116,
+   "pieces": 56,
+   "piecesForEightyPercent": 33,
+   "singletons": 32
+  },
+  "eye": {
+   "cellsWithShape": 50,
+   "pieces": 29,
+   "piecesForEightyPercent": 19,
+   "singletons": 13
+  },
+  "hair": {
+   "cellsWithShape": 147,
+   "pieces": 51,
+   "piecesForEightyPercent": 23,
+   "singletons": 28
+  },
+  "jaw": {
+   "cellsWithShape": 98,
+   "pieces": 46,
+   "piecesForEightyPercent": 27,
+   "singletons": 25
+  },
+  "mouth": {
+   "cellsWithShape": 48,
+   "pieces": 26,
+   "piecesForEightyPercent": 17,
+   "singletons": 12
+  },
+  "neck": {
+   "cellsWithShape": 2,
+   "pieces": 2,
+   "piecesForEightyPercent": 2,
+   "singletons": 2
+  },
+  "nose": {
+   "cellsWithShape": 49,
+   "pieces": 15,
+   "piecesForEightyPercent": 7,
+   "singletons": 8
+  },
+  "side": {
+   "cellsWithShape": 8,
+   "pieces": 6,
+   "piecesForEightyPercent": 5,
+   "singletons": 4
+  }
+ },
+ "generated (120 portraits)": {
+  "bridge": {
+   "cellsWithShape": 240,
+   "pieces": 40,
+   "piecesForEightyPercent": 15,
+   "singletons": 12
+  },
+  "cheek": {
+   "cellsWithShape": 717,
+   "pieces": 192,
+   "piecesForEightyPercent": 72,
+   "singletons": 97
+  },
+  "eye": {
+   "cellsWithShape": 240,
+   "pieces": 123,
+   "piecesForEightyPercent": 75,
+   "singletons": 78
+  },
+  "hair": {
+   "cellsWithShape": 719,
+   "pieces": 49,
+   "piecesForEightyPercent": 13,
+   "singletons": 12
+  },
+  "jaw": {
+   "cellsWithShape": 480,
+   "pieces": 49,
+   "piecesForEightyPercent": 13,
+   "singletons": 16
+  },
+  "mouth": {
+   "cellsWithShape": 240,
+   "pieces": 88,
+   "piecesForEightyPercent": 40,
+   "singletons": 55
+  },
+  "neck": {
+   "cellsWithShape": 240,
+   "pieces": 10,
+   "piecesForEightyPercent": 2,
+   "singletons": 1
+  },
+  "nose": {
+   "cellsWithShape": 240,
+   "pieces": 22,
+   "piecesForEightyPercent": 8,
+   "singletons": 7
+  },
+  "side": {
+   "cellsWithShape": 250,
+   "pieces": 24,
+   "piecesForEightyPercent": 8,
+   "singletons": 5
+  }
+ }
+}

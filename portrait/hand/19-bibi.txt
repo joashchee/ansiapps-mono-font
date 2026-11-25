@@ -1,0 +1,47 @@
+name bibi: a baby, a huge round head, a single curl of hair, small features set low, big dark eyes, rosy cheeks, a tiny open mouth
+skin F8D8C0
+hair 8A5A3A
+cloth 8AB8D8
+bg D8C890
+lip D87878
+........ ........ ........ ......kk
+........ ........ ........ .....kii
+........ ........ ........ .....kii
+........ ........ ....bbbb bbbbbbbb
+........ ........ ..bbbbbb aaaaaaaa
+........ .....bba aaaaaaaa aaaaaaaa
+........ ....bbaa aaaaaaaa aaaaaaaa
+........ ...bbbaa aaaaaaaa aaaaaaaa
+........ ..bbbbaa aaaaaaaa aaaaaaaa
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~3
+........ .bbbbbbb bbbbbbbb bbbbbbbb
+~15
+........ .bbbbbbb bbbbkkkk bbbbbbbb
+........ .bbbbbbb bbbbbbbb bbbbbbbb
+~2
+........ .bbbbbbb bbxxxxbb bbbbbbbb
+........ .bbbbbbb bbxzxxbb bbbbbbbb
+........ .bbbbbbb bbxxxxbb bbbbbbbb
+........ .bbbbbbb bbxxxxbb bbbbbbbb
+........ .bbbbbbb bbbbbbbb bbbbbbbb
+........ .bbaaaaa bbbbbbbb bbbbbbbb
+~1
+........ .bbbbbbb bbbbbbbb bbbbbbcc
+~1
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~3
+........ ..bbbbbb bbbbbbbb bbbbqqqq
+........ ..bbbbbb bbbbbbbb bbbbqqqq
+........ ...bbbbb bbbbbbbb bbbbbbbb
+~4
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ ......bb bbbbbbbb bbbbbbbb
+........ ........ bbbbbbbb bbbbbbbb
+........ ........ .bbbbbbb bbbbbbbb
+........ ........ ..cccccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ cccccccc
+........ ....vvvv vvvvvvvv vvvvvvvv
+........ ..vvvvvv vvvvvvvv vvvvvvvv
+~2

@@ -1,6 +1,6 @@
 # Portrait glyphs: a supplementary set for an ASCII portrait maker
 
-**Status: planned and approved (2026-11-25); nothing drawn. First gap analysis run 2026-11-25 (`docs/PORTRAIT-GAP-ANALYSIS.md`): it does not argue for all of the estimates below.** The Plane 15
+**Status: planned and approved (2026-11-25); nothing drawn. First gap analysis run 2026-11-25 (`docs/PORTRAIT-GAP-ANALYSIS.md`): it does not argue for all of the estimates below. Decided the same day: portraits are made by the Builder, not the Fitter (`docs/PORTRAIT-PARTS.md`, a proposed part list of about 215 glyphs).** The Plane 15
 blocks U+F0A00 to U+F10FF, stylised proportions, the colour model and the
 Text style are decided (section 7). Counts are estimates until the gap
 analysis (section 5) replaces them with a ranking.
@@ -245,6 +245,7 @@ range; the gap analysis, not the reference, decides the real numbers.
    colour per cell.
 4. **No photo conversion.** The maker builds from parts.
 5. **Text style allowed:** letters as texture, alongside the Pixel style.
+7. **The Builder, not the Fitter, makes portraits** (2026-11-25): a person picks one designed part per slot; the Fitter stays a checking tool. The measured gain of supplementary glyphs for fitting is small, and the part list is sized from the slots instead (`docs/PORTRAIT-PARTS.md`). Ink-only eyes (the same day).
 6. **True colour is expected** (2026-11-25): the font stays monocolour (see
    below) and colour is the app's; the maker's cells hold RGB, quantised on
    export.

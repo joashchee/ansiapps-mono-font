@@ -1,0 +1,41 @@
+name brun: a heavy bald man with a very wide squat head and thick neck, heavy brows, a flat frown
+skin D8A47C
+hair 3A2A20
+cloth 5C5C66
+bg 7A5A4F
+lip A8584E
+........ ........ ........ ........
+~13
+........ ......bb aaaabbbb bbbbbbbb
+........ ....bbaa aaaaaabb bbbbbbbb
+........ ...bbaaa aaaaaaab bbbbbbbb
+........ ..bbbaaa aaaaaabb bbbbbbbb
+........ .bbbbbbb bbbbbbbb bbbbbbbb
+~5
+........ .bbbbbbb kkkkkkkk kkbbbbbb
+~1
+........ .bbbbbbb bbbbbbbb bbbbbbbb
+........ .bbbbbbb bxxxxxxb bbbbbbbb
+........ .bbbbbbb bbbxxbbb bbbbbbbb
+~1
+........ .bbbbbbb bbbbbbbb bbbbbbbb
+~1
+........ cbbbbbbb bbbbbbbb bbbbbbbc
+~8
+........ .bbbbbbb bbbbbbbb bbbbbbcc
+........ .bbbbbbb bbbbbbbb bbbbbbbb
+~3
+........ ..bbbbbb bbbbbbbb bbbbbbbb
+~2
+........ ..bbbbbb bbbbbbbb bbqqqqqq
+........ ..bbbbbb bbbbbbbb qqbbbbbb
+........ ...bbbbb bbbbbbbb bbbbbbbb
+........ ....bbbb bbbbbbbb bbbbbbbb
+........ .....ccc cccccccc cccccccc
+........ ......cc cccccccc cccccccc
+........ ....dddd dddddddd dddddddd
+~3
+........ ..vvvvvv vvvvvvvv vvvvvvvv
+~1
+........ vvvvvvvv vvvvvvvv vvvvvvvv
+~2

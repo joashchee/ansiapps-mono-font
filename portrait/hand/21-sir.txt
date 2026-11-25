@@ -1,0 +1,38 @@
+name sir: a knight in a full steel helm, a central ridge, a dark visor slit with two glints, breath holes, a steel collar (no skin shows)
+skin D8A47C
+hair 1E1A1A
+cloth 98A2B0
+bg 3C3C4C
+lip A8584E
+........ ........ ........ ........
+~3
+........ ........ ........ ....uuuu
+........ ........ ....uuuu uuuuuuuu
+........ ........ ..uuuuuu zuuuuuuu
+........ ......uu uuuuuuuu zuuuuuuu
+........ ....uuuu uuuuuuuu uuuuuuuu
+........ ...uuuuu uuuuuuuu uuuuuuuu
+~9
+........ ...wwwww wwwwwwww wwwwwwww
+........ ...uuuuu uuuuuuuu uuuuuuuu
+~5
+........ ...uuuuu uxxxxxxx xxxxxxxx
+........ ...uuuuu uxxzzxxx xxxxxxxx
+........ ...uuuuu uuuuuuuu uuuuuuuu
+~5
+........ ...uuuuu uuuuuuuu uuxuxuuu
+~5
+........ ...uuuuu uuuuuuuu uuuuuuuu
+~6
+........ ....uuuu uuuuuuuu uuuuuuuu
+........ .....uuu uuuuuuuu uuuuuuuu
+~2
+........ ......uu uuuuuuuu uuuuuuuu
+........ ......ww wwwwwwww wwwwwwww
+........ .....vvv vvvvvvvv vvvvvvvv
+~2
+........ ....vvvv vvvvvvvv vvvvvvvv
+~1
+........ ..uuuuuu uuuuuuuu uuuuuuuu
+........ uuuuuuuu uuuuuuuu uuuuuuuu
+~4

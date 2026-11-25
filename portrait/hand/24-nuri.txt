@@ -1,0 +1,37 @@
+name nuri: a figure in a deep hood and cloak, the face in an oval opening with the hood's inner shadow around it, a calm look
+skin D4A07A
+hair 2A2020
+cloth 6A4A8A
+bg 4A4A3A
+lip B46060
+........ ........ ........ ........
+~3
+........ ........ ......uu uuuuuuuu
+........ ......uu uuuuuuuu uuuuuuuu
+........ ....uuuu uuuuuuuu uuuuuuuu
+........ ...uuuuu uuuuuuuu uuuuuuuu
+~3
+........ ..uuuuuu uuuuuuuu uuuuuuuu
+~1
+........ ..uuuuuu uuuwwwww wwwwwwww
+........ ..uuuuuu uuwbbbbb bbbbbbbb
+........ ..uuuuuu uwbbbbbb bbbbbbbb
+~3
+........ ..uuuuuu uwbkkkkk kkkkbbbb
+........ ..uuuuuu uwbbbbbb bbbbbbbb
+........ ..uuuuuu uwbbxxxx xxbbbbbb
+........ ..uuuuuu uwbbbxxb bbbbbbbb
+~1
+........ ..uuuuuu uwbbbbbb bbbbbbbc
+~10
+........ ..uuuuuu uwbbbbbb bbbbbbcc
+........ ..uuuuuu uwbbbbbb bbbbbbbb
+~4
+........ ..uuuuuu uwbbbbbb bbbbqqqq
+........ ..uuuuuu uwbbbbbb bbbbbbbb
+~2
+........ ..uuuuuu uuwbbbbb bbbbbbbb
+........ ..uuuuuu uuuwbbbb bbbbbbbb
+........ ..uuuuuu uuuuuwww wwwwwwww
+........ ..uuuuuu uuuuuuuu uuuuuuuu
+~15

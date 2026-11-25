@@ -9,6 +9,7 @@ import { makePortrait, contactSheet, SIZE } from './corpus.mjs';
 import { existingGlyphs, isPictorial, cellsOf, fitCell, maskError, idealMask, rmse, NPX, CW, CH, COLS, ROWS } from './fit.mjs';
 import { pngRGB } from '../lib/png.mjs';
 import { loadHand } from './hand.mjs';
+import { familyMasks } from './families.mjs';
 import { sheet } from './render.mjs';
 import { ROOT } from '../lib/pixels.mjs';
 
@@ -89,10 +90,25 @@ function rankMasks(cellsF, max) { const lead = []; for (const c of cellsF) { con
   for (let s = 0; s < max; s++) { let bi = -1, bf = -1, bs = -1; for (let li = 0; li < lead.length; li++) { if (used[li]) continue; let f = 0, sse = 0; for (let k = 0; k < cellsF.length; k++) { const e = M[li][k]; if (e < curr[k]) { sse += curr[k] - e; if (curr[k] > TOL2 && e <= TOL2) f++; } } if (f > bf || (f === bf && sse > bs)) { bf = f; bs = sse; bi = li; } }
     if (bi < 0 || (bf === 0 && bs <= 0)) break; used[bi] = 1; chosen.push(lead[bi]); for (let k = 0; k < cellsF.length; k++) if (M[bi][k] < curr[k]) curr[k] = M[bi][k]; }
   return chosen; }
-const cvTotals = { 10: 0, 25: 0, 50: 0, 100: 0 }; let cvTest = 0;
-for (let fold = 0; fold < 4; fold++) { const tr = hFail.filter(c => c.portrait % 4 !== fold), te = hFail.filter(c => c.portrait % 4 === fold); const ch = rankMasks(tr, 100); cvTest += te.length;
-  for (const k of [10, 25, 50, 100]) { const best = te.map(c => c.err); for (const L of ch.slice(0, k)) te.forEach((c, i) => { const e = maskError(c, L.ink); if (e < best[i]) best[i] = e; }); cvTotals[k] += best.filter(e => e <= TOL2).length; } }
-out(`INFO masks chosen on hand-drawn portraits only, counted on hand-drawn portraits they were not chosen on (4 folds, ${cvTest} cells; twelve portraits is thin): ` + [10, 25, 50, 100].map(k => `${k} masks fix ${cvTotals[k]} (${pct(cvTotals[k], Math.max(1, cvTest))})`).join('; '));
+const cvTotals = { 10: 0, 25: 0, 50: 0, 100: 0, 200: 0, 300: 0 }; let cvTest = 0;
+for (let fold = 0; fold < 4; fold++) { const tr = hFail.filter(c => c.portrait % 4 !== fold), te = hFail.filter(c => c.portrait % 4 === fold); const ch = rankMasks(tr, 300); cvTest += te.length;
+  for (const k of [10, 25, 50, 100, 200, 300]) { const best = te.map(c => c.err); for (const L of ch.slice(0, k)) te.forEach((c, i) => { const e = maskError(c, L.ink); if (e < best[i]) best[i] = e; }); cvTotals[k] += best.filter(e => e <= TOL2).length; } }
+out(`INFO masks chosen on hand-drawn portraits only, counted on hand-drawn portraits they were not chosen on (4 folds, ${cvTest} cells, ${hand.length} portraits; a small corpus): ` + [10, 25, 50, 100, 200, 300].map(k => `${k} masks fix ${cvTotals[k]} (${pct(cvTotals[k], Math.max(1, cvTest))})`).join('; '));
+// the plan's own vocabulary (edges at slopes in every position, thin lines, discs and arcs, dither fills), generated from geometry and learned from nothing
+const fam = familyMasks(); const famErr = fam.map(m => hFail.map(c => maskError(c, m.ink)));
+const famCurve = {}; { const cur = hFail.map(c => c.err), used = new Uint8Array(fam.length); let fixed = 0; const byFam = {};
+  for (let s = 0; s < 300; s++) { let bi = -1, bf = -1, bs = -1; for (let li = 0; li < fam.length; li++) { if (used[li]) continue; let f = 0, sse = 0; for (let k = 0; k < hFail.length; k++) { const e = famErr[li][k]; if (e < cur[k]) { sse += cur[k] - e; if (cur[k] > TOL2 && e <= TOL2) f++; } } if (f > bf || (f === bf && sse > bs)) { bf = f; bs = sse; bi = li; } }
+    if (bi < 0 || (bf === 0 && bs <= 0)) break; used[bi] = 1; fixed += bf; byFam[fam[bi].family] = (byFam[fam[bi].family] || 0) + bf; for (let k = 0; k < hFail.length; k++) if (famErr[bi][k] < cur[k]) cur[k] = famErr[bi][k]; famCurve[s + 1] = fixed; }
+  famCurve.byFamily = byFam; }
+const fc = [10, 25, 50, 100, 200, 300].filter(n => famCurve[n] !== undefined).map(n => `${n}: ${famCurve[n]} (${pct(famCurve[n], hFail.length)})`);
+out(`INFO the plan's own vocabulary (${fam.length} candidate glyphs from geometry: edges at slopes in every position, thin lines, discs and rings of radius 4, 8 and 16, dither fills), best masks chosen on the hand-drawn shape-gap cells, so slightly optimistic: ${fc.join('; ')}; which families the fixes came from: ${Object.entries(famCurve.byFamily || {}).map(([k, v]) => k + ' ' + v).join(', ')}`);
+// the same vocabulary, chosen on 3 of 4 hand-drawn folds and counted on the fourth
+const famCv = { 10: 0, 25: 0, 50: 0, 100: 0, 200: 0 }; let famTest = 0;
+for (let fold = 0; fold < 4; fold++) { const trI = [], teI = []; hFail.forEach((c, i) => (c.portrait % 4 !== fold ? trI : teI).push(i)); famTest += teI.length; const cur = trI.map(i => hFail[i].err), used = new Uint8Array(fam.length), order = [];
+  for (let s = 0; s < 200; s++) { let bi = -1, bf = -1, bs = -1; for (let li = 0; li < fam.length; li++) { if (used[li]) continue; let f = 0, sse = 0; trI.forEach((i, k) => { const e = famErr[li][i]; if (e < cur[k]) { sse += cur[k] - e; if (cur[k] > TOL2 && e <= TOL2) f++; } }); if (f > bf || (f === bf && sse > bs)) { bf = f; bs = sse; bi = li; } }
+    if (bi < 0 || (bf === 0 && bs <= 0)) break; used[bi] = 1; order.push(bi); trI.forEach((i, k) => { if (famErr[bi][i] < cur[k]) cur[k] = famErr[bi][i]; }); }
+  for (const k of [10, 25, 50, 100, 200]) { const best = teI.map(i => hFail[i].err); for (const li of order.slice(0, k)) teI.forEach((i, j) => { if (famErr[li][i] < best[j]) best[j] = famErr[li][i]; }); famCv[k] += best.filter(e => e <= TOL2).length; } }
+out(`INFO the same vocabulary chosen on three folds and counted on the fourth (${famTest} cells): ` + [10, 25, 50, 100, 200].map(k => `${k}: ${famCv[k]} (${pct(famCv[k], Math.max(1, famTest))})`).join('; '));
 // colour gaps by slot
 const colourBySlot = {}; for (const c of cells) if (c.kind === 'colour') colourBySlot[slots[c.idx]] = (colourBySlot[slots[c.idx]] || 0) + 1;
 const ideal2 = {}; for (const c of cells) if (c.kind === 'colour') { const s = slots[c.idx]; (ideal2[s] ||= []).push(c.ideal2rms); }
@@ -102,5 +118,5 @@ fs.mkdirSync(path.join(ROOT, 'build'), { recursive: true }); fs.mkdirSync(path.j
 fs.writeFileSync(path.join(ROOT, 'portrait', 'gap-report.txt'), lines.join('\n') + '\n'); console.log(lines.join('\n'));
 const vc = sheet(hand.slice(0, 6).map(h => h.px).concat(Array.from({ length: 6 }, (_, i) => makePortrait(i + 1).px)), 2, 3); fs.writeFileSync(path.join(ROOT, 'portrait', 'visual-check.png'), pngRGB(vc.W, vc.H, vc.rgb));
 const sheet0 = contactSheet(Array.from({ length: 40 }, (_, i) => i + 1), 8); fs.writeFileSync(path.join(ROOT, 'portrait', 'corpus-sheet.png'), pngRGB(sheet0.W, sheet0.H, sheet0.rgb));
-fs.writeFileSync(path.join(ROOT, 'portrait', 'gap-analysis.json'), JSON.stringify({ corpus: { portraits: N, cells: cells.length, generator: 'tools/portrait/corpus.mjs' }, toleranceRMS: TOL, glyphs: { existing: all.length, pictorial: pict.length }, handDrawn: { portraits: hand.length, cells: hcells.length, withinTolerance: hOk, shapeGaps: hShape, colourGaps: hColour, upperBoundTwoColour: hUpper, shapeGapCellsForMasks: hFail.length, handOnlyCrossValidation: { cells: cvTest, fixedByMasks: cvTotals }, gainCurveGeneratedMasks: hFix }, upperBoundTwoColour: upper, gainCurveTrain: picks.map(p => p.cumFixed), gainCurveHeldOut: heldFix, heldOutCells: testF.length, trainCells: shapeTrain, withinTolerance: { all: okAll, pictorial: okPict, of: cells.length }, shapeGaps: shape, colourGaps: colour, meanRMS: +(sumAll / cells.length).toFixed(2), worstRMS: +worst.toFixed(1),
+fs.writeFileSync(path.join(ROOT, 'portrait', 'gap-analysis.json'), JSON.stringify({ corpus: { portraits: N, cells: cells.length, generator: 'tools/portrait/corpus.mjs' }, toleranceRMS: TOL, glyphs: { existing: all.length, pictorial: pict.length }, handDrawn: { portraits: hand.length, cells: hcells.length, withinTolerance: hOk, shapeGaps: hShape, colourGaps: hColour, upperBoundTwoColour: hUpper, shapeGapCellsForMasks: hFail.length, handOnlyCrossValidation: { cells: cvTest, fixedByMasks: cvTotals }, vocabulary: { candidates: fam.length, chosenOnCorpus: famCurve, crossValidated: famCv, cells: famTest }, gainCurveGeneratedMasks: hFix }, upperBoundTwoColour: upper, gainCurveTrain: picks.map(p => p.cumFixed), gainCurveHeldOut: heldFix, heldOutCells: testF.length, trainCells: shapeTrain, withinTolerance: { all: okAll, pictorial: okPict, of: cells.length }, shapeGaps: shape, colourGaps: colour, meanRMS: +(sumAll / cells.length).toFixed(2), worstRMS: +worst.toFixed(1),
   ranking: picks.slice(0, 40).map(p => ({ rank: p.rank, fixes: p.fixed, cumulativeFixed: p.cumFixed, slots: p.slots, ...describe(p.mask), thumbnail: thumb(p.mask) })) }, null, 1) + '\n');

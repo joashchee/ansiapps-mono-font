@@ -58,12 +58,14 @@ INFO #37: fixes 3 cells (cumulative 215, 39.2%); coverage 38%, centroid x 1.3 y 
 INFO #38: fixes 3 cells (cumulative 218, 39.8%); coverage 55%, centroid x 3.5 y 4.1, axis 98 degrees, elongation 1.1; slots cheek 3
 INFO #39: fixes 3 cells (cumulative 221, 40.3%); coverage 83%, centroid x 3.5 y 7.9, axis 89 degrees, elongation 2; slots eye 3
 INFO #40: fixes 3 cells (cumulative 224, 40.9%); coverage 44%, centroid x 5.5 y 8.5, axis 90 degrees, elongation 3.6; slots side 3
-== hand-drawn corpus (portrait/hand: 12 portraits drawn pixel by pixel by Claude, 384 cells) ==
-INFO existing glyphs: 270 of 384 cells within tolerance (70.3%), mean RMS 14.5; any two-colour glyph set at most 359 (93.5%)
-INFO over tolerance: shape gaps 89, colour gaps 25
-INFO by cell, share within tolerance: row 0: 100.0% 66.7% 100.0% 100.0% 100.0% 100.0% 75.0% 100.0% | row 1: 100.0% 25.0% 8.3% 58.3% 58.3% 8.3% 33.3% 100.0% | row 2: 100.0% 33.3% 91.7% 91.7% 100.0% 100.0% 58.3% 100.0% | row 3: 100.0% 33.3% 41.7% 25.0% 25.0% 58.3% 58.3% 100.0%
-INFO the masks chosen on the first 80 generated portraits, on the 89 shape-gap cells of the hand-drawn ones (a different source of contours): 10 masks fix 1 (1.1%); 25 masks fix 1 (1.1%); 50 masks fix 5 (5.6%); 100 masks fix 7 (7.9%); 200 masks fix 8 (9.0%); all 279: 9 (10.1%)
-INFO masks chosen on hand-drawn portraits only, counted on hand-drawn portraits they were not chosen on (4 folds, 89 cells; twelve portraits is thin): 10 masks fix 21 (23.6%); 25 masks fix 23 (25.8%); 50 masks fix 30 (33.7%); 100 masks fix 30 (33.7%)
+== hand-drawn corpus (portrait/hand: 25 portraits drawn pixel by pixel by Claude, 800 cells) ==
+INFO existing glyphs: 558 of 800 cells within tolerance (69.8%), mean RMS 14.1; any two-colour glyph set at most 746 (93.3%)
+INFO over tolerance: shape gaps 188, colour gaps 54
+INFO by cell, share within tolerance: row 0: 96.0% 68.0% 72.0% 80.0% 88.0% 84.0% 76.0% 96.0% | row 1: 92.0% 52.0% 8.0% 48.0% 56.0% 24.0% 56.0% 96.0% | row 2: 96.0% 60.0% 80.0% 76.0% 96.0% 92.0% 72.0% 100.0% | row 3: 100.0% 32.0% 48.0% 40.0% 48.0% 56.0% 44.0% 100.0%
+INFO the masks chosen on the first 80 generated portraits, on the 188 shape-gap cells of the hand-drawn ones (a different source of contours): 10 masks fix 2 (1.1%); 25 masks fix 2 (1.1%); 50 masks fix 7 (3.7%); 100 masks fix 13 (6.9%); 200 masks fix 14 (7.4%); all 279: 15 (8.0%)
+INFO masks chosen on hand-drawn portraits only, counted on hand-drawn portraits they were not chosen on (4 folds, 188 cells, 25 portraits; a small corpus): 10 masks fix 18 (9.6%); 25 masks fix 25 (13.3%); 50 masks fix 29 (15.4%); 100 masks fix 45 (23.9%); 200 masks fix 45 (23.9%); 300 masks fix 45 (23.9%)
+INFO the plan's own vocabulary (1219 candidate glyphs from geometry: edges at slopes in every position, thin lines, discs and rings of radius 4, 8 and 16, dither fills), best masks chosen on the hand-drawn shape-gap cells, so slightly optimistic: 10: 35 (18.6%); 25: 53 (28.2%); 50: 62 (33.0%); which families the fixes came from: edge 50, line 5, disc 7, ring 0
+INFO the same vocabulary chosen on three folds and counted on the fourth (188 cells): 10: 22 (11.7%); 25: 25 (13.3%); 50: 30 (16.0%); 100: 34 (18.1%); 200: 34 (18.1%)
 == colour gaps (a cell with three or more colours; the fix is a better split across neighbouring cells, or the Text style, not a glyph) ==
 INFO by slot: eye 87 (best two-colour RMS 25), mouth 81 (best two-colour RMS 26), jaw 55 (best two-colour RMS 25), cheek 37 (best two-colour RMS 26), nose 28 (best two-colour RMS 25), hair 14 (best two-colour RMS 23), bridge 8 (best two-colour RMS 25), neck 3 (best two-colour RMS 26)
 == not run ==

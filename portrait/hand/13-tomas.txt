@@ -1,0 +1,48 @@
+name tomas: a man with a small head and plenty of backdrop, short brown hair, small features, sloped shoulders
+skin E4B48C
+hair 6A4A30
+cloth 54709A
+bg B8C4A8
+lip B05C58
+........ ........ ........ ........
+~7
+........ ........ ......kk kkkkkkkk
+........ ........ ....kkii iiiiiiii
+........ ........ ...kiiii iihhhhhh
+........ ........ ..kiiiii hhhiiiii
+........ ........ ..kiiiii iiiiiiii
+~5
+........ ........ ..kiiiii iiiiiiii
+........ ........ ..kiijjj jjjjjjjj
+........ ........ ..kibbbb bbbbbbbb
+........ ........ ..bbbbbb aaaaaaaa
+........ ........ ..bbbbbb aaaaaaaa
+........ ........ ..bbbbbb bbbbbbbb
+........ ........ ..bbbkkk kkkkbbbb
+........ ........ ..bbbbbb bbbbbbbb
+........ ........ ..bbbbbb bbbbbbbb
+........ ........ ..bbbbxx xxxxbbbb
+........ ........ ..bbbbbb bbxxbbbb
+........ ........ ..bbbbbb bbxxbbbb
+........ ......cb bbbbbbbb bbbbbbbc
+~7
+........ ........ bbbbbbbb bbbbbbbc
+........ ........ bbbbbbbb bbbbbbcc
+........ ........ .bbbbbbb bbbbbbbb
+~6
+........ ........ ..bbbbbb bbbbqqqq
+........ ........ ..bbbbbb bbbbbbbb
+~1
+........ ........ ....bbbb bbbbbbbb
+........ ........ ....bbbb bbbbbbbb
+........ ........ ......bb bbbbbbbb
+........ ........ .....ccc cccccccc
+........ ........ ......cc cccccccc
+........ ........ ........ .ccccccc
+........ ........ ........ ..dddddd
+~1
+........ ........ ....vvvv vvdddddd
+........ ....vvvv vvvvvvvv vvvvdddd
+........ ..vvvvvv vvvvvvvv vvvvvvdd
+........ vvvvvvvv vvvvvvvv vvvvvvvv
+~2

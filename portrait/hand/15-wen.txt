@@ -1,0 +1,42 @@
+name wen: a person with a long narrow face, long straight dark hair framing it, a long chin, a faint mouth
+skin EACBA8
+hair 1C1A22
+cloth 6A7AA0
+bg A8A0C0
+lip B86878
+........ ........ ........ ........
+~2
+........ ........ ......kk kkkkkkkk
+........ ........ ....kkii iiiiiiii
+........ ........ ...kiiii hhhhhhhh
+........ ........ ..kiiiii iiiiiiii
+~8
+........ ........ kiiibbbb aaaaaaaa
+~3
+........ ........ kiiibbbb bbbbbbbb
+........ ........ kiiibbkk kkkkbbbb
+........ ........ kiiibbbb bbbbbbbb
+........ ........ kiiibbbb xxxxxxbb
+........ ........ kiiibbbb bbxxbbbb
+~1
+........ ........ kiiibbbb bbbbbbbb
+~5
+........ ........ kiiibbbb bbbbbbbc
+~7
+........ ........ kiiibbbb bbbbbbcc
+........ ........ kiiibbbb bbbbbbbb
+~6
+........ ........ kiiibbbb bbbbqqqq
+........ ........ kiiibbbb bbbbbbbb
+~4
+........ ........ kiiiibbb bbbbbbbb
+........ ........ kiiiiibb bbbbbbbb
+........ ........ kiiiiicc cccccccc
+........ ........ kiiiiiic cccccccc
+........ ........ kiiiiiii cccccccc
+........ ........ kiiiiiii dddddddd
+~1
+........ ........ kiiivvvv vvdddddd
+........ ......ii vvvvvvvv vvvvdddd
+........ ....iivv vvvvvvvv vvvvvvdd
+........ ..iivvvv vvvvvvvv vvvvvvvv
