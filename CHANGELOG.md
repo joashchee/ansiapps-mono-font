@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- 2026-11-25: decided: ansiapps mono font is the default shipped font for all ansiapps and r3i6nos (r36s) apps; the "offer it" roadmap item became a rated adoption item, blocked on Phase 1 and the legacy set.
 - 2026-11-25: true colour expected: the font stays one-bit with no colour tables; the portrait maker's cells hold RGB (quantised on export), the fitter solves for colour, the Tone family favours fine coverage steps, and the Font Browser gains a Colour page.
 - 2026-11-25: portrait glyph set approved (U+F0A00 to U+F10FF; stylised, eyes in row 1; glyph plus fg and bg palette colours per cell; no photo conversion; Text style allowed); the maker is a layered part picker modelled on a public itch.io tool as a feature reference only, none of its assets used.
 - 2026-11-25: portrait glyph set planned (`docs/PORTRAIT-GLYPHS.md`): 64 x 64 px portraits are 8 x 4 cells, existing glyphs first, a layered supplementary set (about 420-610 glyphs) chosen by gap analysis; four roadmap items added, octants added to the legacy-computing item. Nothing drawn.

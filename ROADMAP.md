@@ -67,12 +67,16 @@ has the principles each item serves.
 - [ ] [M] Replace the interim font in BitArmy and drop it; update
   `docs/IOS-THEME.md`, the About credits and the licence check; close A-007's
   font half.
-- [ ] [S] Offer it to r3i6nos and MyAiTwin as the replacement for R3i6nos
-  Mono's CC BY-SA 256 (the maintainer's call; their generated tables are
-  adaptations of the VGA font, which a clean-room font would end).
+- [ ] [M] Adopt it as the default shipped font in every ansiapps app and
+  every r3i6nos (r36s) app, replacing R3i6nos Mono's CC BY-SA 256 (decided
+  2026-11-25; their generated tables are adaptations of the VGA font, which a
+  clean-room font ends). Per app: bundle, licence and About credits, drop the
+  old font. Blocked on Phase 1 and the legacy set (and BitArmy's item above).
 
 ## Done
 
+- [x] Decided the font is the default shipped font for all ansiapps and
+  r3i6nos (r36s) apps (2026-11-25).
 - [x] Decided where it lives: this repository, `~/Coding/ansiapps-mono-font`
   (2026-11-25).
 - [x] Approved the Plane 15 block layout for R36S Rogue's glyphs, tile sizes
