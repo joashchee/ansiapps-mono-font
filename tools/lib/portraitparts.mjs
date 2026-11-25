@@ -36,7 +36,7 @@ export function parseTiles(text, file = '?') {
   const tiles = []; let cur = null; const flush = () => { if (cur) { tiles.push(cur); cur = null; } };
   for (const raw of text.split('\n')) {
     const l = raw.trimEnd(); if (l.startsWith('#')) continue;
-    const m = /^tile\s+(nose|bridge|mouth)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
+    const m = /^tile\s+(nose|bridge|mouth|chin|collar)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
     if (m) { flush(); cur = { family: m[1], id: m[2], top: +m[3], rows: [] }; continue; }
     if (l === '') { flush(); continue; }
     if (!cur) throw new Error(`${file}: row outside a tile: "${l}"`);
@@ -84,5 +84,14 @@ export function nosemouthParts(base = 0xF0E40) {
   const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01)), out = [], hs = list.map(t => ({ ...t, ...halves(t) }));
   hs.forEach((t, i) => out.push(makeGlyph(base + i, t.L, { name: `portrait.nosemouth.${t.id}.L`, source: 'portrait:nosemouth', joiner: border(t.L) })));
   hs.forEach((t, i) => out.push(makeGlyph(base + hs.length + i, t.R, { name: `portrait.nosemouth.${t.id}.R`, source: 'portrait:nosemouth', joiner: border(t.R) })));
+  return out;
+}
+
+// ---- the chin family (the high-mouth layout, row 3): the chin lines in src/portrait/chin.tiles, each split into a left and a right part -------
+export function chinParts(base = 0xF0E80) {
+  const tiles = parseTiles(fs.readFileSync(path.join(ROOT, 'src', 'portrait', 'chin.tiles'), 'utf8'), 'src/portrait/chin.tiles').filter(t => t.family === 'chin');
+  const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01)), hs = tiles.map(t => ({ ...t, ...halves(t) })), out = [];
+  hs.forEach((t, i) => out.push(makeGlyph(base + i, t.L, { name: `portrait.chin.${t.id}.L`, source: 'portrait:chin', joiner: border(t.L) })));
+  hs.forEach((t, i) => out.push(makeGlyph(base + hs.length + i, t.R, { name: `portrait.chin.${t.id}.R`, source: 'portrait:chin', joiner: border(t.R) })));
   return out;
 }

@@ -24,7 +24,7 @@ Everything else is code, in `tools/lib/`:
 | `compose.mjs` | Latin accents: a drawn base and a drawn mark, by Unicode decomposition |
 | `ui.mjs` | UI and status glyphs under the registry names (`data/registry-names.json`, names only), Plane 16 |
 | `edgeprofile.mjs`, `portrait.mjs` | edge classes and the smooth-join test of 8 x 16 cells; the portrait parts against the 8 x 4 grid in `data/portrait-slots.json`, and the sidecar |
-| `portraitparts.mjs` | the portrait parts: every eye layer x brow layer (`src/portrait/eyes.layers`) and the mirrored right eyes; the nose, bridge and mouth tiles split into left and right halves (`nose.tiles`, `mouth.tiles`); the nose-and-mouth products composed from them |
+| `portraitparts.mjs` | the portrait parts: every eye layer x brow layer (`src/portrait/eyes.layers`) and the mirrored right eyes; the nose, bridge and mouth tiles split into left and right halves (`nose.tiles`, `mouth.tiles`); the nose-and-mouth products composed from them; the chin and collar layers (`chin.tiles`) and their products |
 | `glyphset.mjs` | puts them together, fractions, stroke letters, the notdef box |
 
 Data (facts, no artwork): `data/unicode-names.json` and `data/cp437*.json` come from

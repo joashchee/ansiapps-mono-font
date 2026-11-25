@@ -171,8 +171,8 @@
    "sided": true,
    "mirrored": false,
    "colour": {
-    "ink": "skin",
-    "paper": "collar"
+    "ink": "skin shade (lighter than the line colour)",
+    "paper": "skin"
    }
   }
  },
@@ -2650,6 +2650,188 @@
     "left": "complex:0011111000000010"
    },
    "joiner": true
+  },
+  {
+   "name": "portrait.chin.round.L",
+   "codePoint": 986752,
+   "family": "chin",
+   "kind": "chin.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@7+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.square.L",
+   "codePoint": 986753,
+   "family": "chin",
+   "kind": "chin.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@7+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.pointed.L",
+   "codePoint": 986754,
+   "family": "chin",
+   "kind": "chin.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@7+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.cleft.L",
+   "codePoint": 986755,
+   "family": "chin",
+   "kind": "chin.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0001100010000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.double.L",
+   "codePoint": 986756,
+   "family": "chin",
+   "kind": "chin.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0000001001000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.soft.L",
+   "codePoint": 986757,
+   "family": "chin",
+   "kind": "chin.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@7+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.jagged.L",
+   "codePoint": 986758,
+   "family": "chin",
+   "kind": "chin.L",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.chin.round.R",
+   "codePoint": 986759,
+   "family": "chin",
+   "kind": "chin.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@7+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.square.R",
+   "codePoint": 986760,
+   "family": "chin",
+   "kind": "chin.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@7+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.pointed.R",
+   "codePoint": 986761,
+   "family": "chin",
+   "kind": "chin.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@7+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.cleft.R",
+   "codePoint": 986762,
+   "family": "chin",
+   "kind": "chin.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0001100010000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.double.R",
+   "codePoint": 986763,
+   "family": "chin",
+   "kind": "chin.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0000001001000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.soft.R",
+   "codePoint": 986764,
+   "family": "chin",
+   "kind": "chin.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@7+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.chin.jagged.R",
+   "codePoint": 986765,
+   "family": "chin",
+   "kind": "chin.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
   }
  ],
  "compatibility": [
@@ -2919,9 +3101,9 @@
    "b": "chin.L",
    "dir": "v",
    "partsA": 28,
-   "partsB": 0,
-   "compatible": 0,
-   "of": 0
+   "partsB": 7,
+   "compatible": 196,
+   "of": 196
   },
   {
    "a": "nosemouth.R",
@@ -2937,9 +3119,9 @@
    "b": "chin.R",
    "dir": "v",
    "partsA": 28,
-   "partsB": 0,
-   "compatible": 0,
-   "of": 0
+   "partsB": 7,
+   "compatible": 196,
+   "of": 196
   },
   {
    "a": "cheek.R",
@@ -2991,7 +3173,7 @@
    "b": "chin.L",
    "dir": "h",
    "partsA": 0,
-   "partsB": 0,
+   "partsB": 7,
    "compatible": 0,
    "of": 0
   },
@@ -2999,16 +3181,16 @@
    "a": "chin.L",
    "b": "chin.R",
    "dir": "h",
-   "partsA": 0,
-   "partsB": 0,
-   "compatible": 0,
-   "of": 0
+   "partsA": 7,
+   "partsB": 7,
+   "compatible": 19,
+   "of": 49
   },
   {
    "a": "chin.R",
    "b": "jaw.R",
    "dir": "h",
-   "partsA": 0,
+   "partsA": 7,
    "partsB": 0,
    "compatible": 0,
    "of": 0

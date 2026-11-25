@@ -111,9 +111,8 @@ has the principles each item serves.
 - [x] Decided by the maintainer (2026-11-25): the **high-mouth layout** is adopted ("mouth up looks so much better"): nose and mouth
   together in row 2, row 3 for chin, neck and collar (`docs/PORTRAIT-PARTS.md`, "The chin under the mouth: tested").
 - [x] Nose-and-mouth family approved by the maintainer (2026-11-25): 4 noses x 7 mouths, 56 glyphs, U+F0E40-F0E77, two grids in `data/portrait-slots.json`.
-- [ ] [M] The chin family for row 3 (two cells wide, skin on collar colour: chin and neck as ink, collar as paper), a few forms drawn as
-  tiles, under the edge checks beside the jaw and neck cells. Design needs a look before approval.
-- [ ] [M] Next families, a batch each and each approved before the next: jaw contours, hair, cheeks, sides and neck (`docs/PORTRAIT-PARTS.md`). These have edges that touch, so the new edge-profile checks apply to them.
+- [x] Chin family approved by the maintainer (2026-11-25): 7 chin lines, 14 glyphs, U+F0E80-F0E8D, in a soft skin-shade ink ("much better" than the dark line colour).
+- [ ] [M] Next families, a batch each and each approved before the next: jaw contours (skin on the backdrop, beside the chin tile), hair (rows 0 and 1 for the low-eyes layout too), cheeks, sides and neck (`docs/PORTRAIT-PARTS.md`). These have edges that touch, so the new edge-profile checks apply to them.
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
   approved them as the targets. The gap between left and right is what the supplementary glyphs and the

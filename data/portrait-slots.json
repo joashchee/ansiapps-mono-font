@@ -171,8 +171,8 @@
       "sided": true,
       "mirrored": false,
       "colour": {
-        "ink": "skin",
-        "paper": "collar"
+        "ink": "skin shade (lighter than the line colour)",
+        "paper": "skin"
       }
     }
   },

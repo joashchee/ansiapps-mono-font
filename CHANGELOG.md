@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 2026-11-25: the maintainer approved the chin family with its soft skin-shade ink.
+
+- 2026-11-25: the chin family drafted and then changed at the maintainer's look (pending approval): `src/portrait/chin.tiles`, 7 chin lines (round, square, pointed, cleft, double, soft, jagged) as `portrait.chin.<chin>.L/.R` at U+F0E80-F0E8D (14 glyphs). The collar and neck lines first drawn (28 products, 56 glyphs) were removed because they distracted, and the chin's ink became a soft skin shade (`data/portrait-slots.json`, the chin's colour role) because a line in the dark line colour read as a second mouth. Every nose-and-mouth part joins every chin (196 of 196 pairs). `portrait/chin-sheet.png` (each chin in both inks), `portrait/chin-in-context.png`. 2,465 glyphs, 0 FAIL, 21 tests pass; one provenance row pending.
+
 - 2026-11-25: the nose-and-mouth family built (pending approval): 4 noses (small, wide, pointed, upturned) x 7 mouths (neutral, smile, grin, frown, open, smirk, tusks), composed at tile level from the approved tiles (the nose cut to at most 8 rows, the mouth with its lowest ink on row 14, a blank row between them) as `portrait.nosemouth.<nose>_<mouth>.L/.R` at U+F0E40-F0E77 (56 glyphs). `data/portrait-slots.json` now carries two layouts, `high` (nose and mouth in row 2, chin in row 3) and `standard`, and the adjacency and edge checks cover both (302 joins measured, none bends; every part has a partner). The collision check caught that a long nose cut to eight rows equals the small nose, so the long nose was swapped for the upturned one. `portrait/nosemouth-all.png`, `portrait/nosemouth-in-context.png`. 2,451 glyphs, 0 FAIL, 21 tests pass; one provenance row pending.
 
 - 2026-11-25: decided by the maintainer: the high-mouth layout is adopted (nose and mouth together in row 2, chin, neck and collar in row 3), after the mouth-up test looked "so much better". Roadmap: build the nose-and-mouth product family and the chin family; the two grids go into `data/portrait-slots.json`. Mouth tiles committed.
