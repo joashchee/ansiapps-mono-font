@@ -5,12 +5,10 @@ few hours to a day, **L** several days, **XL** a week or more. Moved here
 from BitArmy's roadmap (section 3b) on 2026-11-25. `docs/DESIGN-BRIEF.md`
 has the principles each item serves.
 
-- [ ] [M] Decide where it lives (own repo, `bitarmy-font/`, or shared with
-  r3i6nos), its working name and reserved font name, and the licence
-  split; write the design brief with the metrics (ascent, descent, cap
-  and x-heights, stem, side bearings, accent room, the reserved top and
-  bottom rows) and the legibility goals above, for the maintainer to
-  approve.
+- [ ] [M] Choose the working name and the reserved font name, and fix the
+  metrics in the brief (ascent, descent, cap and x-heights, stem, side
+  bearings, accent room, the reserved top and bottom rows), by drawing the
+  confusables first; the maintainer approves.
 - [ ] [L] The build and the checks, before any glyph: pixel source format,
   generator to OpenType, WOFF2, PCF/BDF/PSF and the Rust table; coverage
   report; metrics linter; collision and seam tests; confusables matrix;
