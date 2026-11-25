@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-11-25: Plane 15 exits and landmarks block U+F0200-F021E drafted (31 of the 325 IDs, `src/glyphs/game-landmarks.glyphs`), pending approval. 1313 glyphs, 0 FAIL.
+
 - 2026-11-25: Plane 15 walls and barriers block U+F0100-F011D drafted (30 of the 325 IDs, `src/glyphs/game-walls.glyphs`), pending approval. 1282 glyphs, 0 FAIL.
 
 - 2026-11-25: fixed a crash in the new Font Browser (found on the Mac: pressing T to open the Text page trapped in `Canvas.rect`, which built a reversed range when a glyph was wholly past the right edge of the 640-pixel screen). `rect` now clips. All 14 pages and the main menu, Keymap and theme dialogs were then drawn headlessly with `--shot` without a trap; the Text page's long lines are cut at the screen edge by design.

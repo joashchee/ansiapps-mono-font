@@ -60,7 +60,7 @@ has the principles each item serves.
   drafted (bands of 5, 6 and 5 rows). Left: octants (Unicode 16; blocked on adding its
   character names to `data/`, the generator uses Python's Unicode 13), the rest of the
   eighths, the remaining arrows and technical symbols.
-- [ ] [L] Game glyphs for R36S Rogue in Plane 15 (started 2026-11-25: terrain block (32, approved) and walls block (30, approved), 62 of 325; exits, actors, items, effects, status marks and tiles left), after Phase 1 and the
+- [ ] [L] Game glyphs for R36S Rogue in Plane 15 (started 2026-11-25: terrain block (32, approved) and walls block (30, approved) and exits and landmarks block (31, approved), 93 of 325; actors, items, effects, status marks and tiles left), after Phase 1 and the
   legacy set (unblocked: layout approved; waits on the maintainer's approval of Phase 1
   so the rest is drawn in the approved style): the 325 single-cell glyph IDs
   (terrain, walls, landmarks, actors, items, effects, status marks), then
