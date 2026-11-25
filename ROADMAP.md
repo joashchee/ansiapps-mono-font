@@ -123,7 +123,8 @@ has the principles each item serves.
 - [x] Seven hanging-hair forms and the hair colour rule approved by the maintainer (2026-11-25): bob, long, wave, straight, curly, puff, flip; hair must differ from the skin by a Lab delta E of 20.
 - [x] Lips and makeup approved by the maintainer (2026-11-25): five fuller lips, four larger eyes, red and rose lip colours ("the colour on the lips definitely helps a lot"). The lip colour also colouring the nose line is handled by option 1: keep the cell as it is and recommend muted inks.
 - [x] More lash and brow forms approved by the maintainer (2026-11-25): four lash eyes (lashlong, lashbottom, flutter, dolly) and five brows (soft, bushy, sad, short, none); 16 eyes x 10 brows = 160 products, 100 new at U+F1200.
-- [ ] [M] Still to make less masculine and more varied: a ponytail or hair tied up at the side, earrings (a third colour: accessories parts); a fringe wants the low-eyes layout.
+- [x] Ponytail or tied hair at the side tried and dropped (2026-11-25): two forms drawn, the maintainer could not see the difference from the existing hanging hair, so no glyphs were spent on them. Colour does the work (red lips against dark ones read as feminine), so prefer colour rules over near-duplicate shapes.
+- [ ] [M] Still to make less masculine and more varied: earrings (a third colour: accessories parts); a fringe wants the low-eyes layout.
 - [ ] [M] More headgear and the low-eyes layout's rows 0 and 1 (tall hats, helms, an afro, hair that reaches row 1), after the hair tops are approved.
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
