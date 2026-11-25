@@ -25,8 +25,23 @@ export function classOf(bits) {
   return 'complex:' + bits.join('');
 }
 export const isFlat = bits => bits.every(b => b === bits[0]);
-/** Two touching edges join when they are the same pattern pixel for pixel. */
-export const compatible = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]);
+/**
+ * Two touching edges join when they are the same pattern pixel for pixel. With a step (a sloped silhouette contour), they also join when
+ * each has a single boundary between ink and paper, in the same direction, and the boundaries lie at most `step` pixels apart: on a
+ * diagonal, two neighbouring columns of one tile differ by a pixel or two.
+ */
+export function compatible(a, b, step = 0, taper = false) {
+  if (a.length !== b.length) return false;
+  if (a.every((v, i) => v === b[i])) return true;
+  if (!step) return false;
+  const x = boundary(a), y = boundary(b);
+  if (!x || !y || x.dir !== y.dir || Math.abs(x.at - y.at) > step) return false;
+  // a taper: the lower edge may start inside the upper one but not outside it (a jaw no broader than the cheeks above). For the left edge of a
+  // face, paper then ink (dir -1, the boundary's first value is paper), the face is wider the earlier the ink starts, so the lower boundary must
+  // be at the same column or later; for the right edge, ink then paper (dir 1), the face is wider the later the ink ends, so at the same column or earlier.
+  if (taper) return x.dir === -1 ? y.at >= x.at : y.at <= x.at;
+  return true;
+}
 
 // Where the single boundary between ink and paper lies along a line of pixels, with its direction; null if there is not exactly one.
 function boundary(bits) { let t = -1, n = 0; for (let i = 1; i < bits.length; i++) if (bits[i] !== bits[i - 1]) { t = i; n++; } return n === 1 ? { at: t, dir: bits[0] ? 1 : -1 } : null; }

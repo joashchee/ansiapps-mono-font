@@ -34,12 +34,12 @@
       ],
       [
         "neck.L",
-        "jaw.L",
-        "jaw.L",
+        "jaw.L.a",
+        "jaw.L.b",
         "chin.L",
         "chin.R",
-        "jaw.R",
-        "jaw.R",
+        "jaw.R.b",
+        "jaw.R.a",
         "neck.R"
       ]
     ],
@@ -76,12 +76,12 @@
       ],
       [
         "neck.L",
-        "jaw.L",
-        "jaw.L",
+        "jaw.L.a",
+        "jaw.L.b",
         "mouth.L",
         "mouth.R",
-        "jaw.R",
-        "jaw.R",
+        "jaw.R.b",
+        "jaw.R.a",
         "neck.R"
       ]
     ]
@@ -93,7 +93,8 @@
       "colour": {
         "ink": "hair or neutral dark",
         "paper": "skin"
-      }
+      },
+      "model": "line"
     },
     "bridge": {
       "sided": true,
@@ -101,7 +102,8 @@
       "colour": {
         "ink": "shade",
         "paper": "skin"
-      }
+      },
+      "model": "line"
     },
     "nose": {
       "sided": true,
@@ -109,7 +111,8 @@
       "colour": {
         "ink": "skin shade",
         "paper": "skin"
-      }
+      },
+      "model": "line"
     },
     "mouth": {
       "sided": true,
@@ -117,7 +120,8 @@
       "colour": {
         "ink": "lip",
         "paper": "skin"
-      }
+      },
+      "model": "line"
     },
     "cheek": {
       "sided": true,
@@ -125,7 +129,8 @@
       "colour": {
         "ink": "skin shade",
         "paper": "skin"
-      }
+      },
+      "model": "line"
     },
     "jaw": {
       "sided": true,
@@ -133,7 +138,14 @@
       "colour": {
         "ink": "skin",
         "paper": "backdrop"
-      }
+      },
+      "model": "silhouette",
+      "tiers": [
+        "a",
+        "b"
+      ],
+      "edgeStep": 2,
+      "taper": true
     },
     "hair": {
       "sided": false,
@@ -141,7 +153,8 @@
       "colour": {
         "ink": "hair",
         "paper": "backdrop or skin"
-      }
+      },
+      "model": "hair"
     },
     "side": {
       "sided": true,
@@ -149,7 +162,8 @@
       "colour": {
         "ink": "skin",
         "paper": "backdrop"
-      }
+      },
+      "model": "silhouette"
     },
     "neck": {
       "sided": true,
@@ -157,7 +171,8 @@
       "colour": {
         "ink": "skin shade",
         "paper": "backdrop"
-      }
+      },
+      "model": "silhouette"
     },
     "nosemouth": {
       "sided": true,
@@ -165,7 +180,8 @@
       "colour": {
         "ink": "skin shade",
         "paper": "skin"
-      }
+      },
+      "model": "line"
     },
     "chin": {
       "sided": true,
@@ -173,11 +189,17 @@
       "colour": {
         "ink": "skin shade (lighter than the line colour)",
         "paper": "skin"
-      }
+      },
+      "model": "line"
     }
   },
   "kink": {
     "maxSlopeChange": 1,
     "note": "pixels of change in a contour's slope over two columns (or rows) either side of a seam before the join is called a kink"
-  }
+  },
+  "_models": "Each family has a colour model: 'line' (a line colour on skin: eyes, bridge, nose, mouth, chin, cheeks), 'silhouette' (skin or cloth on the backdrop: jaw, side, neck) and 'hair'. The edge check compares touching edges pixel for pixel only between families of the same model; across models the ink and paper are different colours, so equal patterns would be wrong (a jaw's skin meets a chin's skin along a boundary that is a change of colour, not of pattern). Such joins are counted, not compared.",
+  "_tiers": "A family with tiers has two positions in a row: jaw parts end in _a (the outer cell, column 1 or 6) or _b (the inner cell, column 2 or 5, next to the chin tile), and the kind is jaw.<side>.<tier>, so an inner half is never asked to sit beside the neck.",
+  "_edgeStep": "edgeStep: how many pixels a contour's position may differ between two touching edges, for families whose contours are sloped silhouettes (jaw). Zero (the default) is the exact rule used for the line families: equal patterns pixel for pixel. The kink test still rejects a join whose slope changes by more than 'kink'.",
+  "_taper": "taper: a family whose outline may narrow going down but never widen. Where a taper part sits under a part of the same colour model, the face edge at the top of the lower part must start at or inside the edge at the bottom of the upper one, by at most edgeStep pixels. A jaw broader than the cheeks above it is rejected (maintainer, 2026-11-25: 'some combinations may be awkward when the jaw is broader than the cheeks area above').",
+  "_tierModel": "A family may give its tiers different colour models with tierModel, for example the cheeks: an outer cell that is the face's edge (silhouette) and an inner cell of cheek marks (line). The jaw above all uses silhouette for both tiers."
 }

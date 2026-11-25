@@ -43,10 +43,10 @@ jaw, jaw, neck). A part is one cell glyph with a foreground and background colou
 | Chin (row 3 of the high-mouth layout) | **7 chin lines (round, square, pointed, cleft, double, soft, jagged)**, a line on skin: ink a **soft skin shade**, lighter than the dark line colour of the eyes and the mouth, so the line does not read as a second mouth; two colours; **drawn 2026-11-25** (`src/portrait/chin.tiles`, `portrait.chin.<chin>.L/.R`). The collar and neck lines first drawn were removed at the maintainer's request (they distracted) | **14** | U+F0E80-F0E8D. Rows 3-10. The face's outline and the backdrop are the jaw parts' business; a collar, if wanted, is the neck cells' |
 | Mouth | 14 forms (neutral, smile, grin, frown, open, smirk, small, teeth, tongue, pout, bite, fangs, tusks, surprised), two cells each, **drawn 2026-11-25** (`src/portrait/mouth.tiles`); a beard-covered mouth belongs with the accessories | 28 | a 16 x 16 tile; U+F0E00-F0E1B. Ink is the lip, paper the skin; teeth and tongue are outline and ticks, since a third colour cannot share the cell |
 | Cheeks | 10 (plain, shaded, blush, dimple, freckles, wrinkle, scar, cheekbone, jowl, beard edge), each in a left and a right variant | 20 | tone is mostly colour |
-| Jaw | 12 contours (round, oval, square, narrow, heart, long, wide, double chin, cleft, bearded, orc, elf) x 2 sides | 24 | the contour slopes the plan called Contours; both sides mirrored |
+| Jaw (row 3, either side of the chin) | **12 contours drawn 2026-11-25** (round, oval, square, narrow, heart, long, wide, double, jowls, bearded, orc, elf): each a 16 x 16 tile of two cells, an outer half `_a` (column 1 or 6) and an inner half `_b` (column 2 or 5), the left side drawn and the right its mirror; skin on the backdrop (`src/portrait/jaw.tiles`, `portrait.jaw.<form>_a/_b.L/.R`) | **48** | U+F0A00-F0A2F. The contour is the face's lower outline sloping in from the side to the neck, whose sides are the chin tile's edges
 | Hair (row 0) | 14 styles x the top cells they need (short, fringe, long, curly, bun, mohawk, bald, hat, cap, hood, helm, afro, side-swept, braid), each a row of eight cells | about 60 | pieces repeat across styles: a dome is the same cell in several styles |
 | Sides, neck | 6 ear forms (small, big, pointed, none, hat-covered, earring) x 2 sides, 4 neck and collar forms | 16 | |
-| **Total (proposal)** | | **about 320 with the nose-and-mouth and chin families** | **under the plan's 420 to 610; the eyes count 80 because the right eye is a glyph of its own (the earlier 215 counted the 40 products once)** |
+| **Total (proposal)** | | **about 345 with the nose-and-mouth, chin and jaw families** | **under the plan's 420 to 610; the eyes count 80 because the right eye is a glyph of its own (the earlier 215 counted the 40 products once)** |
 
 Layers become products: a brow band and an eye shape are drawn as separate layers and the build emits
 every combination, so 13 pieces of drawing make 40 glyphs, as the plan describes. Drawing effort is the
@@ -99,6 +99,37 @@ What it needs, not yet done: a second grid, **the low layout**, with hair and he
 and mouth, because only one tile row remains. That means a new family, a combined **nose and mouth** tile (small features low in the
 face, as the baby has), plus hair parts tall enough to fill rows 0 and 1. `data/portrait-slots.json` would carry both grids and a
 portrait would choose one; the edge-profile checks already take the grid as data. Eyes need no new parts.
+
+## Face width: a jaw may not be broader than the cheeks above it (maintainer, 2026-11-25)
+
+Looking at the jaws in the hand-drawn portraits, some pairings look awkward when the jaw is broader than the cheeks above it: the outline
+steps outward at the row boundary. In the context sheets the cheeks are each portrait's own, so the pairing is accidental; once the cheeks
+are parts it must be impossible, so it is a check: the jaw family is a `taper` family (`data/portrait-slots.json`), and a taper part
+under a part of the same colour model must start at or inside the upper part's face edge, by at most the family's edgeStep (2 pixels).
+`test/portrait-edges.test.mjs` runs it on synthetic cheeks and jaws, left and right.
+
+What it asks of the cheeks, which are drawn next: their **outer cell** (column 1 or 6 of rows 1 and 2) is the face's edge, a silhouette
+(skin on the backdrop) like the jaw, in a few widths, and their **inner cell** (column 2 or 5) carries the cheek marks (a line on skin),
+so the cheek family gets two tiers with different colour models (`tierModel`, supported in the checks and not yet used). The jaws' top
+edges, by form, as the column where the skin starts in the outer cell (a smaller column is a broader face): wide 2; heart, orc, bearded 3;
+round, square, double, jowls 4; oval, long 5; narrow 6; elf 7. A jaw joins a cheek whose edge is at the same column or up to two columns
+before it, so **cheek outer widths at columns 2, 4 and 5 (three widths) cover all twelve jaws**, and the broader jaws (wide, heart, orc,
+bearded) need the broadest cheek. A narrower cheek over a broader jaw is exactly the pairing that is rejected.
+
+## Colour models and sloped contours (added with the jaw, 2026-11-25)
+
+Two things the jaw showed about the edge rule, both in `data/portrait-slots.json`:
+
+- **Colour models.** A cell has two colours, but not the same two in every family: the eyes, bridge, nose, mouth, chin and cheeks are
+  *a line on skin* (the `line` model), the jaw, sides and neck *skin or cloth on the backdrop* (`silhouette`), hair its own (`hair`). Equal
+  patterns only mean a continuous contour when both cells use the same colours, so touching edges are compared pixel for pixel
+  only between families of the same model; across models the join is a change of colour, counted in the report and not compared.
+- **Sloped contours.** On a diagonal two neighbouring columns of one tile differ by a pixel or two, so the exact-equality rule would reject
+  a form's own two halves. A family may declare an `edgeStep` (the jaw: 2): two edges with a single boundary in the same direction join
+  if the boundaries are at most that many pixels apart. The kink test still rejects a join whose slope changes by more than 1 pixel
+  over two columns. The line families keep the exact rule, so nothing approved before changed.
+- **Tiers.** A family may have an outer and an inner position in a row (the jaw: columns 1 and 2); its parts end in `_a` or `_b` and the
+  kind is `jaw.L.a`, `jaw.L.b` and so on, so an inner half is never asked to sit beside the neck.
 
 ## The edge-profile checks (built 2026-11-25)
 

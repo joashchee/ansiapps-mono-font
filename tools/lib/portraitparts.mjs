@@ -36,7 +36,7 @@ export function parseTiles(text, file = '?') {
   const tiles = []; let cur = null; const flush = () => { if (cur) { tiles.push(cur); cur = null; } };
   for (const raw of text.split('\n')) {
     const l = raw.trimEnd(); if (l.startsWith('#')) continue;
-    const m = /^tile\s+(nose|bridge|mouth|chin|collar)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
+    const m = /^tile\s+(nose|bridge|mouth|chin|collar|jaw)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
     if (m) { flush(); cur = { family: m[1], id: m[2], top: +m[3], rows: [] }; continue; }
     if (l === '') { flush(); continue; }
     if (!cur) throw new Error(`${file}: row outside a tile: "${l}"`);
@@ -93,5 +93,15 @@ export function chinParts(base = 0xF0E80) {
   const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01)), hs = tiles.map(t => ({ ...t, ...halves(t) })), out = [];
   hs.forEach((t, i) => out.push(makeGlyph(base + i, t.L, { name: `portrait.chin.${t.id}.L`, source: 'portrait:chin', joiner: border(t.L) })));
   hs.forEach((t, i) => out.push(makeGlyph(base + hs.length + i, t.R, { name: `portrait.chin.${t.id}.R`, source: 'portrait:chin', joiner: border(t.R) })));
+  return out;
+}
+
+// ---- the jaw contours (row 3, either side of the chin): a 16 x 16 tile per form, outer half (a) and inner half (b), left side drawn, right side its mirror ----
+export function jawParts(base = 0xF0A00) {
+  const tiles = parseTiles(fs.readFileSync(path.join(ROOT, 'src', 'portrait', 'jaw.tiles'), 'utf8'), 'src/portrait/jaw.tiles').filter(t => t.family === 'jaw');
+  const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01)), left = [];
+  for (const t of tiles) { const h = halves(t); left.push({ id: `${t.id}_a`, rows: h.L }, { id: `${t.id}_b`, rows: h.R }); }
+  const out = left.map((p, i) => makeGlyph(base + i, p.rows, { name: `portrait.jaw.${p.id}.L`, source: 'portrait:jaw', joiner: border(p.rows) }));
+  left.forEach((p, i) => { const m = mirror(p.rows); out.push(makeGlyph(base + left.length + i, m, { name: `portrait.jaw.${p.id}.R`, source: 'portrait:jaw', joiner: border(m) })); });
   return out;
 }

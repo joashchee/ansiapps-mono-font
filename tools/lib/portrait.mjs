@@ -14,11 +14,15 @@ export function parsePartName(name, S = slots()) {
   if (!f) return { error: `unknown family "${family}"` };
   if (f.sided && !side) return { error: `${family} is a sided family: needs .L or .R` };
   if (!f.sided && side) return { error: `${family} has no sides` };
-  return { family, id, side: side || null, kind: f.sided ? `${family}.${side}` : family };
+  let kind = f.sided ? `${family}.${side}` : family;
+  if (f.tiers) { const t = /_([a-z])$/.exec(id); if (!t || !f.tiers.includes(t[1])) return { error: `${family} parts end in _${f.tiers.join(' or _')}` }; kind += '.' + t[1]; }
+  return { family, id, side: side || null, kind };
 }
 export const isPart = g => typeof g.name === 'string' && g.name.startsWith('portrait.');
 
 /** Adjacent kind pairs from the grid: { a, b, dir } with a left of or above b. */
+/** The colour model of a kind: the family's, or its tier's when the family gives its tiers different models (tierModel). */
+export const modelOf = (kind, S) => { const [family, ...rest] = kind.split('.'), f = S.families[family], tier = rest[rest.length - 1]; return (f.tierModel && f.tierModel[tier]) || f.model; };
 export const grids = S => S.layouts ? Object.values(S.layouts) : [S.grid];
 export function adjacencies(S = slots()) {
   const seen = new Map();
@@ -31,7 +35,7 @@ export function adjacencies(S = slots()) {
 
 /** Analyse parts: [{ name, cp, rows, joiner }] -> everything the checks and the sidecar need. */
 export function analyse(parts, S = slots()) {
-  const out = { errors: [], parts: [], holes: [], kinkedOnly: [], kinkedPairs: 0, pairs: 0, matrix: [], mirrorErrors: [], borderNoJoiner: [] };
+  const out = { colourJoins: 0, errors: [], parts: [], holes: [], kinkedOnly: [], kinkedPairs: 0, pairs: 0, matrix: [], mirrorErrors: [], borderNoJoiner: [] };
   const byKind = new Map();
   for (const p of parts) {
     const n = parsePartName(p.name, S); if (n.error) { out.errors.push(`${p.name}: ${n.error}`); continue; }
@@ -42,7 +46,11 @@ export function analyse(parts, S = slots()) {
   const adj = adjacencies(S), need = new Map(); // part -> list of { edge name, neighbour kind, partners }
   const link = (p, side, other, myEdge, theirEdge, dir, first) => {
     const bits = p.edge[myEdge]; if (isFlat(bits)) return; // a flat edge joins any flat fill, which always exists
-    const partners = (byKind.get(other) || []).filter(o => compatible(bits, o.edge[theirEdge]));
+    if (modelOf(other, S) !== modelOf(p.kind, S)) { out.colourJoins++; return; } // a different colour model: not compared
+    const step = Math.max(S.families[p.family].edgeStep || 0, S.families[other.split('.')[0]].edgeStep || 0);
+    // a taper family (the jaw) under another part: the lower edge must not be broader than the upper one (vertical joins only)
+    const lowerIsTaper = dir === 'v' && S.families[(first ? other : p.family).split('.')[0]].taper;
+    const partners = (byKind.get(other) || []).filter(o => compatible(first ? bits : o.edge[theirEdge], first ? o.edge[theirEdge] : bits, step, lowerIsTaper));
     let smooth = 0; for (const o of partners) { const k = first ? kinkAcross(p.rows, o.rows, dir, S.kink.maxSlopeChange) : kinkAcross(o.rows, p.rows, dir, S.kink.maxSlopeChange); if (first) { out.pairs++; if (k === true) out.kinkedPairs++; } if (k !== true) smooth++; }
     if (!need.has(p.name)) need.set(p.name, []); need.get(p.name).push({ side, other, partners: partners.length, smooth });
   };
@@ -50,8 +58,8 @@ export function analyse(parts, S = slots()) {
     const [ea, eb] = dir === 'h' ? ['right', 'left'] : ['bottom', 'top'];
     for (const p of byKind.get(a) || []) link(p, ea, b, ea, eb, dir, true);
     for (const p of byKind.get(b) || []) link(p, eb, a, eb, ea, dir, false);
-    const A = byKind.get(a) || [], B = byKind.get(b) || []; let ok = 0; for (const x of A) for (const y of B) if (compatible(x.edge[ea], y.edge[eb])) ok++;
-    out.matrix.push({ a, b, dir, partsA: A.length, partsB: B.length, compatible: ok, of: A.length * B.length });
+    const A = byKind.get(a) || [], B = byKind.get(b) || []; let ok = 0; const stepAB = Math.max(S.families[a.split('.')[0]].edgeStep || 0, S.families[b.split('.')[0]].edgeStep || 0); for (const x of A) for (const y of B) if (compatible(x.edge[ea], y.edge[eb], stepAB)) ok++;
+    out.matrix.push({ a, b, dir, partsA: A.length, partsB: B.length, compatible: ok, of: A.length * B.length, compared: modelOf(a, S) === modelOf(b, S) });
   }
   for (const [name, needs] of need) { for (const n of needs) if (n.partners === 0) out.holes.push(`${name}: its ${n.side} edge has no partner among ${n.other} parts`); if (needs.length && needs.every(n => n.partners > 0 && n.smooth === 0)) out.kinkedOnly.push(name); }
   // mirrors: the right part of a mirrored family is the left part's picture reversed

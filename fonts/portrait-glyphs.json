@@ -34,12 +34,12 @@
    ],
    [
     "neck.L",
-    "jaw.L",
-    "jaw.L",
+    "jaw.L.a",
+    "jaw.L.b",
     "chin.L",
     "chin.R",
-    "jaw.R",
-    "jaw.R",
+    "jaw.R.b",
+    "jaw.R.a",
     "neck.R"
    ]
   ],
@@ -76,12 +76,12 @@
    ],
    [
     "neck.L",
-    "jaw.L",
-    "jaw.L",
+    "jaw.L.a",
+    "jaw.L.b",
     "mouth.L",
     "mouth.R",
-    "jaw.R",
-    "jaw.R",
+    "jaw.R.b",
+    "jaw.R.a",
     "neck.R"
    ]
   ]
@@ -93,7 +93,8 @@
    "colour": {
     "ink": "hair or neutral dark",
     "paper": "skin"
-   }
+   },
+   "model": "line"
   },
   "bridge": {
    "sided": true,
@@ -101,7 +102,8 @@
    "colour": {
     "ink": "shade",
     "paper": "skin"
-   }
+   },
+   "model": "line"
   },
   "nose": {
    "sided": true,
@@ -109,7 +111,8 @@
    "colour": {
     "ink": "skin shade",
     "paper": "skin"
-   }
+   },
+   "model": "line"
   },
   "mouth": {
    "sided": true,
@@ -117,7 +120,8 @@
    "colour": {
     "ink": "lip",
     "paper": "skin"
-   }
+   },
+   "model": "line"
   },
   "cheek": {
    "sided": true,
@@ -125,7 +129,8 @@
    "colour": {
     "ink": "skin shade",
     "paper": "skin"
-   }
+   },
+   "model": "line"
   },
   "jaw": {
    "sided": true,
@@ -133,7 +138,14 @@
    "colour": {
     "ink": "skin",
     "paper": "backdrop"
-   }
+   },
+   "model": "silhouette",
+   "tiers": [
+    "a",
+    "b"
+   ],
+   "edgeStep": 2,
+   "taper": true
   },
   "hair": {
    "sided": false,
@@ -141,7 +153,8 @@
    "colour": {
     "ink": "hair",
     "paper": "backdrop or skin"
-   }
+   },
+   "model": "hair"
   },
   "side": {
    "sided": true,
@@ -149,7 +162,8 @@
    "colour": {
     "ink": "skin",
     "paper": "backdrop"
-   }
+   },
+   "model": "silhouette"
   },
   "neck": {
    "sided": true,
@@ -157,7 +171,8 @@
    "colour": {
     "ink": "skin shade",
     "paper": "backdrop"
-   }
+   },
+   "model": "silhouette"
   },
   "nosemouth": {
    "sided": true,
@@ -165,7 +180,8 @@
    "colour": {
     "ink": "skin shade",
     "paper": "skin"
-   }
+   },
+   "model": "line"
   },
   "chin": {
    "sided": true,
@@ -173,7 +189,8 @@
    "colour": {
     "ink": "skin shade (lighter than the line colour)",
     "paper": "skin"
-   }
+   },
+   "model": "line"
   }
  },
  "kink": {
@@ -181,6 +198,630 @@
   "note": "pixels of change in a contour's slope over two columns (or rows) either side of a seam before the join is called a kink"
  },
  "parts": [
+  {
+   "name": "portrait.jaw.round_a.L",
+   "codePoint": 985600,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@4",
+    "right": "ink_to_paper@6",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.round_b.L",
+   "codePoint": 985601,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@10",
+    "bottom": "paper",
+    "left": "ink_to_paper@7"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.oval_a.L",
+   "codePoint": 985602,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@5",
+    "right": "ink_to_paper@6",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.oval_b.L",
+   "codePoint": 985603,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@10",
+    "bottom": "paper",
+    "left": "ink_to_paper@7"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.square_a.L",
+   "codePoint": 985604,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@4",
+    "right": "ink_to_paper@10",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.square_b.L",
+   "codePoint": 985605,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@10",
+    "bottom": "paper",
+    "left": "ink_to_paper@10"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.narrow_a.L",
+   "codePoint": 985606,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@6",
+    "right": "ink_to_paper@5",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.narrow_b.L",
+   "codePoint": 985607,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@10",
+    "bottom": "paper",
+    "left": "ink_to_paper@6"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.heart_a.L",
+   "codePoint": 985608,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@3",
+    "right": "ink_to_paper@6",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.heart_b.L",
+   "codePoint": 985609,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@11",
+    "bottom": "paper",
+    "left": "ink_to_paper@6"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.long_a.L",
+   "codePoint": 985610,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@5",
+    "right": "ink_to_paper@8",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.long_b.L",
+   "codePoint": 985611,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@12",
+    "bottom": "paper",
+    "left": "ink_to_paper@9"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.wide_a.L",
+   "codePoint": 985612,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@2",
+    "right": "ink_to_paper@7",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.wide_b.L",
+   "codePoint": 985613,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@9",
+    "bottom": "paper",
+    "left": "ink_to_paper@7"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.double_a.L",
+   "codePoint": 985614,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@3",
+    "right": "ink_to_paper@6",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.double_b.L",
+   "codePoint": 985615,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@12",
+    "bottom": "paper",
+    "left": "ink_to_paper@7"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.jowls_a.L",
+   "codePoint": 985616,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@4",
+    "right": "ink_to_paper@8",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.jowls_b.L",
+   "codePoint": 985617,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@13",
+    "bottom": "paper",
+    "left": "ink_to_paper@9"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.bearded_a.L",
+   "codePoint": 985618,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@3",
+    "right": "ink_to_paper@9",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.bearded_b.L",
+   "codePoint": 985619,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@14",
+    "bottom": "paper",
+    "left": "ink_to_paper@10"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.orc_a.L",
+   "codePoint": 985620,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@3",
+    "right": "ink_to_paper@9",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.orc_b.L",
+   "codePoint": 985621,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@11",
+    "bottom": "paper",
+    "left": "ink_to_paper@9"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.elf_a.L",
+   "codePoint": 985622,
+   "family": "jaw",
+   "kind": "jaw.L.a",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "ink_to_paper@2",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.elf_b.L",
+   "codePoint": 985623,
+   "family": "jaw",
+   "kind": "jaw.L.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@10",
+    "bottom": "paper",
+    "left": "ink_to_paper@4"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.round_a.R",
+   "codePoint": 985624,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@4",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@6"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.round_b.R",
+   "codePoint": 985625,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@7",
+    "bottom": "paper",
+    "left": "ink_to_paper@10"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.oval_a.R",
+   "codePoint": 985626,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@3",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@6"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.oval_b.R",
+   "codePoint": 985627,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@7",
+    "bottom": "paper",
+    "left": "ink_to_paper@10"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.square_a.R",
+   "codePoint": 985628,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@4",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@10"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.square_b.R",
+   "codePoint": 985629,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@10",
+    "bottom": "paper",
+    "left": "ink_to_paper@10"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.narrow_a.R",
+   "codePoint": 985630,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@2",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@5"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.narrow_b.R",
+   "codePoint": 985631,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@6",
+    "bottom": "paper",
+    "left": "ink_to_paper@10"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.heart_a.R",
+   "codePoint": 985632,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@5",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@6"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.heart_b.R",
+   "codePoint": 985633,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@6",
+    "bottom": "paper",
+    "left": "ink_to_paper@11"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.long_a.R",
+   "codePoint": 985634,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@3",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@8"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.long_b.R",
+   "codePoint": 985635,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@9",
+    "bottom": "paper",
+    "left": "ink_to_paper@12"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.wide_a.R",
+   "codePoint": 985636,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@6",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@7"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.wide_b.R",
+   "codePoint": 985637,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@7",
+    "bottom": "paper",
+    "left": "ink_to_paper@9"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.double_a.R",
+   "codePoint": 985638,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@5",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@6"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.double_b.R",
+   "codePoint": 985639,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@7",
+    "bottom": "paper",
+    "left": "ink_to_paper@12"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.jowls_a.R",
+   "codePoint": 985640,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@4",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@8"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.jowls_b.R",
+   "codePoint": 985641,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@9",
+    "bottom": "paper",
+    "left": "ink_to_paper@13"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.bearded_a.R",
+   "codePoint": 985642,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@5",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@9"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.bearded_b.R",
+   "codePoint": 985643,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@10",
+    "bottom": "paper",
+    "left": "ink_to_paper@14"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.orc_a.R",
+   "codePoint": 985644,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@5",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@9"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.orc_b.R",
+   "codePoint": 985645,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@9",
+    "bottom": "paper",
+    "left": "ink_to_paper@11"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.elf_a.R",
+   "codePoint": 985646,
+   "family": "jaw",
+   "kind": "jaw.R.a",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_to_paper@2"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.jaw.elf_b.R",
+   "codePoint": 985647,
+   "family": "jaw",
+   "kind": "jaw.R.b",
+   "edges": {
+    "top": "ink",
+    "right": "ink_to_paper@4",
+    "bottom": "paper",
+    "left": "ink_to_paper@10"
+   },
+   "joiner": true
+  },
   {
    "name": "portrait.eye.round_thin.L",
    "codePoint": 986112,
@@ -2842,7 +3483,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "hair",
@@ -2851,7 +3493,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "hair",
@@ -2860,7 +3503,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "hair",
@@ -2869,7 +3513,8 @@
    "partsA": 0,
    "partsB": 40,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "hair",
@@ -2878,7 +3523,8 @@
    "partsA": 0,
    "partsB": 5,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "hair",
@@ -2887,7 +3533,8 @@
    "partsA": 0,
    "partsB": 5,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "hair",
@@ -2896,7 +3543,8 @@
    "partsA": 0,
    "partsB": 40,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "hair",
@@ -2905,7 +3553,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "hair",
@@ -2914,7 +3563,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "side.L",
@@ -2923,7 +3573,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "side.L",
@@ -2932,7 +3583,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "cheek.L",
@@ -2941,7 +3593,8 @@
    "partsA": 0,
    "partsB": 40,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "cheek.L",
@@ -2950,7 +3603,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "eye.L",
@@ -2959,7 +3613,8 @@
    "partsA": 40,
    "partsB": 5,
    "compatible": 200,
-   "of": 200
+   "of": 200,
+   "compared": true
   },
   {
    "a": "eye.L",
@@ -2968,7 +3623,8 @@
    "partsA": 40,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "bridge.L",
@@ -2977,7 +3633,8 @@
    "partsA": 5,
    "partsB": 5,
    "compatible": 5,
-   "of": 25
+   "of": 25,
+   "compared": true
   },
   {
    "a": "bridge.L",
@@ -2986,7 +3643,8 @@
    "partsA": 5,
    "partsB": 28,
    "compatible": 56,
-   "of": 140
+   "of": 140,
+   "compared": true
   },
   {
    "a": "bridge.R",
@@ -2995,7 +3653,8 @@
    "partsA": 5,
    "partsB": 40,
    "compatible": 200,
-   "of": 200
+   "of": 200,
+   "compared": true
   },
   {
    "a": "bridge.R",
@@ -3004,7 +3663,8 @@
    "partsA": 5,
    "partsB": 28,
    "compatible": 56,
-   "of": 140
+   "of": 140,
+   "compared": true
   },
   {
    "a": "eye.R",
@@ -3013,7 +3673,8 @@
    "partsA": 40,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "eye.R",
@@ -3022,7 +3683,8 @@
    "partsA": 40,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "cheek.R",
@@ -3031,7 +3693,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "cheek.R",
@@ -3040,7 +3703,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "side.R",
@@ -3049,7 +3713,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "side.L",
@@ -3058,7 +3723,8 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "cheek.L",
@@ -3067,16 +3733,18 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "cheek.L",
-   "b": "jaw.L",
+   "b": "jaw.L.a",
    "dir": "v",
    "partsA": 0,
-   "partsB": 0,
+   "partsB": 12,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
   },
   {
    "a": "cheek.L",
@@ -3085,7 +3753,18 @@
    "partsA": 0,
    "partsB": 28,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
+  },
+  {
+   "a": "cheek.L",
+   "b": "jaw.L.b",
+   "dir": "v",
+   "partsA": 0,
+   "partsB": 12,
+   "compatible": 0,
+   "of": 0,
+   "compared": false
   },
   {
    "a": "nosemouth.L",
@@ -3094,7 +3773,8 @@
    "partsA": 28,
    "partsB": 28,
    "compatible": 60,
-   "of": 784
+   "of": 784,
+   "compared": true
   },
   {
    "a": "nosemouth.L",
@@ -3103,7 +3783,8 @@
    "partsA": 28,
    "partsB": 7,
    "compatible": 196,
-   "of": 196
+   "of": 196,
+   "compared": true
   },
   {
    "a": "nosemouth.R",
@@ -3112,7 +3793,8 @@
    "partsA": 28,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "nosemouth.R",
@@ -3121,7 +3803,8 @@
    "partsA": 28,
    "partsB": 7,
    "compatible": 196,
-   "of": 196
+   "of": 196,
+   "compared": true
   },
   {
    "a": "cheek.R",
@@ -3130,16 +3813,28 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "cheek.R",
-   "b": "jaw.R",
+   "b": "jaw.R.b",
    "dir": "v",
    "partsA": 0,
-   "partsB": 0,
+   "partsB": 12,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": false
+  },
+  {
+   "a": "cheek.R",
+   "b": "jaw.R.a",
+   "dir": "v",
+   "partsA": 0,
+   "partsB": 12,
+   "compatible": 0,
+   "of": 0,
+   "compared": false
   },
   {
    "a": "side.R",
@@ -3148,34 +3843,38 @@
    "partsA": 0,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "neck.L",
-   "b": "jaw.L",
+   "b": "jaw.L.a",
    "dir": "h",
    "partsA": 0,
-   "partsB": 0,
+   "partsB": 12,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
-   "a": "jaw.L",
-   "b": "jaw.L",
+   "a": "jaw.L.a",
+   "b": "jaw.L.b",
    "dir": "h",
-   "partsA": 0,
-   "partsB": 0,
-   "compatible": 0,
-   "of": 0
+   "partsA": 12,
+   "partsB": 12,
+   "compatible": 90,
+   "of": 144,
+   "compared": true
   },
   {
-   "a": "jaw.L",
+   "a": "jaw.L.b",
    "b": "chin.L",
    "dir": "h",
-   "partsA": 0,
+   "partsA": 12,
    "partsB": 7,
    "compatible": 0,
-   "of": 0
+   "of": 84,
+   "compared": false
   },
   {
    "a": "chin.L",
@@ -3184,34 +3883,38 @@
    "partsA": 7,
    "partsB": 7,
    "compatible": 19,
-   "of": 49
+   "of": 49,
+   "compared": true
   },
   {
    "a": "chin.R",
-   "b": "jaw.R",
+   "b": "jaw.R.b",
    "dir": "h",
    "partsA": 7,
-   "partsB": 0,
+   "partsB": 12,
    "compatible": 0,
-   "of": 0
+   "of": 84,
+   "compared": false
   },
   {
-   "a": "jaw.R",
-   "b": "jaw.R",
+   "a": "jaw.R.b",
+   "b": "jaw.R.a",
    "dir": "h",
-   "partsA": 0,
-   "partsB": 0,
-   "compatible": 0,
-   "of": 0
+   "partsA": 12,
+   "partsB": 12,
+   "compatible": 90,
+   "of": 144,
+   "compared": true
   },
   {
-   "a": "jaw.R",
+   "a": "jaw.R.a",
    "b": "neck.R",
    "dir": "h",
-   "partsA": 0,
+   "partsA": 12,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "bridge.L",
@@ -3220,7 +3923,8 @@
    "partsA": 5,
    "partsB": 8,
    "compatible": 16,
-   "of": 40
+   "of": 40,
+   "compared": true
   },
   {
    "a": "bridge.R",
@@ -3229,7 +3933,8 @@
    "partsA": 5,
    "partsB": 8,
    "compatible": 16,
-   "of": 40
+   "of": 40,
+   "compared": true
   },
   {
    "a": "cheek.L",
@@ -3238,7 +3943,8 @@
    "partsA": 0,
    "partsB": 8,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "nose.L",
@@ -3247,7 +3953,8 @@
    "partsA": 8,
    "partsB": 8,
    "compatible": 8,
-   "of": 64
+   "of": 64,
+   "compared": true
   },
   {
    "a": "nose.L",
@@ -3256,7 +3963,8 @@
    "partsA": 8,
    "partsB": 14,
    "compatible": 112,
-   "of": 112
+   "of": 112,
+   "compared": true
   },
   {
    "a": "nose.R",
@@ -3265,7 +3973,8 @@
    "partsA": 8,
    "partsB": 0,
    "compatible": 0,
-   "of": 0
+   "of": 0,
+   "compared": true
   },
   {
    "a": "nose.R",
@@ -3274,16 +3983,18 @@
    "partsA": 8,
    "partsB": 14,
    "compatible": 112,
-   "of": 112
+   "of": 112,
+   "compared": true
   },
   {
-   "a": "jaw.L",
+   "a": "jaw.L.b",
    "b": "mouth.L",
    "dir": "h",
-   "partsA": 0,
+   "partsA": 12,
    "partsB": 14,
    "compatible": 0,
-   "of": 0
+   "of": 168,
+   "compared": false
   },
   {
    "a": "mouth.L",
@@ -3292,16 +4003,18 @@
    "partsA": 14,
    "partsB": 14,
    "compatible": 34,
-   "of": 196
+   "of": 196,
+   "compared": true
   },
   {
    "a": "mouth.R",
-   "b": "jaw.R",
+   "b": "jaw.R.b",
    "dir": "h",
    "partsA": 14,
-   "partsB": 0,
+   "partsB": 12,
    "compatible": 0,
-   "of": 0
+   "of": 168,
+   "compared": false
   }
  ]
 }

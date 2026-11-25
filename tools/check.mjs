@@ -161,7 +161,8 @@ export function runChecks() {
       line(a.kinkedOnly.length ? 'FAIL' : 'PASS', a.kinkedOnly.length ? `parts whose every join bends the contour: ${nm(a.kinkedOnly)}` : 'every part with a partner has at least one smooth join');
       line('INFO', `${a.pairs} contour joins measured, ${a.kinkedPairs} bend the contour by more than the allowed slope change`);
       line(a.mirrorErrors.length ? 'FAIL' : 'PASS', a.mirrorErrors.length ? `mirrored parts that are not mirrors: ${nm(a.mirrorErrors)}` : 'every right part of a mirrored family is its left part reversed');
-      for (const m of a.matrix) if (m.of) line('INFO', `compatibility ${m.a} ${m.dir === 'h' ? 'beside' : 'above'} ${m.b}: ${m.compatible} of ${m.of} pairs join`);
+      if (a.colourJoins) line('INFO', `${a.colourJoins} contour edges meet a part of another colour model (skin on the backdrop against a line on skin) and are not compared`);
+      for (const m of a.matrix) if (m.of && m.compared) line('INFO', `compatibility ${m.a} ${m.dir === 'h' ? 'beside' : 'above'} ${m.b}: ${m.compatible} of ${m.of} pairs join`);
     } }
 
   sec('provenance');

@@ -65,3 +65,31 @@ test('the real grid has the expected neighbours and the sidecar lists every part
   const sc = sidecar([part('portrait.eye.a.L', cell((x, y) => y >= x + 4))], real);
   assert.equal(sc.parts.length, 1); assert.equal(sc.parts[0].kind, 'eye.L'); assert.equal(sc.parts[0].edges.right, 'paper_to_ink@11'); assert.equal(sc.layouts.standard.length, 4); assert.equal(sc.layouts.high.length, 4);
 });
+
+test('a step tolerance joins sloped contours that exact equality rejects, only when asked', async () => {
+  const { compatible } = await import('../tools/lib/edgeprofile.mjs');
+  const a = [1, 1, 1, 1, 1, 0, 0, 0], b = [1, 1, 1, 1, 1, 1, 0, 0], far = [1, 1, 0, 0, 0, 0, 0, 0], other = [0, 0, 0, 1, 1, 1, 1, 1];
+  assert.equal(compatible(a, b), false); assert.equal(compatible(a, b, 2), true);     // one pixel apart
+  assert.equal(compatible(a, far, 2), false);                                           // three pixels apart
+  assert.equal(compatible(a, other, 2), false);                                         // the other direction
+  assert.equal(compatible(a, a), true);
+});
+
+test('a jaw no broader than the cheeks above it joins; a broader one does not', () => {
+  // cheek.L.a and jaw.L.a: skin (ink) from a column to the right edge, the face's left edge; the jaw is a taper family
+  const fam = { sided: true, tiers: ['a'], model: 'silhouette', edgeStep: 2 };
+  const T = { grid: [['cheek.L.a'], ['jaw.L.a']], families: { cheek: { ...fam }, jaw: { ...fam, taper: true } }, kink: { maxSlopeChange: 9 } };
+  const skinFrom = c => cell(x => x >= c);               // ink from column c to the right, every row
+  const mk = (name, c) => part(name, skinFrom(c));
+  const holes = jawCol => analyse([mk('portrait.cheek.x_a.L', 4), mk('portrait.jaw.y_a.L', jawCol)], T).holes;
+  assert.deepEqual(holes(4), []);                          // the same width
+  assert.deepEqual(holes(5), []);                          // one pixel narrower: a taper
+  assert.deepEqual(holes(6), []);                          // two pixels narrower: the most the step allows
+  assert.ok(holes(3).length > 0, 'a jaw one pixel broader than the cheeks must be rejected');
+  assert.ok(holes(2).length > 0);
+  assert.ok(holes(7).length > 0, 'three pixels narrower is a step, not a taper');
+  // the right side: ink from the left edge to a column (the face's right edge): broader is a later column
+  const skinTo = c => cell(x => x < c);
+  const R = n => analyse([part('portrait.cheek.x_a.R', skinTo(4)), part(`portrait.jaw.y_a.R`, skinTo(n))], { ...T, grid: [['cheek.R.a'], ['jaw.R.a']] }).holes;
+  assert.deepEqual(R(4), []); assert.deepEqual(R(3), []); assert.ok(R(5).length > 0, 'a right jaw broader than the cheek is rejected');
+});

@@ -112,7 +112,12 @@ has the principles each item serves.
   together in row 2, row 3 for chin, neck and collar (`docs/PORTRAIT-PARTS.md`, "The chin under the mouth: tested").
 - [x] Nose-and-mouth family approved by the maintainer (2026-11-25): 4 noses x 7 mouths, 56 glyphs, U+F0E40-F0E77, two grids in `data/portrait-slots.json`.
 - [x] Chin family approved by the maintainer (2026-11-25): 7 chin lines, 14 glyphs, U+F0E80-F0E8D, in a soft skin-shade ink ("much better" than the dark line colour).
-- [ ] [M] Next families, a batch each and each approved before the next: jaw contours (skin on the backdrop, beside the chin tile), hair (rows 0 and 1 for the low-eyes layout too), cheeks, sides and neck (`docs/PORTRAIT-PARTS.md`). These have edges that touch, so the new edge-profile checks apply to them.
+- [x] Jaw contours approved by the maintainer (2026-11-25): 12 forms, 48 glyphs, U+F0A00-F0A2F. His caveat: a jaw broader than the cheeks above looks
+  awkward. Done: the taper rule (a jaw may not be broader than the part above it), tested on synthetic parts (`docs/PORTRAIT-PARTS.md`,
+  "Face width"); it applies once the cheeks are parts.
+- [ ] [M] The cheek family, two tiers: the outer cell is the face's edge (a silhouette, at columns 2, 4 and 5 so every jaw has a cheek it may sit under) and the inner cell
+  carries cheek marks (blush, dimple, freckles, wrinkle, scar, cheekbone). Needs the per-tier colour model, already in the checks.
+- [ ] [M] Next families, a batch each and each approved before the next: sides and neck, then hair (rows 0 and 1 for the low-eyes layout too)
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
   approved them as the targets. The gap between left and right is what the supplementary glyphs and the
