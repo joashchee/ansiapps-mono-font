@@ -106,7 +106,17 @@ has the principles each item serves.
 - [ ] [M] The low-eyes layout (`docs/PORTRAIT-PARTS.md`, "A lower row of eyes"): a second grid with hair and headgear in rows 0 and 1,
   eyes in row 2, and a combined nose-and-mouth tile in row 3 (a new family); tall hair parts for rows 0 and 1. Part-list change for the maintainer to approve first.
 - [x] Nose tiles and bridge cells approved by the maintainer (2026-11-25): 8 noses, 5 bridges, 26 glyphs, U+F0D00-F0D4B.
-- [ ] [M] Next families, a batch each and each approved before the next: mouth tiles, jaw contours, hair, cheeks, sides and neck (`docs/PORTRAIT-PARTS.md`). These have edges that touch, so the new edge-profile checks apply to them.
+- [x] Mouth tiles approved by the maintainer (2026-11-25): 14 mouths, 28 glyphs, U+F0E00-F0E1B. He found them low in the face.
+- [x] Tested moving the mouth up into the nose's cell (2026-11-25, `portrait/mouth-up-test.png`): better proportions, row 3 freed for chin, neck and collar.
+- [x] Decided by the maintainer (2026-11-25): the **high-mouth layout** is adopted ("mouth up looks so much better"): nose and mouth
+  together in row 2, row 3 for chin, neck and collar (`docs/PORTRAIT-PARTS.md`, "The chin under the mouth: tested").
+- [ ] [M] Build the nose-and-mouth product family from the approved nose and mouth tiles (a short nose cut from each, the mouth in the
+  lower rows; thin the 8 x 14 set, for example 4 noses x 7 mouths), as `portrait.nosemouth.<nose>_<mouth>.L/.R`, with the two grids in
+  `data/portrait-slots.json` (high-mouth as the main layout; the standard one kept) and the edge checks on both. Claude can do this;
+  the set to thin to needs the maintainer's say.
+- [ ] [M] The chin family for row 3 (two cells wide, skin on collar colour: chin and neck as ink, collar as paper), a few forms drawn as
+  tiles, under the edge checks beside the jaw and neck cells. Design needs a look before approval.
+- [ ] [M] Next families, a batch each and each approved before the next: jaw contours, hair, cheeks, sides and neck (`docs/PORTRAIT-PARTS.md`). These have edges that touch, so the new edge-profile checks apply to them.
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
   approved them as the targets. The gap between left and right is what the supplementary glyphs and the

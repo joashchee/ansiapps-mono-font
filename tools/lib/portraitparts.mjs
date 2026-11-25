@@ -36,7 +36,7 @@ export function parseTiles(text, file = '?') {
   const tiles = []; let cur = null; const flush = () => { if (cur) { tiles.push(cur); cur = null; } };
   for (const raw of text.split('\n')) {
     const l = raw.trimEnd(); if (l.startsWith('#')) continue;
-    const m = /^tile\s+(nose|bridge)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
+    const m = /^tile\s+(nose|bridge|mouth)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
     if (m) { flush(); cur = { family: m[1], id: m[2], top: +m[3], rows: [] }; continue; }
     if (l === '') { flush(); continue; }
     if (!cur) throw new Error(`${file}: row outside a tile: "${l}"`);
@@ -48,10 +48,11 @@ export function parseTiles(text, file = '?') {
   return tiles;
 }
 const halves = t => { const L = emptyRows(), R = emptyRows(); t.rows.forEach((s, i) => { for (let c = 0; c < 8; c++) { if (s[c] === '#') L[t.top + i] |= 0x80 >> c; if (s[8 + c] === '#') R[t.top + i] |= 0x80 >> c; } }); return { L, R }; };
-/** Noses from U+F0D00 (left halves, then right halves), bridges from U+F0D40, in file order. A tile with ink on a cell edge is a joiner. */
+/** Noses from U+F0D00, bridges from U+F0D40, mouths from U+F0E00 (left halves, then right halves, in file order; src/portrait/nose.tiles and mouth.tiles). Original note: noses from U+F0D00 (left halves, then right halves), bridges from U+F0D40, in file order. A tile with ink on a cell edge is a joiner. */
 export function tileParts() {
-  const tiles = parseTiles(fs.readFileSync(path.join(ROOT, 'src', 'portrait', 'nose.tiles'), 'utf8'), 'src/portrait/nose.tiles'), out = [];
-  for (const [family, base] of [['nose', 0xF0D00], ['bridge', 0xF0D40]]) {
+  const read = f => parseTiles(fs.readFileSync(path.join(ROOT, 'src', 'portrait', f), 'utf8'), 'src/portrait/' + f);
+  const tiles = [...read('nose.tiles'), ...read('mouth.tiles')], out = [];
+  for (const [family, base] of [['nose', 0xF0D00], ['bridge', 0xF0D40], ['mouth', 0xF0E00]]) {
     const list = tiles.filter(t => t.family === family).map(t => ({ ...t, ...halves(t) }));
     const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01));
     list.forEach((t, i) => out.push(makeGlyph(base + i, t.L, { name: `portrait.${family}.${t.id}.L`, source: 'portrait:tiles', joiner: border(t.L) })));

@@ -1498,6 +1498,370 @@
     "left": "ink_run@11+2"
    },
    "joiner": true
+  },
+  {
+   "name": "portrait.mouth.neutral.L",
+   "codePoint": 986624,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0001010000000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.smile.L",
+   "codePoint": 986625,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@4+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.grin.L",
+   "codePoint": 986626,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0001010000000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.frown.L",
+   "codePoint": 986627,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@3+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.open.L",
+   "codePoint": 986628,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@2+6",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.smirk.L",
+   "codePoint": 986629,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@4+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.small.L",
+   "codePoint": 986630,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@4+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.teeth.L",
+   "codePoint": 986631,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0010010000000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.tongue.L",
+   "codePoint": 986632,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0001011000000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.pout.L",
+   "codePoint": 986633,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0001001000000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.bite.L",
+   "codePoint": 986634,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@3+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.fangs.L",
+   "codePoint": 986635,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@3+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.tusks.L",
+   "codePoint": 986636,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@3+1",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.surprised.L",
+   "codePoint": 986637,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0100000100000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.neutral.R",
+   "codePoint": 986638,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0001010000000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.smile.R",
+   "codePoint": 986639,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.grin.R",
+   "codePoint": 986640,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0001010000000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.frown.R",
+   "codePoint": 986641,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@3+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.open.R",
+   "codePoint": 986642,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@2+6"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.smirk.R",
+   "codePoint": 986643,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.small.R",
+   "codePoint": 986644,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.teeth.R",
+   "codePoint": 986645,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0010010000000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.tongue.R",
+   "codePoint": 986646,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0001011000000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.pout.R",
+   "codePoint": 986647,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0001001000000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.bite.R",
+   "codePoint": 986648,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@3+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.fangs.R",
+   "codePoint": 986649,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@3+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.tusks.R",
+   "codePoint": 986650,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@3+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.surprised.R",
+   "codePoint": 986651,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0100000100000000"
+   },
+   "joiner": true
   }
  ],
  "compatibility": [
@@ -1767,9 +2131,9 @@
    "b": "mouth.L",
    "dir": "v",
    "partsA": 8,
-   "partsB": 0,
-   "compatible": 0,
-   "of": 0
+   "partsB": 14,
+   "compatible": 112,
+   "of": 112
   },
   {
    "a": "nose.R",
@@ -1785,9 +2149,9 @@
    "b": "mouth.R",
    "dir": "v",
    "partsA": 8,
-   "partsB": 0,
-   "compatible": 0,
-   "of": 0
+   "partsB": 14,
+   "compatible": 112,
+   "of": 112
   },
   {
    "a": "cheek.R",
@@ -1839,7 +2203,7 @@
    "b": "mouth.L",
    "dir": "h",
    "partsA": 0,
-   "partsB": 0,
+   "partsB": 14,
    "compatible": 0,
    "of": 0
   },
@@ -1847,16 +2211,16 @@
    "a": "mouth.L",
    "b": "mouth.R",
    "dir": "h",
-   "partsA": 0,
-   "partsB": 0,
-   "compatible": 0,
-   "of": 0
+   "partsA": 14,
+   "partsB": 14,
+   "compatible": 34,
+   "of": 196
   },
   {
    "a": "mouth.R",
    "b": "jaw.R",
    "dir": "h",
-   "partsA": 0,
+   "partsA": 14,
    "partsB": 0,
    "compatible": 0,
    "of": 0

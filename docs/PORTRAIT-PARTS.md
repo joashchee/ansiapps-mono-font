@@ -39,7 +39,7 @@ jaw, jaw, neck). A part is one cell glyph with a foreground and background colou
 | Eyes and brows | 8 eye shapes (round, almond, narrow, big, sleepy, closed, flick, lashed) x 5 brow bands (thin, thick, arched, flat, angled) = **40 products** from 13 drawn layers; the right eye is the mirror, generated and checked | **80** (40 left, 40 mirrored right) | **ink-only** (decided): dark lid, pupil and brow on skin colour; no iris colour. **Drawn 2026-11-25** (`src/portrait/eyes.layers`, U+F0C00-F0C4F) |
 | Bridge | **5 forms drawn 2026-11-25** (shade_long, shade, shade_short, wide, dot); plain is the existing blank cell; glasses and scar bridges wait for eyes with glasses rims and for cheek parts | **10** (two cells) | joins eye to nose; U+F0D40-F0D49 |
 | Nose | 8 forms (small, long, wide, button, pointed, broken, upturned, flat), two cells each, **drawn 2026-11-25** (`src/portrait/nose.tiles`) | 16 | a 16 x 16 tile, left and right fragments; U+F0D00-F0D0F |
-| Mouth and chin | 14 forms (neutral, smile, grin, frown, open, smirk, small, teeth, tongue, pout, lip bite, fangs, tusks, beard-covered), two cells each | 28 | a 16 x 16 tile |
+| Mouth | 14 forms (neutral, smile, grin, frown, open, smirk, small, teeth, tongue, pout, bite, fangs, tusks, surprised), two cells each, **drawn 2026-11-25** (`src/portrait/mouth.tiles`); a beard-covered mouth belongs with the accessories | 28 | a 16 x 16 tile; U+F0E00-F0E1B. Ink is the lip, paper the skin; teeth and tongue are outline and ticks, since a third colour cannot share the cell |
 | Cheeks | 10 (plain, shaded, blush, dimple, freckles, wrinkle, scar, cheekbone, jowl, beard edge), each in a left and a right variant | 20 | tone is mostly colour |
 | Jaw | 12 contours (round, oval, square, narrow, heart, long, wide, double chin, cleft, bearded, orc, elf) x 2 sides | 24 | the contour slopes the plan called Contours; both sides mirrored |
 | Hair (row 0) | 14 styles x the top cells they need (short, fringe, long, curly, bun, mohawk, bald, hat, cap, hood, helm, afro, side-swept, braid), each a row of eight cells | about 60 | pieces repeat across styles: a dome is the same cell in several styles |
@@ -65,7 +65,27 @@ the build, with slot, family, profiles, mirror partner and default colour roles 
 duplicate bitmap, a design-rule break (one pixel of bearing, rows 0 and 15 only for joiners), or a part with
 no compatible neighbour in its slot.
 
-## A lower row of eyes (the maintainer's observation, 2026-11-25)
+## The chin under the mouth: tested 2026-11-25
+
+The mouth glyphs are approved and "sit quite low" (the maintainer). The test of moving them up into the nose's cell is
+`portrait/mouth-up-test.png` (`tools/portrait/mouth-up-test.mjs`; the composites alone in `portrait/nosemouth-sheet.png`):
+the nose is shortened to at most eight rows (the line cut in the middle, the wings kept), the mouth is placed with its lowest ink on
+cell row 14, and row 3 is left for the chin, neck and collar (shown with each hand-drawn portrait's own lower rows under skin). Result:
+**the faces are better proportioned**: the mouth sits under the nose, the face gets a chin, and the bottom row is free.
+
+What it means for the part list, if the maintainer chooses it:
+
+- A **nose-and-mouth** family: every short nose x every mouth as a product (8 x 14 = 112, a left and a right glyph each, so up to 224
+  glyphs; fewer if the set is thinned, for example 4 noses x 7 mouths = 56 glyphs). It is made from layers like the eyes: the existing
+  nose and mouth tiles are the layers, the short noses are a cut of them, nothing new is drawn for the shapes. The same family serves the
+  **low-eyes layout** (the baby): one tile in row 3 for nose and mouth.
+- **Row 3 becomes chin, neck and collar**: a new **chin** family (two cells wide, skin on collar colour: the face's lower contour and
+  the neck as ink, the collar as paper) beside the jaw and neck cells. Its two colours are skin and cloth; the backdrop beside the
+  head is the jaw parts' business (skin on backdrop). Nothing of this is drawn.
+- The grid changes: `data/portrait-slots.json` would carry two grids, the standard one (nose in row 2, mouth in row 3) and the high-mouth
+  one (nose-and-mouth in row 2, chin in row 3). The approved nose and mouth glyphs stay, as the standard layout's parts and as the layers.
+
+## A lower row of eyes## A lower row of eyes (the maintainer's observation, 2026-11-25)
 
 The eye parts work in row 2 as well as row 1 (`portrait/eyes-low-context.png`: the same parts with the portrait's own eyes
 cleared, one pair of eyes). Placed a row lower they read as a baby, as a high brow, or as a face with more room above it; rows 0
