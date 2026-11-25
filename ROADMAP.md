@@ -14,6 +14,15 @@ has the principles each item serves.
   report; metrics linter; collision and seam tests; confusables matrix;
   similarity scan against other fonts; reproducible output; a specimen page
   that shows every glyph at 1x to 6x and in running text and code.
+- [ ] [L] Font Browser, the macOS tool that shows every aspect of the font
+  (`docs/FONT-BROWSER.md`, modelled on r3i6nos's IO Checker): the skeleton
+  and the Glyphs, Metrics, Formats and Tables pages with the build (above),
+  `scripts/build-font-browser.sh`, the report in the device-report grammar and
+  a headless `--report`. Untested until built and run on the Mac.
+- [ ] [M] Font Browser pages that follow the glyphs: Confusables, Seams, Text
+  and Scales with Phase 1; Coverage, Provenance and Similarity as their
+  checks land; Game glyphs with the Plane 15 item. Each page is `SKIP` until
+  its data exists and a person has looked.
 - [ ] [L] Phase 1: ASCII, Latin-1 and Latin Extended-A, with the
   confusables solved first (digits, `Il1|`, `O0`, quotes, brackets),
   then box drawing, blocks, braille and the geometric shapes the UI uses.
@@ -30,6 +39,13 @@ has the principles each item serves.
   currency and math; the Powerline and file-tree private-use glyphs.
 - [ ] [M] Symbols for Legacy Computing, sextants and the eighths, the
   remaining arrows and technical symbols.
+- [ ] [L] Game glyphs for R36S Rogue in Plane 15, after Phase 1 and the
+  legacy set (unblocked: layout approved): the 325 single-cell glyph IDs
+  (terrain, walls, landmarks, actors, items, effects, status marks), then
+  the 24 square (16 x 16) and 16 large square (32 x 32) tiles as fragment
+  glyphs under the seam test,
+  each with a single-cell fallback; drawn clean-room from the names only.
+  Themes, colours, simulation and architecture stay in the game's repo.
 - [ ] [L] Phase 3: Hebrew and pre-composed combining marks.
 - [ ] [XL] Phase 4: double-width kana and Hangul; then Han as far as is
   sensible. Arabic and Indic scripts stay out of scope.
@@ -44,3 +60,5 @@ has the principles each item serves.
 
 - [x] Decided where it lives: this repository, `~/Coding/ansiapps-mono-font`
   (2026-11-25).
+- [x] Approved the Plane 15 block layout for R36S Rogue's glyphs, tile sizes
+  and clean-room rules in `docs/making-r36s-rogue.md` (2026-11-25).

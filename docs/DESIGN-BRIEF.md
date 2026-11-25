@@ -90,6 +90,10 @@ bearing inside the 8. Verify by drawing the confusables first.
 
 ## Related
 
+- r3i6nos's IO Checker, the model for the Font Browser (pages, one stack per
+  answer, the device-report grammar, "untested" as a result):
+  `~/Coding/r3i6nos/docs/IO-CHECKER.md`, `docs/DEVICE-REPORTS.md`,
+  `apps/io-checker-native/`. The Font Browser: `docs/FONT-BROWSER.md`.
 - r3i6nos Mono, the font this replaces: `~/Coding/r3i6nos/docs/R3I6NOS-MONO-FONT.md`
   (names in `theme/font/r3i6nos-mono/glyph-names.json`). **Reference for
   names and repertoire only, never for shapes.**

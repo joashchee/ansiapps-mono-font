@@ -1,0 +1,74 @@
+# Font Browser
+
+A macOS tool, built and run on the maintainer's Mac, to **look at every
+aspect of the ANSIapps mono font** and say what was and was not looked at.
+It is the font's counterpart of r3i6nos's **IO Checker**
+(`~/Coding/r3i6nos/docs/IO-CHECKER.md`, `apps/io-checker-native/`), and
+borrows its method:
+
+- **Pages, one question each,** chosen from a list, with the finding beside
+  each page's name (IO Checker's list of checks).
+- **Each stack answers for itself.** IO Checker is built three ways because
+  a tone heard in one and not the other points at the stack. The font ships
+  in several formats, so the Font Browser draws each glyph from **every
+  output** (pixel source, OpenType through CoreText, WOFF2, BDF/PCF/PSF, the
+  Rust table) and compares them; a disagreement points at the converter.
+- **A report in the device-report grammar**
+  (`~/Coding/r3i6nos/docs/DEVICE-REPORTS.md`): plain ASCII, one fact a line,
+  `PASS`, `FAIL`, `INFO` and `SKIP` under `== section ==` headings, a
+  summary and `end`. Written by the window and by a headless
+  `--report`, so the build and a test can run the checks with nothing shown.
+- **Untested is a result.** IO Checker asks "heard or not heard". The
+  Browser asks "looked at" for each page that only a person can judge; a page
+  not looked at is `SKIP`, never `PASS`. Legibility claims still need real
+  readers (roadmap); the Browser never says a glyph is legible.
+
+## What it is
+
+- One macOS app, Swift with AppKit and CoreText, **no packages**, built by
+  `scripts/build-font-browser.sh` with `swiftc` (no Xcode project) into
+  `build/Font Browser.app` (not committed). Ad hoc signed, for this Mac
+  only: it is a maintainer tool, never shipped, so the signing and
+  notarization pipeline for ansiapps does not apply. If it is ever shipped,
+  that pipeline and the PWA and fast-start rules apply first.
+- It reads only this repo's own generated outputs and pixel source. **No
+  network, no telemetry, no other fonts' bitmaps.** It never opens VGA,
+  R3i6nos Mono or Terminus (`CLAUDE.md` rule one); see the Similarity page
+  for the one place a comparison appears.
+- Starts with a window and a progress line at once; font loading and the
+  format comparison run off the main thread.
+
+## The pages
+
+| Page | The question it answers | Checks (PASS or FAIL) |
+|---|---|---|
+| **Glyphs** | What does each glyph look like? Every glyph by block, with name and code point, search by either, 1x to 6x, a detail view with the cell's guide rows (reserved top and bottom rows, x-height, cap height, ascender, descender, side bearings) | each glyph is 8 x 16 (or 16 x 16 in the double-width phase); none outside its cell; every glyph has a name |
+| **Metrics** | Do the numbers match the brief? The metrics linter's findings over the grid, ink extents by glyph, the rows reached | no ink in rows 0 and 15 except joining glyphs; advance exactly 8; side bearing at least 1 pixel except joiners |
+| **Confusables** | Can the pairs be told apart? The matrix of `0 O Q D`, `1 l I |`, `rn m`, `vv w` and the rest, each cell's Hamming distance, at 1x and every integer scale, pairs under the minimum in red | every pair at or above the minimum distance |
+| **Seams** | Do joining glyphs join? Every box, block, line, braille and legacy-computing glyph tiled against all eight neighbours, and the successive-lines test (a page of lines that must not fuse) | no seam, gap or doubled pixel; no non-joiner reaches rows 0 or 15 |
+| **Text** | Does it read? Running text in several languages, code in several languages, a 80 x 30 terminal screen (the R36S's 640 x 480), a 48 x 25 text-mode screen, a table of the confusables in words and numbers, control pictures and the visible-space option | none (a person looks); `SKIP` until marked looked at |
+| **Scales** | Is it crisp everywhere? Integer scales 1 to 6, a non-integer scale (shown as a warning), light, dark and inverse, the window's backing scale (Retina or not) | each scale renders without blur or an uneven pixel |
+| **Formats** | Do all outputs agree? Each glyph drawn from the pixel source, the OpenType through CoreText, the WOFF2, the BDF, PCF and PSF, and the Rust table, pixel for pixel; a difference is drawn in red | zero differing pixels in every pair; metrics and names match |
+| **Coverage** | What is there and what is not? By Unicode block and by phase, missing code points listed, WGL4 and CP437 by code point, names against the names registry (names only) | each phase's stated coverage is met; `INFO` for the rest, never a claim |
+| **Game glyphs** | The Plane 15 set for R36S Rogue (`docs/making-r36s-rogue.md`): each block, every ID, and each square (16 x 16) and large square (32 x 32) tile assembled from its fragments beside its single-cell fallback | each fragment is in its approved block; every tile has a fallback; fragments pass the Seams checks |
+| **Tables** | Is anything hidden in the file? Every table in the OpenType and WOFF2 with its size, the name table, the licence and the reserved font name | only the expected tables; no scripts, no embedded executables, no hidden data; the OFL text and reserved name present; no ligature or contextual substitution (`GSUB` absent or empty) |
+| **Provenance** | Is every batch accounted for? `provenance/LOG.md` against the glyphs, each batch's author, date and approval | every glyph in a batch with an entry and the maintainer's approval |
+| **Similarity** | What did the scan flag? Reads the scan's report (pairs and scores) and lists flagged glyphs; the side-by-side picture comes from a local, uncommitted cache written by the maintainer's own scan run, and Claude does not open it | no glyph flagged unreviewed; the review decisions recorded |
+| **Report** | Everything above in one file | writes `font-browser-report.txt`: `PASS`, `FAIL`, `INFO`, and `SKIP` for every page not looked at |
+
+Pages arrive with the work that feeds them: Glyphs, Metrics, Formats and
+Tables with the build; Confusables, Seams, Text and Scales with Phase 1; Game
+glyphs with the Plane 15 item; Coverage, Provenance and Similarity as each
+check exists. A page whose data does not exist yet says so and is `SKIP`.
+
+## Keys and layout
+
+The Browser is an ordinary Mac window (it is not the 48 x 25 text-mode UI).
+Arrow keys move through glyphs, Page Up and Down move by block, 1 to 6 set
+the scale, `L` marks the page looked at, and Command-R writes the report.
+
+## Roadmap
+
+See `ROADMAP.md`: the Browser's skeleton comes with the build and checks,
+and each page with the item that feeds it. Everything here is **untested**
+until it has been built and run on the Mac.
