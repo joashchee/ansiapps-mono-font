@@ -133,9 +133,8 @@ has the principles each item serves.
   ears, accessories), drawn clean-room as layers and emitted as products,
   highest gain first, with `portrait-glyphs.json` (blocked on the gap
   analysis and the Seams and edge-profile checks).
-- [ ] [M] Font Browser Portrait page: the corpus fitted with existing and
-  supplementary glyphs colour-coded, the residual map and the Builder's
-  compatibility matrix (blocked on the portrait items; the Colour page is drawn).
+- [x] Font Browser Portrait page (2026-11-25, `docs/FONT-BROWSER.md`, "The Portrait page"): a builder (a slot per part family, colours, random, save a PNG), live join conflicts and the hair colour rule, and a `Portrait joins` page with the compatibility matrix; a `portrait` section in the report (default, 300 random recipes and every step have no conflict). Headless-tested; the window is untested.
+- [ ] [S] Run the Portrait page in the Font Browser window on the Mac and build faces (`scripts/build-font-browser.sh`): say what is awkward to use or look at. Waits on the maintainer.
 - [ ] [L] Phase 3: Hebrew and pre-composed combining marks.
 - [ ] [XL] Phase 4: double-width kana and Hangul; then Han as far as is
   sensible. Arabic and Indic scripts stay out of scope.

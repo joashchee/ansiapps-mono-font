@@ -52,6 +52,8 @@ borrows its method:
 | **Formats** | Do all outputs agree? Each glyph drawn from the pixel source, the OpenType through CoreText, the WOFF2, the BDF, PCF and PSF, and the Rust table, pixel for pixel; a difference is drawn in red | zero differing pixels in every pair; metrics and names match |
 | **Coverage** | What is there and what is not? By Unicode block and by phase, missing code points listed, WGL4 and CP437 by code point, names against the names registry (names only) | each phase's stated coverage is met; `INFO` for the rest, never a claim |
 | **Game glyphs** | The Plane 15 set for R36S Rogue (`docs/making-r36s-rogue.md`): each block, every ID, and each square (16 x 16) and large square (32 x 32) tile assembled from its fragments beside its single-cell fallback | each fragment is in its approved block; every tile has a fallback; fragments pass the Seams checks |
+| **Portrait** | Can a face be made from the parts? A page to build one: a slot for each part family (hair top, hair sides, ears, eyes, brows, bridge, nose, mouth, chin, jaw, cheek edge, cheek mark) and for the skin, hair and lip colours and the backdrop, the 64 x 64 portrait drawn at 5x from the font's own glyphs, a live line of how many touching pairs of parts do not join and the hair-against-skin colour difference | every touching pair joins (from the sidecar's join lists); the default and 300 random recipes assemble without a conflict; the hair colour rule holds; every name in a join list is a part |
+| **Portrait joins** | How many pairs of parts in neighbouring cells join (the sidecar's compatibility matrix), per neighbouring slot | none (a person looks) |
 | **Tables** | Is anything hidden in the file? Every table in the OpenType and WOFF2 with its size, the name table, the licence and the reserved font name | only the expected tables; no scripts, no embedded executables, no hidden data; the OFL text and reserved name present; no ligature or contextual substitution (`GSUB` absent or empty) |
 | **Provenance** | Is every batch accounted for? `provenance/LOG.md` against the glyphs, each batch's author, date and approval | every glyph in a batch with an entry and the maintainer's approval |
 | **Similarity** | What did the scan flag? Reads the scan's report (pairs and scores) and lists flagged glyphs; the side-by-side picture comes from a local, uncommitted cache written by the maintainer's own scan run, and Claude does not open it | no glyph flagged unreviewed; the review decisions recorded |
@@ -88,6 +90,17 @@ The Browser follows r3i6nos, so the Mac app and the R36S port are one design:
   not built. Command-R still writes the report.
 - `--shot <Page> <out.png> [menu|keymap|theme]` draws a page headlessly to a PNG, to check the
   screen without a window.
+
+## The Portrait page (2026-11-25)
+
+Reads `fonts/portrait-glyphs.json` (every part with its `joins` lists, the layouts and the colour rules) and the font's glyphs; nothing else. A **recipe** is one choice per slot and the colours;
+the page puts the parts in the 4 x 8 grid of the high-mouth layout (a sided part on the left, its mirror on the right), colours each cell by its family (hair, skin, line, lip, backdrop; the cheek,
+jaw and side cells beside hanging hair take the hair colour), and checks every touching pair of parts against the join lists. **Left and right change the selected slot** and, with
+"Only compatible parts" on (the default), skip any option that would make a pair that does not join; **A** is a random portrait, **X** resets, **Y** opens More (randomise, soft random, reset,
+compatible only, adjust the hair colour, **Save a PNG** to `build/portrait-N.png` at 64 x 64). The hair colour is moved toward black or white when it is too close to the skin
+(`colourRules.hairVsSkin`, CIE Lab delta E 20), unless the adjustment is turned off, and the line under the list says what it is. The page's logic is tested headlessly: the report has a `portrait` section
+(`--report`: the default recipe, 300 seeded random recipes and every step through every slot have no conflict; the hair colour rule holds; every name in a join list is a part). `--shot Portrait out.png --seed N`
+draws a random portrait to a PNG. Untested in the window by a person.
 
 ## The R36S port
 

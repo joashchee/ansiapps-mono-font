@@ -15,7 +15,7 @@ step 2/4 "compiling with swiftc $OPT (the first run builds Apple's module cache 
 LOG="build/font-browser-build.log"
 "$SWIFTC" $OPT -module-cache-path build/swift-module-cache \
   -o "$OUT/Contents/MacOS/Font Browser" \
-  tools/font-browser/Model.swift tools/font-browser/Themes.swift tools/font-browser/main.swift >"$LOG" 2>&1 &
+  tools/font-browser/Model.swift tools/font-browser/Themes.swift tools/font-browser/Portrait.swift tools/font-browser/main.swift >"$LOG" 2>&1 &
 PID=$!
 START=$(date +%s)
 i=0

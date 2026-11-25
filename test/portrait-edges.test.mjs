@@ -123,3 +123,11 @@ test('hair may not be narrower than the face under it, and may overhang it by a 
   const holes = c => analyse([part('portrait.hair.h_a.L', cell(x => x >= c)), part('portrait.cheek.k_a.L', cell(x => x >= 3))], T).holes;
   assert.deepEqual(holes(1), []); assert.ok(holes(5).length > 0);
 });
+
+test('the sidecar carries join lists and every partner they name is a part', async () => {
+  const fs = await import('node:fs'), path = await import('node:path'), { ROOT } = await import('../tools/lib/pixels.mjs');
+  const j = JSON.parse(fs.readFileSync(path.join(ROOT, 'fonts', 'portrait-glyphs.json'), 'utf8')), names = new Set(j.parts.map(p => p.name));
+  assert.ok(j.parts.filter(p => p.joins).length > 100, 'parts have join lists');
+  for (const p of j.parts) for (const side of Object.values(p.joins || {})) for (const list of Object.values(side)) for (const n of list) assert.ok(names.has(n), `${p.name} names ${n}`);
+  assert.ok(j.layouts.high.length === 4 && j.colourRules.hairVsSkin.minDeltaE > 0);
+});

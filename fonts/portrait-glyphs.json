@@ -336,7 +336,32 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.elf_b.L",
+      "portrait.jaw.heart_b.L",
+      "portrait.jaw.narrow_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_el_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.round_b.L",
@@ -349,7 +374,23 @@
     "bottom": "paper",
     "left": "ink_to_paper@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.oval_a.L",
@@ -362,7 +403,34 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.elf_b.L",
+      "portrait.jaw.heart_b.L",
+      "portrait.jaw.narrow_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_el_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_el_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.oval_b.L",
@@ -375,7 +443,23 @@
     "bottom": "paper",
     "left": "ink_to_paper@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.square_a.L",
@@ -388,7 +472,30 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.bearded_b.L",
+      "portrait.jaw.jowls_b.L",
+      "portrait.jaw.long_b.L",
+      "portrait.jaw.orc_b.L",
+      "portrait.jaw.square_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_el_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.square_b.L",
@@ -401,7 +508,18 @@
     "bottom": "paper",
     "left": "ink_to_paper@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.square_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.narrow_a.L",
@@ -414,7 +532,32 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.elf_b.L",
+      "portrait.jaw.heart_b.L",
+      "portrait.jaw.narrow_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_el_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_el_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_el_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.narrow_b.L",
@@ -427,7 +570,21 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.heart_a.L",
@@ -440,7 +597,28 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.elf_b.L",
+      "portrait.jaw.heart_b.L",
+      "portrait.jaw.narrow_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.heart_b.L",
@@ -453,7 +631,21 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.long_a.L",
@@ -466,7 +658,38 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.bearded_b.L",
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.heart_b.L",
+      "portrait.jaw.jowls_b.L",
+      "portrait.jaw.long_b.L",
+      "portrait.jaw.narrow_b.L",
+      "portrait.jaw.orc_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.square_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_el_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_el_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.long_b.L",
@@ -479,7 +702,19 @@
     "bottom": "paper",
     "left": "ink_to_paper@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.square_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.wide_a.L",
@@ -492,7 +727,28 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.heart_b.L",
+      "portrait.jaw.jowls_b.L",
+      "portrait.jaw.long_b.L",
+      "portrait.jaw.narrow_b.L",
+      "portrait.jaw.orc_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.wide_b.L",
@@ -505,7 +761,23 @@
     "bottom": "paper",
     "left": "ink_to_paper@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.double_a.L",
@@ -518,7 +790,28 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.elf_b.L",
+      "portrait.jaw.heart_b.L",
+      "portrait.jaw.narrow_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.double_b.L",
@@ -531,7 +824,23 @@
     "bottom": "paper",
     "left": "ink_to_paper@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.jowls_a.L",
@@ -544,7 +853,36 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.bearded_b.L",
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.heart_b.L",
+      "portrait.jaw.jowls_b.L",
+      "portrait.jaw.long_b.L",
+      "portrait.jaw.narrow_b.L",
+      "portrait.jaw.orc_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.square_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_el_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.jowls_b.L",
@@ -557,7 +895,19 @@
     "bottom": "paper",
     "left": "ink_to_paper@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.square_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.bearded_a.L",
@@ -570,7 +920,30 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.bearded_b.L",
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.jowls_b.L",
+      "portrait.jaw.long_b.L",
+      "portrait.jaw.orc_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.square_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.bearded_b.L",
@@ -583,7 +956,18 @@
     "bottom": "paper",
     "left": "ink_to_paper@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.square_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.orc_a.L",
@@ -596,7 +980,30 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.bearded_b.L",
+      "portrait.jaw.double_b.L",
+      "portrait.jaw.jowls_b.L",
+      "portrait.jaw.long_b.L",
+      "portrait.jaw.orc_b.L",
+      "portrait.jaw.oval_b.L",
+      "portrait.jaw.round_b.L",
+      "portrait.jaw.square_b.L",
+      "portrait.jaw.wide_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_el_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.orc_b.L",
@@ -609,7 +1016,19 @@
     "bottom": "paper",
     "left": "ink_to_paper@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.square_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.elf_a.L",
@@ -622,7 +1041,22 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.L.b": [
+      "portrait.jaw.elf_b.L"
+     ]
+    },
+    "top": {
+     "cheek.L.a": [
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_el_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_el_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.elf_b.L",
@@ -635,7 +1069,19 @@
     "bottom": "paper",
     "left": "ink_to_paper@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.L.a": [
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.elf_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.round_a.R",
@@ -648,7 +1094,32 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.elf_b.R",
+      "portrait.jaw.heart_b.R",
+      "portrait.jaw.narrow_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_el_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.round_b.R",
@@ -661,7 +1132,23 @@
     "bottom": "paper",
     "left": "ink_to_paper@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.oval_a.R",
@@ -674,7 +1161,34 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.elf_b.R",
+      "portrait.jaw.heart_b.R",
+      "portrait.jaw.narrow_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_el_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_el_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.oval_b.R",
@@ -687,7 +1201,23 @@
     "bottom": "paper",
     "left": "ink_to_paper@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.square_a.R",
@@ -700,7 +1230,30 @@
     "bottom": "paper",
     "left": "ink_to_paper@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.bearded_b.R",
+      "portrait.jaw.jowls_b.R",
+      "portrait.jaw.long_b.R",
+      "portrait.jaw.orc_b.R",
+      "portrait.jaw.square_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_el_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.square_b.R",
@@ -713,7 +1266,18 @@
     "bottom": "paper",
     "left": "ink_to_paper@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.square_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.narrow_a.R",
@@ -726,7 +1290,32 @@
     "bottom": "paper",
     "left": "ink_to_paper@5"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.elf_b.R",
+      "portrait.jaw.heart_b.R",
+      "portrait.jaw.narrow_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_el_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_el_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_el_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.narrow_b.R",
@@ -739,7 +1328,21 @@
     "bottom": "paper",
     "left": "ink_to_paper@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.heart_a.R",
@@ -752,7 +1355,28 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.elf_b.R",
+      "portrait.jaw.heart_b.R",
+      "portrait.jaw.narrow_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.heart_b.R",
@@ -765,7 +1389,21 @@
     "bottom": "paper",
     "left": "ink_to_paper@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.long_a.R",
@@ -778,7 +1416,38 @@
     "bottom": "paper",
     "left": "ink_to_paper@8"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.bearded_b.R",
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.heart_b.R",
+      "portrait.jaw.jowls_b.R",
+      "portrait.jaw.long_b.R",
+      "portrait.jaw.narrow_b.R",
+      "portrait.jaw.orc_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.square_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_el_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_el_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.long_b.R",
@@ -791,7 +1460,19 @@
     "bottom": "paper",
     "left": "ink_to_paper@12"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.square_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.wide_a.R",
@@ -804,7 +1485,28 @@
     "bottom": "paper",
     "left": "ink_to_paper@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.heart_b.R",
+      "portrait.jaw.jowls_b.R",
+      "portrait.jaw.long_b.R",
+      "portrait.jaw.narrow_b.R",
+      "portrait.jaw.orc_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.wide_b.R",
@@ -817,7 +1519,23 @@
     "bottom": "paper",
     "left": "ink_to_paper@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.double_a.R",
@@ -830,7 +1548,28 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.elf_b.R",
+      "portrait.jaw.heart_b.R",
+      "portrait.jaw.narrow_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.double_b.R",
@@ -843,7 +1582,23 @@
     "bottom": "paper",
     "left": "ink_to_paper@12"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.jowls_a.R",
@@ -856,7 +1611,36 @@
     "bottom": "paper",
     "left": "ink_to_paper@8"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.bearded_b.R",
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.heart_b.R",
+      "portrait.jaw.jowls_b.R",
+      "portrait.jaw.long_b.R",
+      "portrait.jaw.narrow_b.R",
+      "portrait.jaw.orc_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.square_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_el_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.jowls_b.R",
@@ -869,7 +1653,19 @@
     "bottom": "paper",
     "left": "ink_to_paper@13"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.square_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.bearded_a.R",
@@ -882,7 +1678,30 @@
     "bottom": "paper",
     "left": "ink_to_paper@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.bearded_b.R",
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.jowls_b.R",
+      "portrait.jaw.long_b.R",
+      "portrait.jaw.orc_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.square_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.bearded_b.R",
@@ -895,7 +1714,18 @@
     "bottom": "paper",
     "left": "ink_to_paper@14"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.square_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.orc_a.R",
@@ -908,7 +1738,30 @@
     "bottom": "paper",
     "left": "ink_to_paper@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.bearded_b.R",
+      "portrait.jaw.double_b.R",
+      "portrait.jaw.jowls_b.R",
+      "portrait.jaw.long_b.R",
+      "portrait.jaw.orc_b.R",
+      "portrait.jaw.oval_b.R",
+      "portrait.jaw.round_b.R",
+      "portrait.jaw.square_b.R",
+      "portrait.jaw.wide_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_el_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.orc_b.R",
@@ -921,7 +1774,19 @@
     "bottom": "paper",
     "left": "ink_to_paper@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.square_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.elf_a.R",
@@ -934,7 +1799,22 @@
     "bottom": "paper",
     "left": "ink_to_paper@2"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "jaw.R.b": [
+      "portrait.jaw.elf_b.R"
+     ]
+    },
+    "top": {
+     "cheek.R.a": [
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_el_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_el_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.jaw.elf_b.R",
@@ -947,7 +1827,19 @@
     "bottom": "paper",
     "left": "ink_to_paper@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "jaw.R.a": [
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.elf_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.eye.round_thin.L",
@@ -2520,7 +3412,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nose.R": [
+      "portrait.nose.small.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.long.L",
@@ -2533,7 +3439,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nose.R": [
+      "portrait.nose.long.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.wide.L",
@@ -2546,7 +3466,19 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nose.R": [
+      "portrait.nose.wide.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.button.L",
@@ -2559,7 +3491,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nose.R": [
+      "portrait.nose.button.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.pointed.L",
@@ -2572,7 +3511,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nose.R": [
+      "portrait.nose.pointed.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.broken.L",
@@ -2585,7 +3538,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nose.R": [
+      "portrait.nose.broken.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.upturned.L",
@@ -2598,7 +3565,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nose.R": [
+      "portrait.nose.upturned.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.flat.L",
@@ -2611,7 +3585,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nose.R": [
+      "portrait.nose.flat.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.small.R",
@@ -2624,7 +3605,21 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nose.L": [
+      "portrait.nose.small.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.long.R",
@@ -2637,7 +3632,21 @@
     "bottom": "paper",
     "left": "ink_to_paper@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nose.L": [
+      "portrait.nose.long.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.wide.R",
@@ -2650,7 +3659,19 @@
     "bottom": "paper",
     "left": "ink_run@6+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nose.L": [
+      "portrait.nose.wide.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.button.R",
@@ -2663,7 +3684,14 @@
     "bottom": "paper",
     "left": "complex:0011001000000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nose.L": [
+      "portrait.nose.button.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.pointed.R",
@@ -2676,7 +3704,21 @@
     "bottom": "paper",
     "left": "complex:1111111001000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nose.L": [
+      "portrait.nose.pointed.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.broken.R",
@@ -2689,7 +3731,21 @@
     "bottom": "paper",
     "left": "ink_to_paper@8"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nose.L": [
+      "portrait.nose.broken.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.upturned.R",
@@ -2702,7 +3758,14 @@
     "bottom": "paper",
     "left": "ink_run@2+5"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nose.L": [
+      "portrait.nose.upturned.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nose.flat.R",
@@ -2715,7 +3778,14 @@
     "bottom": "paper",
     "left": "complex:0000010100000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nose.L": [
+      "portrait.nose.flat.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.shade_long.L",
@@ -2728,7 +3798,42 @@
     "bottom": "paper_to_ink@7",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "bridge.R": [
+      "portrait.bridge.shade_long.R"
+     ]
+    },
+    "bottom": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_bow.L",
+      "portrait.nosemouth.pointed_cupid.L",
+      "portrait.nosemouth.pointed_frown.L",
+      "portrait.nosemouth.pointed_full.L",
+      "portrait.nosemouth.pointed_grin.L",
+      "portrait.nosemouth.pointed_heart.L",
+      "portrait.nosemouth.pointed_neutral.L",
+      "portrait.nosemouth.pointed_open.L",
+      "portrait.nosemouth.pointed_smile.L",
+      "portrait.nosemouth.pointed_smilefull.L",
+      "portrait.nosemouth.pointed_smirk.L",
+      "portrait.nosemouth.pointed_tusks.L",
+      "portrait.nosemouth.small_bow.L",
+      "portrait.nosemouth.small_cupid.L",
+      "portrait.nosemouth.small_frown.L",
+      "portrait.nosemouth.small_full.L",
+      "portrait.nosemouth.small_grin.L",
+      "portrait.nosemouth.small_heart.L",
+      "portrait.nosemouth.small_neutral.L",
+      "portrait.nosemouth.small_open.L",
+      "portrait.nosemouth.small_smile.L",
+      "portrait.nosemouth.small_smilefull.L",
+      "portrait.nosemouth.small_smirk.L",
+      "portrait.nosemouth.small_tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.shade.L",
@@ -2741,7 +3846,42 @@
     "bottom": "paper_to_ink@7",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "bridge.R": [
+      "portrait.bridge.shade.R"
+     ]
+    },
+    "bottom": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_bow.L",
+      "portrait.nosemouth.pointed_cupid.L",
+      "portrait.nosemouth.pointed_frown.L",
+      "portrait.nosemouth.pointed_full.L",
+      "portrait.nosemouth.pointed_grin.L",
+      "portrait.nosemouth.pointed_heart.L",
+      "portrait.nosemouth.pointed_neutral.L",
+      "portrait.nosemouth.pointed_open.L",
+      "portrait.nosemouth.pointed_smile.L",
+      "portrait.nosemouth.pointed_smilefull.L",
+      "portrait.nosemouth.pointed_smirk.L",
+      "portrait.nosemouth.pointed_tusks.L",
+      "portrait.nosemouth.small_bow.L",
+      "portrait.nosemouth.small_cupid.L",
+      "portrait.nosemouth.small_frown.L",
+      "portrait.nosemouth.small_full.L",
+      "portrait.nosemouth.small_grin.L",
+      "portrait.nosemouth.small_heart.L",
+      "portrait.nosemouth.small_neutral.L",
+      "portrait.nosemouth.small_open.L",
+      "portrait.nosemouth.small_smile.L",
+      "portrait.nosemouth.small_smilefull.L",
+      "portrait.nosemouth.small_smirk.L",
+      "portrait.nosemouth.small_tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.shade_short.L",
@@ -2754,7 +3894,42 @@
     "bottom": "paper_to_ink@7",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "bridge.R": [
+      "portrait.bridge.shade_short.R"
+     ]
+    },
+    "bottom": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_bow.L",
+      "portrait.nosemouth.pointed_cupid.L",
+      "portrait.nosemouth.pointed_frown.L",
+      "portrait.nosemouth.pointed_full.L",
+      "portrait.nosemouth.pointed_grin.L",
+      "portrait.nosemouth.pointed_heart.L",
+      "portrait.nosemouth.pointed_neutral.L",
+      "portrait.nosemouth.pointed_open.L",
+      "portrait.nosemouth.pointed_smile.L",
+      "portrait.nosemouth.pointed_smilefull.L",
+      "portrait.nosemouth.pointed_smirk.L",
+      "portrait.nosemouth.pointed_tusks.L",
+      "portrait.nosemouth.small_bow.L",
+      "portrait.nosemouth.small_cupid.L",
+      "portrait.nosemouth.small_frown.L",
+      "portrait.nosemouth.small_full.L",
+      "portrait.nosemouth.small_grin.L",
+      "portrait.nosemouth.small_heart.L",
+      "portrait.nosemouth.small_neutral.L",
+      "portrait.nosemouth.small_open.L",
+      "portrait.nosemouth.small_smile.L",
+      "portrait.nosemouth.small_smilefull.L",
+      "portrait.nosemouth.small_smirk.L",
+      "portrait.nosemouth.small_tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.wide.L",
@@ -2767,7 +3942,25 @@
     "bottom": "ink_run@6+1",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_bow.L",
+      "portrait.nosemouth.wide_cupid.L",
+      "portrait.nosemouth.wide_frown.L",
+      "portrait.nosemouth.wide_full.L",
+      "portrait.nosemouth.wide_grin.L",
+      "portrait.nosemouth.wide_heart.L",
+      "portrait.nosemouth.wide_neutral.L",
+      "portrait.nosemouth.wide_open.L",
+      "portrait.nosemouth.wide_smile.L",
+      "portrait.nosemouth.wide_smilefull.L",
+      "portrait.nosemouth.wide_smirk.L",
+      "portrait.nosemouth.wide_tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.dot.L",
@@ -2780,7 +3973,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "bridge.R": [
+      "portrait.bridge.dot.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.shade_long.R",
@@ -2793,7 +3993,42 @@
     "bottom": "ink_to_paper@1",
     "left": "paper_to_ink@2"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "bridge.L": [
+      "portrait.bridge.shade_long.L"
+     ]
+    },
+    "bottom": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_bow.R",
+      "portrait.nosemouth.pointed_cupid.R",
+      "portrait.nosemouth.pointed_frown.R",
+      "portrait.nosemouth.pointed_full.R",
+      "portrait.nosemouth.pointed_grin.R",
+      "portrait.nosemouth.pointed_heart.R",
+      "portrait.nosemouth.pointed_neutral.R",
+      "portrait.nosemouth.pointed_open.R",
+      "portrait.nosemouth.pointed_smile.R",
+      "portrait.nosemouth.pointed_smilefull.R",
+      "portrait.nosemouth.pointed_smirk.R",
+      "portrait.nosemouth.pointed_tusks.R",
+      "portrait.nosemouth.small_bow.R",
+      "portrait.nosemouth.small_cupid.R",
+      "portrait.nosemouth.small_frown.R",
+      "portrait.nosemouth.small_full.R",
+      "portrait.nosemouth.small_grin.R",
+      "portrait.nosemouth.small_heart.R",
+      "portrait.nosemouth.small_neutral.R",
+      "portrait.nosemouth.small_open.R",
+      "portrait.nosemouth.small_smile.R",
+      "portrait.nosemouth.small_smilefull.R",
+      "portrait.nosemouth.small_smirk.R",
+      "portrait.nosemouth.small_tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.shade.R",
@@ -2806,7 +4041,42 @@
     "bottom": "ink_to_paper@1",
     "left": "paper_to_ink@5"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "bridge.L": [
+      "portrait.bridge.shade.L"
+     ]
+    },
+    "bottom": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_bow.R",
+      "portrait.nosemouth.pointed_cupid.R",
+      "portrait.nosemouth.pointed_frown.R",
+      "portrait.nosemouth.pointed_full.R",
+      "portrait.nosemouth.pointed_grin.R",
+      "portrait.nosemouth.pointed_heart.R",
+      "portrait.nosemouth.pointed_neutral.R",
+      "portrait.nosemouth.pointed_open.R",
+      "portrait.nosemouth.pointed_smile.R",
+      "portrait.nosemouth.pointed_smilefull.R",
+      "portrait.nosemouth.pointed_smirk.R",
+      "portrait.nosemouth.pointed_tusks.R",
+      "portrait.nosemouth.small_bow.R",
+      "portrait.nosemouth.small_cupid.R",
+      "portrait.nosemouth.small_frown.R",
+      "portrait.nosemouth.small_full.R",
+      "portrait.nosemouth.small_grin.R",
+      "portrait.nosemouth.small_heart.R",
+      "portrait.nosemouth.small_neutral.R",
+      "portrait.nosemouth.small_open.R",
+      "portrait.nosemouth.small_smile.R",
+      "portrait.nosemouth.small_smilefull.R",
+      "portrait.nosemouth.small_smirk.R",
+      "portrait.nosemouth.small_tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.shade_short.R",
@@ -2819,7 +4089,42 @@
     "bottom": "ink_to_paper@1",
     "left": "paper_to_ink@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "bridge.L": [
+      "portrait.bridge.shade_short.L"
+     ]
+    },
+    "bottom": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_bow.R",
+      "portrait.nosemouth.pointed_cupid.R",
+      "portrait.nosemouth.pointed_frown.R",
+      "portrait.nosemouth.pointed_full.R",
+      "portrait.nosemouth.pointed_grin.R",
+      "portrait.nosemouth.pointed_heart.R",
+      "portrait.nosemouth.pointed_neutral.R",
+      "portrait.nosemouth.pointed_open.R",
+      "portrait.nosemouth.pointed_smile.R",
+      "portrait.nosemouth.pointed_smilefull.R",
+      "portrait.nosemouth.pointed_smirk.R",
+      "portrait.nosemouth.pointed_tusks.R",
+      "portrait.nosemouth.small_bow.R",
+      "portrait.nosemouth.small_cupid.R",
+      "portrait.nosemouth.small_frown.R",
+      "portrait.nosemouth.small_full.R",
+      "portrait.nosemouth.small_grin.R",
+      "portrait.nosemouth.small_heart.R",
+      "portrait.nosemouth.small_neutral.R",
+      "portrait.nosemouth.small_open.R",
+      "portrait.nosemouth.small_smile.R",
+      "portrait.nosemouth.small_smilefull.R",
+      "portrait.nosemouth.small_smirk.R",
+      "portrait.nosemouth.small_tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.wide.R",
@@ -2832,7 +4137,25 @@
     "bottom": "ink_run@1+1",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_bow.R",
+      "portrait.nosemouth.wide_cupid.R",
+      "portrait.nosemouth.wide_frown.R",
+      "portrait.nosemouth.wide_full.R",
+      "portrait.nosemouth.wide_grin.R",
+      "portrait.nosemouth.wide_heart.R",
+      "portrait.nosemouth.wide_neutral.R",
+      "portrait.nosemouth.wide_open.R",
+      "portrait.nosemouth.wide_smile.R",
+      "portrait.nosemouth.wide_smilefull.R",
+      "portrait.nosemouth.wide_smirk.R",
+      "portrait.nosemouth.wide_tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.bridge.dot.R",
@@ -2845,7 +4168,14 @@
     "bottom": "paper",
     "left": "ink_run@11+2"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "bridge.L": [
+      "portrait.bridge.dot.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w2_a.L",
@@ -2858,7 +4188,18 @@
     "bottom": "paper_to_ink@2",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w3_a.L",
@@ -2871,7 +4212,19 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w5_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w5_a.L",
@@ -2884,7 +4237,17 @@
     "bottom": "paper_to_ink@5",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w5_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t2_4_a.L",
@@ -2897,7 +4260,19 @@
     "bottom": "paper_to_ink@4",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w5_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t3_5_a.L",
@@ -2910,7 +4285,17 @@
     "bottom": "paper_to_ink@5",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w5_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.blush_b.L",
@@ -3014,7 +4399,19 @@
     "bottom": "ink_to_paper@4",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w5_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t3_5_a.R",
@@ -3027,7 +4424,17 @@
     "bottom": "ink_to_paper@3",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w5_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.blush_b.R",
@@ -3131,7 +4538,14 @@
     "bottom": "ink",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w2_el_a.L",
@@ -3144,7 +4558,26 @@
     "bottom": "paper_to_ink@2",
     "left": "ink_to_paper@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.b": [
+      "portrait.side.pointed_b.L"
+     ]
+    },
+    "bottom": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.square_a.L",
+      "portrait.jaw.wide_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w3_eu_a.L",
@@ -3157,7 +4590,14 @@
     "bottom": "ink",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w3_el_a.L",
@@ -3170,7 +4610,27 @@
     "bottom": "paper_to_ink@3",
     "left": "ink_to_paper@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.b": [
+      "portrait.side.pointed_b.L"
+     ]
+    },
+    "bottom": {
+     "jaw.L.a": [
+      "portrait.jaw.bearded_a.L",
+      "portrait.jaw.double_a.L",
+      "portrait.jaw.heart_a.L",
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.orc_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.square_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w5_eu_a.L",
@@ -3183,7 +4643,14 @@
     "bottom": "ink",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w5_el_a.L",
@@ -3196,7 +4663,22 @@
     "bottom": "paper_to_ink@5",
     "left": "ink_to_paper@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.b": [
+      "portrait.side.pointed_b.L"
+     ]
+    },
+    "bottom": {
+     "jaw.L.a": [
+      "portrait.jaw.elf_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.oval_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t2_4_eu_a.L",
@@ -3209,7 +4691,14 @@
     "bottom": "ink",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t2_4_el_a.L",
@@ -3222,7 +4711,24 @@
     "bottom": "paper_to_ink@4",
     "left": "ink_to_paper@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.b": [
+      "portrait.side.pointed_b.L"
+     ]
+    },
+    "bottom": {
+     "jaw.L.a": [
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.square_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t3_5_eu_a.L",
@@ -3235,7 +4741,14 @@
     "bottom": "ink",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t3_5_el_a.L",
@@ -3248,7 +4761,22 @@
     "bottom": "paper_to_ink@5",
     "left": "ink_to_paper@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.b": [
+      "portrait.side.pointed_b.L"
+     ]
+    },
+    "bottom": {
+     "jaw.L.a": [
+      "portrait.jaw.elf_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.oval_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w2_eu_a.R",
@@ -3261,7 +4789,14 @@
     "bottom": "ink",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w2_el_a.R",
@@ -3274,7 +4809,26 @@
     "bottom": "ink_to_paper@6",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.b": [
+      "portrait.side.pointed_b.R"
+     ]
+    },
+    "bottom": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.square_a.R",
+      "portrait.jaw.wide_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w3_eu_a.R",
@@ -3287,7 +4841,14 @@
     "bottom": "ink",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w3_el_a.R",
@@ -3300,7 +4861,27 @@
     "bottom": "ink_to_paper@5",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.b": [
+      "portrait.side.pointed_b.R"
+     ]
+    },
+    "bottom": {
+     "jaw.R.a": [
+      "portrait.jaw.bearded_a.R",
+      "portrait.jaw.double_a.R",
+      "portrait.jaw.heart_a.R",
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.orc_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.square_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w5_eu_a.R",
@@ -3313,7 +4894,14 @@
     "bottom": "ink",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w5_el_a.R",
@@ -3326,7 +4914,22 @@
     "bottom": "ink_to_paper@3",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.b": [
+      "portrait.side.pointed_b.R"
+     ]
+    },
+    "bottom": {
+     "jaw.R.a": [
+      "portrait.jaw.elf_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.oval_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t2_4_eu_a.R",
@@ -3339,7 +4942,14 @@
     "bottom": "ink",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t2_4_el_a.R",
@@ -3352,7 +4962,24 @@
     "bottom": "ink_to_paper@4",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.b": [
+      "portrait.side.pointed_b.R"
+     ]
+    },
+    "bottom": {
+     "jaw.R.a": [
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.square_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t3_5_eu_a.R",
@@ -3365,7 +4992,14 @@
     "bottom": "ink",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.t3_5_el_a.R",
@@ -3378,7 +5012,22 @@
     "bottom": "ink_to_paper@3",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.b": [
+      "portrait.side.pointed_b.R"
+     ]
+    },
+    "bottom": {
+     "jaw.R.a": [
+      "portrait.jaw.elf_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.oval_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.neutral.L",
@@ -3391,7 +5040,15 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.grin.R",
+      "portrait.mouth.neutral.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.smile.L",
@@ -3404,7 +5061,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.small.R",
+      "portrait.mouth.smile.R",
+      "portrait.mouth.smirk.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.grin.L",
@@ -3417,7 +5083,15 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.grin.R",
+      "portrait.mouth.neutral.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.frown.L",
@@ -3430,7 +5104,17 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.bite.R",
+      "portrait.mouth.fangs.R",
+      "portrait.mouth.frown.R",
+      "portrait.mouth.tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.open.L",
@@ -3443,7 +5127,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.open.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.smirk.L",
@@ -3456,7 +5147,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.small.R",
+      "portrait.mouth.smile.R",
+      "portrait.mouth.smirk.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.small.L",
@@ -3469,7 +5169,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.small.R",
+      "portrait.mouth.smile.R",
+      "portrait.mouth.smirk.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.teeth.L",
@@ -3482,7 +5191,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.teeth.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.tongue.L",
@@ -3495,7 +5211,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.tongue.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.pout.L",
@@ -3508,7 +5231,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.pout.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.bite.L",
@@ -3521,7 +5251,17 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.bite.R",
+      "portrait.mouth.fangs.R",
+      "portrait.mouth.frown.R",
+      "portrait.mouth.tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.fangs.L",
@@ -3534,7 +5274,17 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.bite.R",
+      "portrait.mouth.fangs.R",
+      "portrait.mouth.frown.R",
+      "portrait.mouth.tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.tusks.L",
@@ -3547,7 +5297,17 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.bite.R",
+      "portrait.mouth.fangs.R",
+      "portrait.mouth.frown.R",
+      "portrait.mouth.tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.surprised.L",
@@ -3560,7 +5320,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.surprised.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.full.L",
@@ -3573,7 +5340,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.full.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.bow.L",
@@ -3586,7 +5360,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.bow.R",
+      "portrait.mouth.cupid.R",
+      "portrait.mouth.smilefull.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.cupid.L",
@@ -3599,7 +5382,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.bow.R",
+      "portrait.mouth.cupid.R",
+      "portrait.mouth.smilefull.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.smilefull.L",
@@ -3612,7 +5404,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.bow.R",
+      "portrait.mouth.cupid.R",
+      "portrait.mouth.smilefull.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.heart.L",
@@ -3625,7 +5426,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "mouth.R": [
+      "portrait.mouth.heart.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.neutral.R",
@@ -3638,7 +5446,15 @@
     "bottom": "paper",
     "left": "complex:0001010000000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.grin.L",
+      "portrait.mouth.neutral.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.smile.R",
@@ -3651,7 +5467,16 @@
     "bottom": "paper",
     "left": "ink_run@4+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.small.L",
+      "portrait.mouth.smile.L",
+      "portrait.mouth.smirk.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.grin.R",
@@ -3664,7 +5489,15 @@
     "bottom": "paper",
     "left": "complex:0001010000000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.grin.L",
+      "portrait.mouth.neutral.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.frown.R",
@@ -3677,7 +5510,17 @@
     "bottom": "paper",
     "left": "ink_run@3+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.bite.L",
+      "portrait.mouth.fangs.L",
+      "portrait.mouth.frown.L",
+      "portrait.mouth.tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.open.R",
@@ -3690,7 +5533,14 @@
     "bottom": "paper",
     "left": "ink_run@2+6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.open.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.smirk.R",
@@ -3703,7 +5553,16 @@
     "bottom": "paper",
     "left": "ink_run@4+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.small.L",
+      "portrait.mouth.smile.L",
+      "portrait.mouth.smirk.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.small.R",
@@ -3716,7 +5575,16 @@
     "bottom": "paper",
     "left": "ink_run@4+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.small.L",
+      "portrait.mouth.smile.L",
+      "portrait.mouth.smirk.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.teeth.R",
@@ -3729,7 +5597,14 @@
     "bottom": "paper",
     "left": "complex:0010010000000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.teeth.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.tongue.R",
@@ -3742,7 +5617,14 @@
     "bottom": "paper",
     "left": "complex:0001011000000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.tongue.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.pout.R",
@@ -3755,7 +5637,14 @@
     "bottom": "paper",
     "left": "complex:0001001000000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.pout.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.bite.R",
@@ -3768,7 +5657,17 @@
     "bottom": "paper",
     "left": "ink_run@3+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.bite.L",
+      "portrait.mouth.fangs.L",
+      "portrait.mouth.frown.L",
+      "portrait.mouth.tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.fangs.R",
@@ -3781,7 +5680,17 @@
     "bottom": "paper",
     "left": "ink_run@3+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.bite.L",
+      "portrait.mouth.fangs.L",
+      "portrait.mouth.frown.L",
+      "portrait.mouth.tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.tusks.R",
@@ -3794,7 +5703,17 @@
     "bottom": "paper",
     "left": "ink_run@3+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.bite.L",
+      "portrait.mouth.fangs.L",
+      "portrait.mouth.frown.L",
+      "portrait.mouth.tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.surprised.R",
@@ -3807,7 +5726,14 @@
     "bottom": "paper",
     "left": "complex:0100000100000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.surprised.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.full.R",
@@ -3820,7 +5746,14 @@
     "bottom": "paper",
     "left": "complex:0000101110000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.full.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.bow.R",
@@ -3833,7 +5766,16 @@
     "bottom": "paper",
     "left": "ink_run@4+3"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.bow.L",
+      "portrait.mouth.cupid.L",
+      "portrait.mouth.smilefull.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.cupid.R",
@@ -3846,7 +5788,16 @@
     "bottom": "paper",
     "left": "ink_run@4+3"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.bow.L",
+      "portrait.mouth.cupid.L",
+      "portrait.mouth.smilefull.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.smilefull.R",
@@ -3859,7 +5810,16 @@
     "bottom": "paper",
     "left": "ink_run@4+3"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.bow.L",
+      "portrait.mouth.cupid.L",
+      "portrait.mouth.smilefull.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.mouth.heart.R",
@@ -3872,7 +5832,14 @@
     "bottom": "paper",
     "left": "ink_run@4+5"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "mouth.L": [
+      "portrait.mouth.heart.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_neutral.L",
@@ -3885,7 +5852,22 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_grin.R",
+      "portrait.nosemouth.small_neutral.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_smile.L",
@@ -3898,7 +5880,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_smile.R",
+      "portrait.nosemouth.small_smirk.R",
+      "portrait.nosemouth.small_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_grin.L",
@@ -3911,7 +5909,22 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_grin.R",
+      "portrait.nosemouth.small_neutral.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_frown.L",
@@ -3924,7 +5937,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_frown.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_open.L",
@@ -3937,7 +5964,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_open.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_smirk.L",
@@ -3950,7 +5991,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_smile.R",
+      "portrait.nosemouth.small_smirk.R",
+      "portrait.nosemouth.small_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_tusks.L",
@@ -3963,7 +6020,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_smile.R",
+      "portrait.nosemouth.small_smirk.R",
+      "portrait.nosemouth.small_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_neutral.L",
@@ -3976,7 +6049,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_grin.R",
+      "portrait.nosemouth.wide_neutral.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_smile.L",
@@ -3989,7 +6075,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_smile.R",
+      "portrait.nosemouth.wide_smirk.R",
+      "portrait.nosemouth.wide_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_grin.L",
@@ -4002,7 +6102,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_grin.R",
+      "portrait.nosemouth.wide_neutral.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_frown.L",
@@ -4015,7 +6128,19 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_frown.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_open.L",
@@ -4028,7 +6153,19 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_open.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_smirk.L",
@@ -4041,7 +6178,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_smile.R",
+      "portrait.nosemouth.wide_smirk.R",
+      "portrait.nosemouth.wide_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_tusks.L",
@@ -4054,7 +6205,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_smile.R",
+      "portrait.nosemouth.wide_smirk.R",
+      "portrait.nosemouth.wide_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_neutral.L",
@@ -4067,7 +6232,22 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_grin.R",
+      "portrait.nosemouth.pointed_neutral.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_smile.L",
@@ -4080,7 +6260,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_smile.R",
+      "portrait.nosemouth.pointed_smirk.R",
+      "portrait.nosemouth.pointed_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_grin.L",
@@ -4093,7 +6289,22 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_grin.R",
+      "portrait.nosemouth.pointed_neutral.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_frown.L",
@@ -4106,7 +6317,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_frown.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_open.L",
@@ -4119,7 +6344,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_open.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_smirk.L",
@@ -4132,7 +6371,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_smile.R",
+      "portrait.nosemouth.pointed_smirk.R",
+      "portrait.nosemouth.pointed_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_tusks.L",
@@ -4145,7 +6400,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_smile.R",
+      "portrait.nosemouth.pointed_smirk.R",
+      "portrait.nosemouth.pointed_tusks.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_neutral.L",
@@ -4158,7 +6429,15 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_grin.R",
+      "portrait.nosemouth.upturned_neutral.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_smile.L",
@@ -4171,7 +6450,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_smile.R",
+      "portrait.nosemouth.upturned_smirk.R",
+      "portrait.nosemouth.upturned_tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_grin.L",
@@ -4184,7 +6472,15 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_grin.R",
+      "portrait.nosemouth.upturned_neutral.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_frown.L",
@@ -4197,7 +6493,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_frown.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_open.L",
@@ -4210,7 +6513,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_open.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_smirk.L",
@@ -4223,7 +6533,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_smile.R",
+      "portrait.nosemouth.upturned_smirk.R",
+      "portrait.nosemouth.upturned_tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_tusks.L",
@@ -4236,7 +6555,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_smile.R",
+      "portrait.nosemouth.upturned_smirk.R",
+      "portrait.nosemouth.upturned_tusks.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_neutral.R",
@@ -4249,7 +6577,22 @@
     "bottom": "paper",
     "left": "complex:1111110000001010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_grin.L",
+      "portrait.nosemouth.small_neutral.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_smile.R",
@@ -4262,7 +6605,23 @@
     "bottom": "paper",
     "left": "complex:1111110000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_smile.L",
+      "portrait.nosemouth.small_smirk.L",
+      "portrait.nosemouth.small_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_grin.R",
@@ -4275,7 +6634,22 @@
     "bottom": "paper",
     "left": "complex:1111110000001010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_grin.L",
+      "portrait.nosemouth.small_neutral.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_frown.R",
@@ -4288,7 +6662,21 @@
     "bottom": "paper",
     "left": "complex:1111110000001000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_frown.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_open.R",
@@ -4301,7 +6689,21 @@
     "bottom": "paper",
     "left": "complex:1111110001111110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_open.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_smirk.R",
@@ -4314,7 +6716,23 @@
     "bottom": "paper",
     "left": "complex:1111110000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_smile.L",
+      "portrait.nosemouth.small_smirk.L",
+      "portrait.nosemouth.small_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_tusks.R",
@@ -4327,7 +6745,23 @@
     "bottom": "paper",
     "left": "complex:1111110000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_smile.L",
+      "portrait.nosemouth.small_smirk.L",
+      "portrait.nosemouth.small_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_neutral.R",
@@ -4340,7 +6774,20 @@
     "bottom": "paper",
     "left": "complex:0000001000001010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_grin.L",
+      "portrait.nosemouth.wide_neutral.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_smile.R",
@@ -4353,7 +6800,21 @@
     "bottom": "paper",
     "left": "complex:0000001000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_smile.L",
+      "portrait.nosemouth.wide_smirk.L",
+      "portrait.nosemouth.wide_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_grin.R",
@@ -4366,7 +6827,20 @@
     "bottom": "paper",
     "left": "complex:0000001000001010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_grin.L",
+      "portrait.nosemouth.wide_neutral.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_frown.R",
@@ -4379,7 +6853,19 @@
     "bottom": "paper",
     "left": "complex:0000001000001000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_frown.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_open.R",
@@ -4392,7 +6878,19 @@
     "bottom": "paper",
     "left": "complex:0000001001111110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_open.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_smirk.R",
@@ -4405,7 +6903,21 @@
     "bottom": "paper",
     "left": "complex:0000001000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_smile.L",
+      "portrait.nosemouth.wide_smirk.L",
+      "portrait.nosemouth.wide_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_tusks.R",
@@ -4418,7 +6930,21 @@
     "bottom": "paper",
     "left": "complex:0000001000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_smile.L",
+      "portrait.nosemouth.wide_smirk.L",
+      "portrait.nosemouth.wide_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_neutral.R",
@@ -4431,7 +6957,22 @@
     "bottom": "paper",
     "left": "complex:1111100100001010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_grin.L",
+      "portrait.nosemouth.pointed_neutral.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_smile.R",
@@ -4444,7 +6985,23 @@
     "bottom": "paper",
     "left": "complex:1111100100000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_smile.L",
+      "portrait.nosemouth.pointed_smirk.L",
+      "portrait.nosemouth.pointed_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_grin.R",
@@ -4457,7 +7014,22 @@
     "bottom": "paper",
     "left": "complex:1111100100001010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_grin.L",
+      "portrait.nosemouth.pointed_neutral.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_frown.R",
@@ -4470,7 +7042,21 @@
     "bottom": "paper",
     "left": "complex:1111100100001000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_frown.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_open.R",
@@ -4483,7 +7069,21 @@
     "bottom": "paper",
     "left": "complex:1111100101111110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_open.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_smirk.R",
@@ -4496,7 +7096,23 @@
     "bottom": "paper",
     "left": "complex:1111100100000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_smile.L",
+      "portrait.nosemouth.pointed_smirk.L",
+      "portrait.nosemouth.pointed_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_tusks.R",
@@ -4509,7 +7125,23 @@
     "bottom": "paper",
     "left": "complex:1111100100000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_smile.L",
+      "portrait.nosemouth.pointed_smirk.L",
+      "portrait.nosemouth.pointed_tusks.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_neutral.R",
@@ -4522,7 +7154,15 @@
     "bottom": "paper",
     "left": "complex:0011111000001010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_grin.L",
+      "portrait.nosemouth.upturned_neutral.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_smile.R",
@@ -4535,7 +7175,16 @@
     "bottom": "paper",
     "left": "complex:0011111000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_smile.L",
+      "portrait.nosemouth.upturned_smirk.L",
+      "portrait.nosemouth.upturned_tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_grin.R",
@@ -4548,7 +7197,15 @@
     "bottom": "paper",
     "left": "complex:0011111000001010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_grin.L",
+      "portrait.nosemouth.upturned_neutral.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_frown.R",
@@ -4561,7 +7218,14 @@
     "bottom": "paper",
     "left": "complex:0011111000001000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_frown.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_open.R",
@@ -4574,7 +7238,14 @@
     "bottom": "paper",
     "left": "complex:0011111001111110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_open.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_smirk.R",
@@ -4587,7 +7258,16 @@
     "bottom": "paper",
     "left": "complex:0011111000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_smile.L",
+      "portrait.nosemouth.upturned_smirk.L",
+      "portrait.nosemouth.upturned_tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_tusks.R",
@@ -4600,7 +7280,16 @@
     "bottom": "paper",
     "left": "complex:0011111000000010"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_smile.L",
+      "portrait.nosemouth.upturned_smirk.L",
+      "portrait.nosemouth.upturned_tusks.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.round.L",
@@ -4613,7 +7302,17 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "chin.R": [
+      "portrait.chin.pointed.R",
+      "portrait.chin.round.R",
+      "portrait.chin.soft.R",
+      "portrait.chin.square.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.square.L",
@@ -4626,7 +7325,17 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "chin.R": [
+      "portrait.chin.pointed.R",
+      "portrait.chin.round.R",
+      "portrait.chin.soft.R",
+      "portrait.chin.square.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.pointed.L",
@@ -4639,7 +7348,17 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "chin.R": [
+      "portrait.chin.pointed.R",
+      "portrait.chin.round.R",
+      "portrait.chin.soft.R",
+      "portrait.chin.square.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.cleft.L",
@@ -4652,7 +7371,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "chin.R": [
+      "portrait.chin.cleft.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.double.L",
@@ -4665,7 +7391,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "chin.R": [
+      "portrait.chin.double.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.soft.L",
@@ -4678,7 +7411,17 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "chin.R": [
+      "portrait.chin.pointed.R",
+      "portrait.chin.round.R",
+      "portrait.chin.soft.R",
+      "portrait.chin.square.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.jagged.L",
@@ -4704,7 +7447,17 @@
     "bottom": "paper",
     "left": "ink_run@7+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "chin.L": [
+      "portrait.chin.pointed.L",
+      "portrait.chin.round.L",
+      "portrait.chin.soft.L",
+      "portrait.chin.square.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.square.R",
@@ -4717,7 +7470,17 @@
     "bottom": "paper",
     "left": "ink_run@7+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "chin.L": [
+      "portrait.chin.pointed.L",
+      "portrait.chin.round.L",
+      "portrait.chin.soft.L",
+      "portrait.chin.square.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.pointed.R",
@@ -4730,7 +7493,17 @@
     "bottom": "paper",
     "left": "ink_run@7+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "chin.L": [
+      "portrait.chin.pointed.L",
+      "portrait.chin.round.L",
+      "portrait.chin.soft.L",
+      "portrait.chin.square.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.cleft.R",
@@ -4743,7 +7516,14 @@
     "bottom": "paper",
     "left": "complex:0001100010000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "chin.L": [
+      "portrait.chin.cleft.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.double.R",
@@ -4756,7 +7536,14 @@
     "bottom": "paper",
     "left": "complex:0000001001000000"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "chin.L": [
+      "portrait.chin.double.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.soft.R",
@@ -4769,7 +7556,17 @@
     "bottom": "paper",
     "left": "ink_run@7+1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "chin.L": [
+      "portrait.chin.pointed.L",
+      "portrait.chin.round.L",
+      "portrait.chin.soft.L",
+      "portrait.chin.square.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.chin.jagged.R",
@@ -4795,7 +7592,24 @@
     "bottom": "paper_to_ink@5",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_eu_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w2_eu_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    },
+    "bottom": {
+     "side.L.b": [
+      "portrait.side.pointed_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.side.pointed_b.L",
@@ -4808,7 +7622,24 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_el_a.L",
+      "portrait.cheek.t3_5_el_a.L",
+      "portrait.cheek.w2_el_a.L",
+      "portrait.cheek.w3_el_a.L",
+      "portrait.cheek.w4_el_a.L",
+      "portrait.cheek.w5_el_a.L"
+     ]
+    },
+    "top": {
+     "side.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.side.pointed_a.R",
@@ -4821,7 +7652,24 @@
     "bottom": "ink_to_paper@3",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_eu_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w2_eu_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    },
+    "bottom": {
+     "side.R.b": [
+      "portrait.side.pointed_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.side.pointed_b.R",
@@ -4834,7 +7682,24 @@
     "bottom": "paper",
     "left": "ink_to_paper@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_el_a.R",
+      "portrait.cheek.t3_5_el_a.R",
+      "portrait.cheek.w2_el_a.R",
+      "portrait.cheek.w3_el_a.R",
+      "portrait.cheek.w4_el_a.R",
+      "portrait.cheek.w5_el_a.R"
+     ]
+    },
+    "top": {
+     "side.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.dome_b.L",
@@ -4847,7 +7712,33 @@
     "bottom": "paper_to_ink@1",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.hat_c.L"
+     ]
+    },
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_eu_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_eu_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.dome_c.L",
@@ -4860,7 +7751,29 @@
     "bottom": "ink",
     "left": "paper_to_ink@8"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L",
+      "portrait.hair.helm_d.L"
+     ]
+    },
+    "left": {
+     "hair.L.b": [
+      "portrait.hair.bald_b.L",
+      "portrait.hair.bun_b.L",
+      "portrait.hair.dome_b.L",
+      "portrait.hair.flat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L",
+      "portrait.hair.tall_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.dome_d.L",
@@ -4873,7 +7786,28 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R",
+      "portrait.hair.helm_d.R"
+     ]
+    },
+    "left": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.hat_c.L",
+      "portrait.hair.helm_c.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.round_a.L",
@@ -4886,7 +7820,22 @@
     "bottom": "paper_to_ink@5",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.b": [
+      "portrait.hair.flat_b.L",
+      "portrait.hair.hat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L"
+     ]
+    },
+    "bottom": {
+     "side.L.a/hairside.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.round_b.L",
@@ -4899,7 +7848,42 @@
     "bottom": "ink",
     "left": "paper_to_ink@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.c": [
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.helm_c.L",
+      "portrait.hair.round_c.L",
+      "portrait.hair.tall_c.L"
+     ]
+    },
+    "left": {
+     "hair.L.a": [
+      "portrait.hair.hat_a.L",
+      "portrait.hair.helm_a.L",
+      "portrait.hair.round_a.L"
+     ]
+    },
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_eu_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_eu_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.round_c.L",
@@ -4912,7 +7896,25 @@
     "bottom": "ink",
     "left": "paper_to_ink@5"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.d": [
+      "portrait.hair.bun_d.L",
+      "portrait.hair.helm_d.L",
+      "portrait.hair.round_d.L",
+      "portrait.hair.tall_d.L"
+     ]
+    },
+    "left": {
+     "hair.L.b": [
+      "portrait.hair.flat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L",
+      "portrait.hair.tall_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.round_d.L",
@@ -4925,7 +7927,23 @@
     "bottom": "ink",
     "left": "paper_to_ink@3"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.d": [
+      "portrait.hair.helm_d.R",
+      "portrait.hair.round_d.R"
+     ]
+    },
+    "left": {
+     "hair.L.c": [
+      "portrait.hair.bun_c.L",
+      "portrait.hair.helm_c.L",
+      "portrait.hair.round_c.L",
+      "portrait.hair.tall_c.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.flat_b.L",
@@ -4938,7 +7956,42 @@
     "bottom": "ink",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.c": [
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.helm_c.L",
+      "portrait.hair.round_c.L",
+      "portrait.hair.tall_c.L"
+     ]
+    },
+    "left": {
+     "hair.L.a": [
+      "portrait.hair.hat_a.L",
+      "portrait.hair.helm_a.L",
+      "portrait.hair.round_a.L"
+     ]
+    },
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_eu_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_eu_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.tall_b.L",
@@ -4951,7 +8004,36 @@
     "bottom": "paper_to_ink@2",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.helm_c.L",
+      "portrait.hair.round_c.L",
+      "portrait.hair.tall_c.L"
+     ]
+    },
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_eu_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_eu_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.tall_c.L",
@@ -4964,7 +8046,25 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.d": [
+      "portrait.hair.bun_d.L",
+      "portrait.hair.helm_d.L",
+      "portrait.hair.round_d.L",
+      "portrait.hair.tall_d.L"
+     ]
+    },
+    "left": {
+     "hair.L.b": [
+      "portrait.hair.flat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L",
+      "portrait.hair.tall_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.tall_d.L",
@@ -4977,7 +8077,15 @@
     "bottom": "ink",
     "left": "paper_to_ink@1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.L.c": [
+      "portrait.hair.round_c.L",
+      "portrait.hair.tall_c.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bun_c.L",
@@ -4990,7 +8098,31 @@
     "bottom": "ink",
     "left": "paper_to_ink@8"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.bun_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L",
+      "portrait.hair.helm_d.L",
+      "portrait.hair.round_d.L"
+     ]
+    },
+    "left": {
+     "hair.L.b": [
+      "portrait.hair.bald_b.L",
+      "portrait.hair.bun_b.L",
+      "portrait.hair.dome_b.L",
+      "portrait.hair.flat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L",
+      "portrait.hair.tall_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bun_d.L",
@@ -5003,7 +8135,17 @@
     "bottom": "ink",
     "left": "paper_to_ink@3"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.L.c": [
+      "portrait.hair.bun_c.L",
+      "portrait.hair.helm_c.L",
+      "portrait.hair.round_c.L",
+      "portrait.hair.tall_c.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bald_b.L",
@@ -5016,7 +8158,29 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.hat_c.L"
+     ]
+    },
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bald_c.L",
@@ -5029,7 +8193,28 @@
     "bottom": "ink",
     "left": "paper_to_ink@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L",
+      "portrait.hair.helm_d.L"
+     ]
+    },
+    "left": {
+     "hair.L.b": [
+      "portrait.hair.bald_b.L",
+      "portrait.hair.bun_b.L",
+      "portrait.hair.dome_b.L",
+      "portrait.hair.hat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.tall_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.hat_a.L",
@@ -5042,7 +8227,22 @@
     "bottom": "paper_to_ink@6",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.b": [
+      "portrait.hair.flat_b.L",
+      "portrait.hair.hat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L"
+     ]
+    },
+    "bottom": {
+     "side.L.a/hairside.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.hat_b.L",
@@ -5055,7 +8255,38 @@
     "bottom": "ink",
     "left": "paper_to_ink@12"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.hat_c.L"
+     ]
+    },
+    "left": {
+     "hair.L.a": [
+      "portrait.hair.hat_a.L",
+      "portrait.hair.helm_a.L",
+      "portrait.hair.round_a.L"
+     ]
+    },
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_eu_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_eu_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.hat_c.L",
@@ -5068,7 +8299,25 @@
     "bottom": "ink",
     "left": "paper_to_ink@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L"
+     ]
+    },
+    "left": {
+     "hair.L.b": [
+      "portrait.hair.bald_b.L",
+      "portrait.hair.bun_b.L",
+      "portrait.hair.dome_b.L",
+      "portrait.hair.hat_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.hat_d.L",
@@ -5081,7 +8330,26 @@
     "bottom": "ink",
     "left": "paper_to_ink@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R"
+     ]
+    },
+    "left": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.hat_c.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.helm_a.L",
@@ -5094,7 +8362,22 @@
     "bottom": "paper_to_ink@6",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.b": [
+      "portrait.hair.flat_b.L",
+      "portrait.hair.hat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L"
+     ]
+    },
+    "bottom": {
+     "side.L.a/hairside.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.helm_b.L",
@@ -5107,7 +8390,43 @@
     "bottom": "ink",
     "left": "paper_to_ink@12"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.helm_c.L",
+      "portrait.hair.round_c.L",
+      "portrait.hair.tall_c.L"
+     ]
+    },
+    "left": {
+     "hair.L.a": [
+      "portrait.hair.hat_a.L",
+      "portrait.hair.helm_a.L",
+      "portrait.hair.round_a.L"
+     ]
+    },
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_eu_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_eu_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.helm_c.L",
@@ -5120,7 +8439,27 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.bun_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.helm_d.L",
+      "portrait.hair.round_d.L"
+     ]
+    },
+    "left": {
+     "hair.L.b": [
+      "portrait.hair.flat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L",
+      "portrait.hair.tall_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.helm_d.L",
@@ -5133,7 +8472,28 @@
     "bottom": "ink",
     "left": "paper_to_ink@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.helm_d.R",
+      "portrait.hair.round_d.R"
+     ]
+    },
+    "left": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.helm_c.L",
+      "portrait.hair.round_c.L",
+      "portrait.hair.tall_c.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.dome_b.R",
@@ -5146,7 +8506,33 @@
     "bottom": "ink_to_paper@7",
     "left": "paper_to_ink@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.hat_c.R"
+     ]
+    },
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_eu_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_eu_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.dome_c.R",
@@ -5159,7 +8545,29 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.b": [
+      "portrait.hair.bald_b.R",
+      "portrait.hair.bun_b.R",
+      "portrait.hair.dome_b.R",
+      "portrait.hair.flat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R",
+      "portrait.hair.tall_b.R"
+     ]
+    },
+    "left": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R",
+      "portrait.hair.helm_d.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.dome_d.R",
@@ -5172,7 +8580,28 @@
     "bottom": "ink",
     "left": "paper_to_ink@5"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.hat_c.R",
+      "portrait.hair.helm_c.R"
+     ]
+    },
+    "left": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L",
+      "portrait.hair.helm_d.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.round_a.R",
@@ -5185,7 +8614,22 @@
     "bottom": "ink_to_paper@3",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.R.b": [
+      "portrait.hair.flat_b.R",
+      "portrait.hair.hat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R"
+     ]
+    },
+    "bottom": {
+     "side.R.a/hairside.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.round_b.R",
@@ -5198,7 +8642,42 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.a": [
+      "portrait.hair.hat_a.R",
+      "portrait.hair.helm_a.R",
+      "portrait.hair.round_a.R"
+     ]
+    },
+    "left": {
+     "hair.R.c": [
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.helm_c.R",
+      "portrait.hair.round_c.R",
+      "portrait.hair.tall_c.R"
+     ]
+    },
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_eu_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_eu_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.round_c.R",
@@ -5211,7 +8690,25 @@
     "bottom": "ink",
     "left": "paper_to_ink@3"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.b": [
+      "portrait.hair.flat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R",
+      "portrait.hair.tall_b.R"
+     ]
+    },
+    "left": {
+     "hair.R.d": [
+      "portrait.hair.bun_d.R",
+      "portrait.hair.helm_d.R",
+      "portrait.hair.round_d.R",
+      "portrait.hair.tall_d.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.round_d.R",
@@ -5224,7 +8721,23 @@
     "bottom": "ink",
     "left": "paper_to_ink@2"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.c": [
+      "portrait.hair.bun_c.R",
+      "portrait.hair.helm_c.R",
+      "portrait.hair.round_c.R",
+      "portrait.hair.tall_c.R"
+     ]
+    },
+    "left": {
+     "hair.L.d": [
+      "portrait.hair.helm_d.L",
+      "portrait.hair.round_d.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.flat_b.R",
@@ -5237,7 +8750,42 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.a": [
+      "portrait.hair.hat_a.R",
+      "portrait.hair.helm_a.R",
+      "portrait.hair.round_a.R"
+     ]
+    },
+    "left": {
+     "hair.R.c": [
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.helm_c.R",
+      "portrait.hair.round_c.R",
+      "portrait.hair.tall_c.R"
+     ]
+    },
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_eu_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_eu_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.tall_b.R",
@@ -5250,7 +8798,36 @@
     "bottom": "ink_to_paper@6",
     "left": "paper_to_ink@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.helm_c.R",
+      "portrait.hair.round_c.R",
+      "portrait.hair.tall_c.R"
+     ]
+    },
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_eu_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_eu_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.tall_c.R",
@@ -5263,7 +8840,25 @@
     "bottom": "ink",
     "left": "paper_to_ink@2"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.b": [
+      "portrait.hair.flat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R",
+      "portrait.hair.tall_b.R"
+     ]
+    },
+    "left": {
+     "hair.R.d": [
+      "portrait.hair.bun_d.R",
+      "portrait.hair.helm_d.R",
+      "portrait.hair.round_d.R",
+      "portrait.hair.tall_d.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.tall_d.R",
@@ -5276,7 +8871,15 @@
     "bottom": "ink",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.c": [
+      "portrait.hair.round_c.R",
+      "portrait.hair.tall_c.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bun_c.R",
@@ -5289,7 +8892,31 @@
     "bottom": "ink",
     "left": "paper_to_ink@5"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.b": [
+      "portrait.hair.bald_b.R",
+      "portrait.hair.bun_b.R",
+      "portrait.hair.dome_b.R",
+      "portrait.hair.flat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R",
+      "portrait.hair.tall_b.R"
+     ]
+    },
+    "left": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.bun_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R",
+      "portrait.hair.helm_d.R",
+      "portrait.hair.round_d.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bun_d.R",
@@ -5302,7 +8929,17 @@
     "bottom": "ink",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.c": [
+      "portrait.hair.bun_c.R",
+      "portrait.hair.helm_c.R",
+      "portrait.hair.round_c.R",
+      "portrait.hair.tall_c.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bald_b.R",
@@ -5315,7 +8952,29 @@
     "bottom": "ink_to_paper@5",
     "left": "paper_to_ink@10"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.hat_c.R"
+     ]
+    },
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bald_c.R",
@@ -5328,7 +8987,28 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.b": [
+      "portrait.hair.bald_b.R",
+      "portrait.hair.bun_b.R",
+      "portrait.hair.dome_b.R",
+      "portrait.hair.hat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.tall_b.R"
+     ]
+    },
+    "left": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R",
+      "portrait.hair.helm_d.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.hat_a.R",
@@ -5341,7 +9021,22 @@
     "bottom": "ink_to_paper@2",
     "left": "paper_to_ink@12"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.R.b": [
+      "portrait.hair.flat_b.R",
+      "portrait.hair.hat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R"
+     ]
+    },
+    "bottom": {
+     "side.R.a/hairside.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.hat_b.R",
@@ -5354,7 +9049,38 @@
     "bottom": "ink",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.a": [
+      "portrait.hair.hat_a.R",
+      "portrait.hair.helm_a.R",
+      "portrait.hair.round_a.R"
+     ]
+    },
+    "left": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.hat_c.R"
+     ]
+    },
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_eu_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_eu_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.hat_c.R",
@@ -5367,7 +9093,25 @@
     "bottom": "ink",
     "left": "paper_to_ink@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.b": [
+      "portrait.hair.bald_b.R",
+      "portrait.hair.bun_b.R",
+      "portrait.hair.dome_b.R",
+      "portrait.hair.hat_b.R"
+     ]
+    },
+    "left": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.hat_d.R",
@@ -5380,7 +9124,26 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.hat_c.R"
+     ]
+    },
+    "left": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.helm_a.R",
@@ -5393,7 +9156,22 @@
     "bottom": "ink_to_paper@2",
     "left": "paper_to_ink@12"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.R.b": [
+      "portrait.hair.flat_b.R",
+      "portrait.hair.hat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R"
+     ]
+    },
+    "bottom": {
+     "side.R.a/hairside.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.helm_b.R",
@@ -5406,7 +9184,43 @@
     "bottom": "ink",
     "left": "paper_to_ink@7"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.a": [
+      "portrait.hair.hat_a.R",
+      "portrait.hair.helm_a.R",
+      "portrait.hair.round_a.R"
+     ]
+    },
+    "left": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.helm_c.R",
+      "portrait.hair.round_c.R",
+      "portrait.hair.tall_c.R"
+     ]
+    },
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_eu_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_eu_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.helm_c.R",
@@ -5419,7 +9233,27 @@
     "bottom": "ink",
     "left": "paper_to_ink@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.b": [
+      "portrait.hair.flat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R",
+      "portrait.hair.tall_b.R"
+     ]
+    },
+    "left": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.bun_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.helm_d.R",
+      "portrait.hair.round_d.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.helm_d.R",
@@ -5432,7 +9266,28 @@
     "bottom": "ink",
     "left": "paper_to_ink@3"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.helm_c.R",
+      "portrait.hair.round_c.R",
+      "portrait.hair.tall_c.R"
+     ]
+    },
+    "left": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.helm_d.L",
+      "portrait.hair.round_d.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.bob_a.L",
@@ -5445,7 +9300,20 @@
     "bottom": "paper_to_ink@2",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.bob_b.L",
@@ -5458,7 +9326,31 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.L": [
+      "portrait.hairend.bob.L",
+      "portrait.hairend.curly.L",
+      "portrait.hairend.flip.L",
+      "portrait.hairend.long.L",
+      "portrait.hairend.puff.L",
+      "portrait.hairend.straight.L",
+      "portrait.hairend.wave.L"
+     ]
+    },
+    "top": {
+     "hairside.L.a": [
+      "portrait.hairside.bob_a.L",
+      "portrait.hairside.curly_a.L",
+      "portrait.hairside.flip_a.L",
+      "portrait.hairside.long_a.L",
+      "portrait.hairside.puff_a.L",
+      "portrait.hairside.straight_a.L",
+      "portrait.hairside.wave_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.bob.L",
@@ -5471,7 +9363,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.long_a.L",
@@ -5484,7 +9389,20 @@
     "bottom": "paper_to_ink@2",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.long.L",
@@ -5497,7 +9415,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.wave_a.L",
@@ -5510,7 +9441,20 @@
     "bottom": "paper_to_ink@2",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.wave_b.L",
@@ -5523,7 +9467,31 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.L": [
+      "portrait.hairend.bob.L",
+      "portrait.hairend.curly.L",
+      "portrait.hairend.flip.L",
+      "portrait.hairend.long.L",
+      "portrait.hairend.puff.L",
+      "portrait.hairend.straight.L",
+      "portrait.hairend.wave.L"
+     ]
+    },
+    "top": {
+     "hairside.L.a": [
+      "portrait.hairside.bob_a.L",
+      "portrait.hairside.curly_a.L",
+      "portrait.hairside.flip_a.L",
+      "portrait.hairside.long_a.L",
+      "portrait.hairside.puff_a.L",
+      "portrait.hairside.straight_a.L",
+      "portrait.hairside.wave_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.wave.L",
@@ -5536,7 +9504,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.straight_a.L",
@@ -5549,7 +9530,20 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.straight.L",
@@ -5562,7 +9556,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.curly_a.L",
@@ -5575,7 +9582,20 @@
     "bottom": "paper_to_ink@2",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.curly_b.L",
@@ -5588,7 +9608,31 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.L": [
+      "portrait.hairend.bob.L",
+      "portrait.hairend.curly.L",
+      "portrait.hairend.flip.L",
+      "portrait.hairend.long.L",
+      "portrait.hairend.puff.L",
+      "portrait.hairend.straight.L",
+      "portrait.hairend.wave.L"
+     ]
+    },
+    "top": {
+     "hairside.L.a": [
+      "portrait.hairside.bob_a.L",
+      "portrait.hairside.curly_a.L",
+      "portrait.hairside.flip_a.L",
+      "portrait.hairside.long_a.L",
+      "portrait.hairside.puff_a.L",
+      "portrait.hairside.straight_a.L",
+      "portrait.hairside.wave_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.curly.L",
@@ -5601,7 +9645,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.puff_a.L",
@@ -5614,7 +9671,20 @@
     "bottom": "paper_to_ink@1",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.puff_b.L",
@@ -5627,7 +9697,31 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.L": [
+      "portrait.hairend.bob.L",
+      "portrait.hairend.curly.L",
+      "portrait.hairend.flip.L",
+      "portrait.hairend.long.L",
+      "portrait.hairend.puff.L",
+      "portrait.hairend.straight.L",
+      "portrait.hairend.wave.L"
+     ]
+    },
+    "top": {
+     "hairside.L.a": [
+      "portrait.hairside.bob_a.L",
+      "portrait.hairside.curly_a.L",
+      "portrait.hairside.flip_a.L",
+      "portrait.hairside.long_a.L",
+      "portrait.hairside.puff_a.L",
+      "portrait.hairside.straight_a.L",
+      "portrait.hairside.wave_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.flip.L",
@@ -5640,7 +9734,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.bob_a.R",
@@ -5653,7 +9760,20 @@
     "bottom": "ink_to_paper@6",
     "left": "paper_to_ink@1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.bob_b.R",
@@ -5666,7 +9786,31 @@
     "bottom": "ink_to_paper@5",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.R": [
+      "portrait.hairend.bob.R",
+      "portrait.hairend.curly.R",
+      "portrait.hairend.flip.R",
+      "portrait.hairend.long.R",
+      "portrait.hairend.puff.R",
+      "portrait.hairend.straight.R",
+      "portrait.hairend.wave.R"
+     ]
+    },
+    "top": {
+     "hairside.R.a": [
+      "portrait.hairside.bob_a.R",
+      "portrait.hairside.curly_a.R",
+      "portrait.hairside.flip_a.R",
+      "portrait.hairside.long_a.R",
+      "portrait.hairside.puff_a.R",
+      "portrait.hairside.straight_a.R",
+      "portrait.hairside.wave_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.bob.R",
@@ -5679,7 +9823,20 @@
     "bottom": "paper",
     "left": "ink_to_paper@8"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.long_a.R",
@@ -5692,7 +9849,20 @@
     "bottom": "ink_to_paper@6",
     "left": "paper_to_ink@1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.long.R",
@@ -5705,7 +9875,20 @@
     "bottom": "paper",
     "left": "ink_to_paper@14"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.wave_a.R",
@@ -5718,7 +9901,20 @@
     "bottom": "ink_to_paper@6",
     "left": "paper_to_ink@1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.wave_b.R",
@@ -5731,7 +9927,31 @@
     "bottom": "ink_to_paper@5",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.R": [
+      "portrait.hairend.bob.R",
+      "portrait.hairend.curly.R",
+      "portrait.hairend.flip.R",
+      "portrait.hairend.long.R",
+      "portrait.hairend.puff.R",
+      "portrait.hairend.straight.R",
+      "portrait.hairend.wave.R"
+     ]
+    },
+    "top": {
+     "hairside.R.a": [
+      "portrait.hairside.bob_a.R",
+      "portrait.hairside.curly_a.R",
+      "portrait.hairside.flip_a.R",
+      "portrait.hairside.long_a.R",
+      "portrait.hairside.puff_a.R",
+      "portrait.hairside.straight_a.R",
+      "portrait.hairside.wave_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.wave.R",
@@ -5744,7 +9964,20 @@
     "bottom": "paper",
     "left": "ink_to_paper@8"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.straight_a.R",
@@ -5757,7 +9990,20 @@
     "bottom": "ink_to_paper@5",
     "left": "paper_to_ink@1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.straight.R",
@@ -5770,7 +10016,20 @@
     "bottom": "paper",
     "left": "ink_to_paper@14"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.curly_a.R",
@@ -5783,7 +10042,20 @@
     "bottom": "ink_to_paper@6",
     "left": "paper_to_ink@1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.curly_b.R",
@@ -5796,7 +10068,31 @@
     "bottom": "ink_to_paper@5",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.R": [
+      "portrait.hairend.bob.R",
+      "portrait.hairend.curly.R",
+      "portrait.hairend.flip.R",
+      "portrait.hairend.long.R",
+      "portrait.hairend.puff.R",
+      "portrait.hairend.straight.R",
+      "portrait.hairend.wave.R"
+     ]
+    },
+    "top": {
+     "hairside.R.a": [
+      "portrait.hairside.bob_a.R",
+      "portrait.hairside.curly_a.R",
+      "portrait.hairside.flip_a.R",
+      "portrait.hairside.long_a.R",
+      "portrait.hairside.puff_a.R",
+      "portrait.hairside.straight_a.R",
+      "portrait.hairside.wave_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.curly.R",
@@ -5809,7 +10105,20 @@
     "bottom": "paper",
     "left": "ink_to_paper@8"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.puff_a.R",
@@ -5822,7 +10131,20 @@
     "bottom": "ink_to_paper@7",
     "left": "paper_to_ink@1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.puff_b.R",
@@ -5835,7 +10157,31 @@
     "bottom": "ink_to_paper@5",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.R": [
+      "portrait.hairend.bob.R",
+      "portrait.hairend.curly.R",
+      "portrait.hairend.flip.R",
+      "portrait.hairend.long.R",
+      "portrait.hairend.puff.R",
+      "portrait.hairend.straight.R",
+      "portrait.hairend.wave.R"
+     ]
+    },
+    "top": {
+     "hairside.R.a": [
+      "portrait.hairside.bob_a.R",
+      "portrait.hairside.curly_a.R",
+      "portrait.hairside.flip_a.R",
+      "portrait.hairside.long_a.R",
+      "portrait.hairside.puff_a.R",
+      "portrait.hairside.straight_a.R",
+      "portrait.hairside.wave_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.flip.R",
@@ -5848,7 +10194,20 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_full.L",
@@ -5861,7 +10220,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_full.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_bow.L",
@@ -5874,7 +10247,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_bow.R",
+      "portrait.nosemouth.small_cupid.R",
+      "portrait.nosemouth.small_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_cupid.L",
@@ -5887,7 +10276,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_bow.R",
+      "portrait.nosemouth.small_cupid.R",
+      "portrait.nosemouth.small_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_smilefull.L",
@@ -5900,7 +10305,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_bow.R",
+      "portrait.nosemouth.small_cupid.R",
+      "portrait.nosemouth.small_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_heart.L",
@@ -5913,7 +10334,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.small_heart.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_full.L",
@@ -5926,7 +10361,19 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_full.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_bow.L",
@@ -5939,7 +10386,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_bow.R",
+      "portrait.nosemouth.wide_cupid.R",
+      "portrait.nosemouth.wide_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_cupid.L",
@@ -5952,7 +10413,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_bow.R",
+      "portrait.nosemouth.wide_cupid.R",
+      "portrait.nosemouth.wide_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_smilefull.L",
@@ -5965,7 +10440,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_bow.R",
+      "portrait.nosemouth.wide_cupid.R",
+      "portrait.nosemouth.wide_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_heart.L",
@@ -5978,7 +10467,19 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.wide_heart.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.wide.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_full.L",
@@ -5991,7 +10492,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_full.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_bow.L",
@@ -6004,7 +10519,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_bow.R",
+      "portrait.nosemouth.pointed_cupid.R",
+      "portrait.nosemouth.pointed_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_cupid.L",
@@ -6017,7 +10548,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_bow.R",
+      "portrait.nosemouth.pointed_cupid.R",
+      "portrait.nosemouth.pointed_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_smilefull.L",
@@ -6030,7 +10577,23 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_bow.R",
+      "portrait.nosemouth.pointed_cupid.R",
+      "portrait.nosemouth.pointed_smilefull.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_heart.L",
@@ -6043,7 +10606,21 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.pointed_heart.R"
+     ]
+    },
+    "top": {
+     "bridge.L": [
+      "portrait.bridge.shade.L",
+      "portrait.bridge.shade_long.L",
+      "portrait.bridge.shade_short.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_full.L",
@@ -6056,7 +10633,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_full.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_bow.L",
@@ -6069,7 +10653,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_bow.R",
+      "portrait.nosemouth.upturned_cupid.R",
+      "portrait.nosemouth.upturned_smilefull.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_cupid.L",
@@ -6082,7 +10675,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_bow.R",
+      "portrait.nosemouth.upturned_cupid.R",
+      "portrait.nosemouth.upturned_smilefull.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_smilefull.L",
@@ -6095,7 +10697,16 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_bow.R",
+      "portrait.nosemouth.upturned_cupid.R",
+      "portrait.nosemouth.upturned_smilefull.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_heart.L",
@@ -6108,7 +10719,14 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "nosemouth.R": [
+      "portrait.nosemouth.upturned_heart.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_full.R",
@@ -6121,7 +10739,21 @@
     "bottom": "paper",
     "left": "complex:1111110000101110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_full.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_bow.R",
@@ -6134,7 +10766,23 @@
     "bottom": "paper",
     "left": "complex:1111110000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_bow.L",
+      "portrait.nosemouth.small_cupid.L",
+      "portrait.nosemouth.small_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_cupid.R",
@@ -6147,7 +10795,23 @@
     "bottom": "paper",
     "left": "complex:1111110000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_bow.L",
+      "portrait.nosemouth.small_cupid.L",
+      "portrait.nosemouth.small_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_smilefull.R",
@@ -6160,7 +10824,23 @@
     "bottom": "paper",
     "left": "complex:1111110000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_bow.L",
+      "portrait.nosemouth.small_cupid.L",
+      "portrait.nosemouth.small_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.small_heart.R",
@@ -6173,7 +10853,21 @@
     "bottom": "paper",
     "left": "complex:1111110000111110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.small_heart.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_full.R",
@@ -6186,7 +10880,19 @@
     "bottom": "paper",
     "left": "complex:0000001000101110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_full.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_bow.R",
@@ -6199,7 +10905,21 @@
     "bottom": "paper",
     "left": "complex:0000001000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_bow.L",
+      "portrait.nosemouth.wide_cupid.L",
+      "portrait.nosemouth.wide_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_cupid.R",
@@ -6212,7 +10932,21 @@
     "bottom": "paper",
     "left": "complex:0000001000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_bow.L",
+      "portrait.nosemouth.wide_cupid.L",
+      "portrait.nosemouth.wide_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_smilefull.R",
@@ -6225,7 +10959,21 @@
     "bottom": "paper",
     "left": "complex:0000001000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_bow.L",
+      "portrait.nosemouth.wide_cupid.L",
+      "portrait.nosemouth.wide_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.wide_heart.R",
@@ -6238,7 +10986,19 @@
     "bottom": "paper",
     "left": "complex:0000001000111110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.wide_heart.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.wide.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_full.R",
@@ -6251,7 +11011,21 @@
     "bottom": "paper",
     "left": "complex:1111100100101110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_full.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_bow.R",
@@ -6264,7 +11038,23 @@
     "bottom": "paper",
     "left": "complex:1111100100001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_bow.L",
+      "portrait.nosemouth.pointed_cupid.L",
+      "portrait.nosemouth.pointed_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_cupid.R",
@@ -6277,7 +11067,23 @@
     "bottom": "paper",
     "left": "complex:1111100100001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_bow.L",
+      "portrait.nosemouth.pointed_cupid.L",
+      "portrait.nosemouth.pointed_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_smilefull.R",
@@ -6290,7 +11096,23 @@
     "bottom": "paper",
     "left": "complex:1111100100001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_bow.L",
+      "portrait.nosemouth.pointed_cupid.L",
+      "portrait.nosemouth.pointed_smilefull.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.pointed_heart.R",
@@ -6303,7 +11125,21 @@
     "bottom": "paper",
     "left": "complex:1111100100111110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.pointed_heart.L"
+     ]
+    },
+    "top": {
+     "bridge.R": [
+      "portrait.bridge.shade.R",
+      "portrait.bridge.shade_long.R",
+      "portrait.bridge.shade_short.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_full.R",
@@ -6316,7 +11152,14 @@
     "bottom": "paper",
     "left": "complex:0011111000101110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_full.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_bow.R",
@@ -6329,7 +11172,16 @@
     "bottom": "paper",
     "left": "complex:0011111000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_bow.L",
+      "portrait.nosemouth.upturned_cupid.L",
+      "portrait.nosemouth.upturned_smilefull.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_cupid.R",
@@ -6342,7 +11194,16 @@
     "bottom": "paper",
     "left": "complex:0011111000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_bow.L",
+      "portrait.nosemouth.upturned_cupid.L",
+      "portrait.nosemouth.upturned_smilefull.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_smilefull.R",
@@ -6355,7 +11216,16 @@
     "bottom": "paper",
     "left": "complex:0011111000001110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_bow.L",
+      "portrait.nosemouth.upturned_cupid.L",
+      "portrait.nosemouth.upturned_smilefull.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.nosemouth.upturned_heart.R",
@@ -6368,7 +11238,14 @@
     "bottom": "paper",
     "left": "complex:0011111000111110"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "nosemouth.L": [
+      "portrait.nosemouth.upturned_heart.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w4_a.L",
@@ -6382,7 +11259,19 @@
     "bottom": "paper_to_ink@4",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w5_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w2_a.R",
@@ -6396,7 +11285,18 @@
     "bottom": "ink_to_paper@6",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w4_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w3_a.R",
@@ -6410,7 +11310,19 @@
     "bottom": "ink_to_paper@5",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w5_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w4_a.R",
@@ -6424,7 +11336,19 @@
     "bottom": "ink_to_paper@4",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w5_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w5_a.R",
@@ -6438,7 +11362,17 @@
     "bottom": "ink_to_paper@3",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w5_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w4_eu_a.L",
@@ -6452,7 +11386,14 @@
     "bottom": "ink",
     "left": "paper_to_ink@11"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.a": [
+      "portrait.side.pointed_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w4_el_a.L",
@@ -6466,7 +11407,24 @@
     "bottom": "paper_to_ink@4",
     "left": "ink_to_paper@4"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "side.L.b": [
+      "portrait.side.pointed_b.L"
+     ]
+    },
+    "bottom": {
+     "jaw.L.a": [
+      "portrait.jaw.jowls_a.L",
+      "portrait.jaw.long_a.L",
+      "portrait.jaw.narrow_a.L",
+      "portrait.jaw.oval_a.L",
+      "portrait.jaw.round_a.L",
+      "portrait.jaw.square_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w4_eu_a.R",
@@ -6480,7 +11438,14 @@
     "bottom": "ink",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.a": [
+      "portrait.side.pointed_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.cheek.w4_el_a.R",
@@ -6494,7 +11459,24 @@
     "bottom": "ink_to_paper@4",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "side.R.b": [
+      "portrait.side.pointed_b.R"
+     ]
+    },
+    "bottom": {
+     "jaw.R.a": [
+      "portrait.jaw.jowls_a.R",
+      "portrait.jaw.long_a.R",
+      "portrait.jaw.narrow_a.R",
+      "portrait.jaw.oval_a.R",
+      "portrait.jaw.round_a.R",
+      "portrait.jaw.square_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.flat_c.L",
@@ -6508,7 +11490,26 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L",
+      "portrait.hair.helm_d.L"
+     ]
+    },
+    "left": {
+     "hair.L.b": [
+      "portrait.hair.flat_b.L",
+      "portrait.hair.helm_b.L",
+      "portrait.hair.round_b.L",
+      "portrait.hair.tall_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.flat_d.L",
@@ -6522,7 +11523,27 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R"
+     ]
+    },
+    "left": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.hat_c.L",
+      "portrait.hair.helm_c.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bun_b.L",
@@ -6536,7 +11557,33 @@
     "bottom": "paper_to_ink@1",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.hat_c.L"
+     ]
+    },
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t2_4_eu_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.t3_5_eu_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w2_eu_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w3_eu_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w4_eu_a.L",
+      "portrait.cheek.w5_a.L",
+      "portrait.cheek.w5_eu_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bald_d.L",
@@ -6550,7 +11597,28 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R",
+      "portrait.hair.helm_d.R"
+     ]
+    },
+    "left": {
+     "hair.L.c": [
+      "portrait.hair.bald_c.L",
+      "portrait.hair.bun_c.L",
+      "portrait.hair.dome_c.L",
+      "portrait.hair.flat_c.L",
+      "portrait.hair.hat_c.L",
+      "portrait.hair.helm_c.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.flat_c.R",
@@ -6564,7 +11632,26 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.b": [
+      "portrait.hair.flat_b.R",
+      "portrait.hair.helm_b.R",
+      "portrait.hair.round_b.R",
+      "portrait.hair.tall_b.R"
+     ]
+    },
+    "left": {
+     "hair.R.d": [
+      "portrait.hair.bald_d.R",
+      "portrait.hair.dome_d.R",
+      "portrait.hair.flat_d.R",
+      "portrait.hair.hat_d.R",
+      "portrait.hair.helm_d.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.flat_d.R",
@@ -6578,7 +11665,27 @@
     "bottom": "ink",
     "left": "paper_to_ink@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.hat_c.R",
+      "portrait.hair.helm_c.R"
+     ]
+    },
+    "left": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bun_b.R",
@@ -6592,7 +11699,33 @@
     "bottom": "ink_to_paper@7",
     "left": "paper_to_ink@9"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "left": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.hat_c.R"
+     ]
+    },
+    "bottom": {
+     "cheek.R.a": [
+      "portrait.cheek.t2_4_a.R",
+      "portrait.cheek.t2_4_eu_a.R",
+      "portrait.cheek.t3_5_a.R",
+      "portrait.cheek.t3_5_eu_a.R",
+      "portrait.cheek.w2_a.R",
+      "portrait.cheek.w2_eu_a.R",
+      "portrait.cheek.w3_a.R",
+      "portrait.cheek.w3_eu_a.R",
+      "portrait.cheek.w4_a.R",
+      "portrait.cheek.w4_eu_a.R",
+      "portrait.cheek.w5_a.R",
+      "portrait.cheek.w5_eu_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hair.bald_d.R",
@@ -6606,7 +11739,28 @@
     "bottom": "ink",
     "left": "paper_to_ink@5"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "right": {
+     "hair.R.c": [
+      "portrait.hair.bald_c.R",
+      "portrait.hair.bun_c.R",
+      "portrait.hair.dome_c.R",
+      "portrait.hair.flat_c.R",
+      "portrait.hair.hat_c.R",
+      "portrait.hair.helm_c.R"
+     ]
+    },
+    "left": {
+     "hair.L.d": [
+      "portrait.hair.bald_d.L",
+      "portrait.hair.dome_d.L",
+      "portrait.hair.flat_d.L",
+      "portrait.hair.hat_d.L",
+      "portrait.hair.helm_d.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.long_b.L",
@@ -6620,7 +11774,31 @@
     "bottom": "paper_to_ink@2",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.L": [
+      "portrait.hairend.bob.L",
+      "portrait.hairend.curly.L",
+      "portrait.hairend.flip.L",
+      "portrait.hairend.long.L",
+      "portrait.hairend.puff.L",
+      "portrait.hairend.straight.L",
+      "portrait.hairend.wave.L"
+     ]
+    },
+    "top": {
+     "hairside.L.a": [
+      "portrait.hairside.bob_a.L",
+      "portrait.hairside.curly_a.L",
+      "portrait.hairside.flip_a.L",
+      "portrait.hairside.long_a.L",
+      "portrait.hairside.puff_a.L",
+      "portrait.hairside.straight_a.L",
+      "portrait.hairside.wave_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.straight_b.L",
@@ -6634,7 +11812,31 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.L": [
+      "portrait.hairend.bob.L",
+      "portrait.hairend.curly.L",
+      "portrait.hairend.flip.L",
+      "portrait.hairend.long.L",
+      "portrait.hairend.puff.L",
+      "portrait.hairend.straight.L",
+      "portrait.hairend.wave.L"
+     ]
+    },
+    "top": {
+     "hairside.L.a": [
+      "portrait.hairside.bob_a.L",
+      "portrait.hairside.curly_a.L",
+      "portrait.hairside.flip_a.L",
+      "portrait.hairside.long_a.L",
+      "portrait.hairside.puff_a.L",
+      "portrait.hairside.straight_a.L",
+      "portrait.hairside.wave_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.puff.L",
@@ -6648,7 +11850,20 @@
     "bottom": "paper",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.flip_a.L",
@@ -6662,7 +11877,20 @@
     "bottom": "paper_to_ink@2",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.L.b": [
+      "portrait.hairside.bob_b.L",
+      "portrait.hairside.curly_b.L",
+      "portrait.hairside.flip_b.L",
+      "portrait.hairside.long_b.L",
+      "portrait.hairside.puff_b.L",
+      "portrait.hairside.straight_b.L",
+      "portrait.hairside.wave_b.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.flip_b.L",
@@ -6676,7 +11904,31 @@
     "bottom": "paper_to_ink@3",
     "left": "paper"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.L": [
+      "portrait.hairend.bob.L",
+      "portrait.hairend.curly.L",
+      "portrait.hairend.flip.L",
+      "portrait.hairend.long.L",
+      "portrait.hairend.puff.L",
+      "portrait.hairend.straight.L",
+      "portrait.hairend.wave.L"
+     ]
+    },
+    "top": {
+     "hairside.L.a": [
+      "portrait.hairside.bob_a.L",
+      "portrait.hairside.curly_a.L",
+      "portrait.hairside.flip_a.L",
+      "portrait.hairside.long_a.L",
+      "portrait.hairside.puff_a.L",
+      "portrait.hairside.straight_a.L",
+      "portrait.hairside.wave_a.L"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.long_b.R",
@@ -6690,7 +11942,31 @@
     "bottom": "ink_to_paper@6",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.R": [
+      "portrait.hairend.bob.R",
+      "portrait.hairend.curly.R",
+      "portrait.hairend.flip.R",
+      "portrait.hairend.long.R",
+      "portrait.hairend.puff.R",
+      "portrait.hairend.straight.R",
+      "portrait.hairend.wave.R"
+     ]
+    },
+    "top": {
+     "hairside.R.a": [
+      "portrait.hairside.bob_a.R",
+      "portrait.hairside.curly_a.R",
+      "portrait.hairside.flip_a.R",
+      "portrait.hairside.long_a.R",
+      "portrait.hairside.puff_a.R",
+      "portrait.hairside.straight_a.R",
+      "portrait.hairside.wave_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.straight_b.R",
@@ -6704,7 +11980,31 @@
     "bottom": "ink_to_paper@5",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.R": [
+      "portrait.hairend.bob.R",
+      "portrait.hairend.curly.R",
+      "portrait.hairend.flip.R",
+      "portrait.hairend.long.R",
+      "portrait.hairend.puff.R",
+      "portrait.hairend.straight.R",
+      "portrait.hairend.wave.R"
+     ]
+    },
+    "top": {
+     "hairside.R.a": [
+      "portrait.hairside.bob_a.R",
+      "portrait.hairside.curly_a.R",
+      "portrait.hairside.flip_a.R",
+      "portrait.hairside.long_a.R",
+      "portrait.hairside.puff_a.R",
+      "portrait.hairside.straight_a.R",
+      "portrait.hairside.wave_a.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairend.puff.R",
@@ -6718,7 +12018,20 @@
     "bottom": "paper",
     "left": "ink_to_paper@6"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "top": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.flip_a.R",
@@ -6732,7 +12045,20 @@
     "bottom": "ink_to_paper@6",
     "left": "paper_to_ink@1"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairside.R.b": [
+      "portrait.hairside.bob_b.R",
+      "portrait.hairside.curly_b.R",
+      "portrait.hairside.flip_b.R",
+      "portrait.hairside.long_b.R",
+      "portrait.hairside.puff_b.R",
+      "portrait.hairside.straight_b.R",
+      "portrait.hairside.wave_b.R"
+     ]
+    }
+   }
   },
   {
    "name": "portrait.hairside.flip_b.R",
@@ -6746,7 +12072,31 @@
     "bottom": "ink_to_paper@5",
     "left": "ink"
    },
-   "joiner": true
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "hairend.R": [
+      "portrait.hairend.bob.R",
+      "portrait.hairend.curly.R",
+      "portrait.hairend.flip.R",
+      "portrait.hairend.long.R",
+      "portrait.hairend.puff.R",
+      "portrait.hairend.straight.R",
+      "portrait.hairend.wave.R"
+     ]
+    },
+    "top": {
+     "hairside.R.a": [
+      "portrait.hairside.bob_a.R",
+      "portrait.hairside.curly_a.R",
+      "portrait.hairside.flip_a.R",
+      "portrait.hairside.long_a.R",
+      "portrait.hairside.puff_a.R",
+      "portrait.hairside.straight_a.R",
+      "portrait.hairside.wave_a.R"
+     ]
+    }
+   }
   }
  ],
  "compatibility": [

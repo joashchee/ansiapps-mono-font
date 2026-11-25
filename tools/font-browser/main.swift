@@ -14,7 +14,7 @@ let repo = Repo(root: rootURL)
 // ---- headless report ------------------------------------------------------------------
 if args.contains("--report") {
     do { try repo.load { _, _ in } } catch { FileHandle.standardError.write(Data("load failed: \(error.localizedDescription)\n".utf8)); exit(2) }
-    let text = formatReport(runChecks(repo, looked: []) { _ in })
+    let text = formatReport(runChecks(repo, looked: []) { _ in } + [portraitSection(repo)])
     let out = argValue("--out").map { URL(fileURLWithPath: $0) } ?? repo.url("build/font-browser-report.txt")
     try? FileManager.default.createDirectory(at: out.deletingLastPathComponent(), withIntermediateDirectories: true)
     try? text.write(to: out, atomically: true, encoding: .utf8)
@@ -76,11 +76,11 @@ final class Canvas {
 enum Act { case up, down, left, right, pageUp, pageDown, home, end, a, b, x, y, select, start, fn, firstPanel, previousPanel, mainMenu, contextMenu, l3, r3 }
 let actionNames: [Act: String] = [.up: "up", .down: "down", .left: "left", .right: "right", .pageUp: "page up", .pageDown: "page down", .home: "home", .end: "end", .a: "A", .b: "B", .x: "X", .y: "Y", .select: "Select", .start: "Start", .fn: "Fn", .firstPanel: "L1 + Fn", .previousPanel: "R1 + Fn", .mainMenu: "L1 + R1", .contextMenu: "L2 + R2", .l3: "L3", .r3: "R3"]
 
-let pageNames = ["Glyphs", "Metrics", "Confusables", "Seams", "Text", "Scales", "Colour", "Formats", "Coverage", "Game glyphs", "Tables", "Provenance", "Similarity", "Report"]
+let pageNames = ["Glyphs", "Metrics", "Confusables", "Seams", "Text", "Scales", "Colour", "Formats", "Coverage", "Game glyphs", "Portrait", "Portrait joins", "Tables", "Provenance", "Similarity", "Report"]
 let pageSection: [String: String] = ["Metrics": "metrics", "Formats": "formats", "Coverage": "coverage", "Tables": "tables", "Provenance": "provenance", "Similarity": "similarity"]
 let glyphPages: Set<String> = ["Glyphs", "Game glyphs"]
 let drawnPages: Set<String> = ["Confusables", "Text", "Scales", "Colour"]
-let lookPages: Set<String> = ["Glyphs", "Game glyphs", "Confusables", "Text", "Scales", "Colour"]
+let lookPages: Set<String> = ["Glyphs", "Game glyphs", "Confusables", "Text", "Scales", "Colour", "Portrait"]
 
 enum DialogKind { case main, theme, context, about, keymap }
 struct Dialog { var kind: DialogKind; var title: String; var items: [(String, String)]; var sel = 0; var foot = "A choose  B back"; var pageNo = 0 }
@@ -98,6 +98,11 @@ final class Browser {
     var tsel: [String: Int] = [:]
     var fgSlot = 7, bgSlot = 0
     var dialog: Dialog?
+    var portrait: Portrait?
+    var recipe = Recipe()
+    var pSel = 0
+    var pRng = SplitMix(s: 1)
+    var pSaves = 0
     var held = Set<String>()          // q e o u: L1 L2 R1 R2 while held
     var lastPress = "(nothing yet)"
     var current: String { pageNames[pageIdx] }
@@ -108,6 +113,7 @@ final class Browser {
             let f = s.lines.filter { $0.status == .fail }.count, k = s.lines.filter { $0.status == .skip }.count
             return f > 0 ? "FAIL \(f)" : (k > 0 ? "SKIP \(k)" : "PASS")
         }
+        if p == "Portrait", let P = portrait { let n = P.conflicts(recipe).count; return (n == 0 ? "joins ok" : "\(n) conflicts") + (looked.contains(p) ? ", looked at" : "") }
         if p == "Seams" { return sections.isEmpty ? "" : "see Metrics" }
         if lookPages.contains(p) { return looked.contains(p) ? "looked at" : "not looked at" }
         return ""
@@ -116,6 +122,7 @@ final class Browser {
     func textLines(_ p: String) -> [(Status, String)] {
         if p == "Report" { return formatReport(runChecks2()).split(separator: "\n", omittingEmptySubsequences: false).map { l in let s = String(l); let st = Status(rawValue: String(s.prefix(4))) ?? .info; return (st, Status(rawValue: String(s.prefix(4))) != nil ? String(s.dropFirst(5)) : s) } }
         if let sn = pageSection[p] { guard let s = sections.first(where: { $0.name == sn }) else { return [(.skip, "loading")] }; return s.lines.map { ($0.status, $0.text) } }
+        if p == "Portrait joins" { guard let P = portrait else { return [(.skip, "the portrait parts did not load")] }; return P.data.compat.map { (Status.info, $0) } + [(.info, "From fonts/portrait-glyphs.json: how many pairs of parts in neighbouring cells join; cells of different colour models are not compared.")] }
         if p == "Seams" { return [(.skip, "The picture page is not built. Every joining glyph is tiled against its neighbours by tools/check.mjs (box, block, braille); see Metrics and the report.")] }
         return [(.info, "")]
     }
@@ -125,6 +132,67 @@ final class Browser {
 
     // -- input --
     func say(_ s: String, _ style: Int = 11) { reply = s; replyStyle = style }
+
+    // -- the Portrait page --
+    func portraitInput(_ a: Act) {
+        guard let P = portrait else { say("The portrait parts did not load.", 12); return }
+        let slots = PSlot.allCases, s = slots[pSel]
+        switch a {
+        case .up: pSel = (pSel + slots.count - 1) % slots.count
+        case .down: pSel = (pSel + 1) % slots.count
+        case .home: pSel = 0
+        case .end: pSel = slots.count - 1
+        case .left, .right:
+            let before = recipe; _ = P.step(&recipe, s, a == .right ? 1 : -1)
+            if P.value(recipe, s) == P.value(before, s) { say("No other \(s.label.lowercased()) joins here.", 14) } else { say("") }
+        case .pageUp, .pageDown: for _ in 0..<5 { _ = P.step(&recipe, s, a == .pageDown ? 1 : -1) }
+        case .a: P.randomise(&recipe, &pRng, soft: false); say("Random portrait", 10)
+        case .x: recipe = Recipe(compatOnly: recipe.compatOnly, fixHair: recipe.fixHair); say("Reset to the default", 10)
+        default: break
+        }
+    }
+    func portraitMenu(_ label: String) {
+        guard let P = portrait else { return }
+        switch label {
+        case "Randomise all": P.randomise(&recipe, &pRng, soft: false); say("Random portrait", 10)
+        case "Soft random": P.randomise(&recipe, &pRng, soft: true); say("A few parts changed", 10)
+        case "Reset to the default": recipe = Recipe(compatOnly: recipe.compatOnly, fixHair: recipe.fixHair)
+        case "Only compatible parts": recipe.compatOnly.toggle(); say("Only compatible parts: \(recipe.compatOnly ? "on" : "off")")
+        case "Adjust hair colour": recipe.fixHair.toggle(); say("Hair colour adjusted when too close to the skin: \(recipe.fixHair ? "on" : "off")")
+        case "Save a PNG":
+            let px = P.render(recipe); var rgb = [UInt8](); rgb.reserveCapacity(64 * 64 * 4)
+            for v in px { rgb += [UInt8((v >> 16) & 255), UInt8((v >> 8) & 255), UInt8(v & 255), 255] }
+            let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: 64, pixelsHigh: 64, bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false, colorSpaceName: .deviceRGB, bytesPerRow: 64 * 4, bitsPerPixel: 32)!
+            for i in 0..<(64 * 64 * 4) { rep.bitmapData![i] = rgb[i] }
+            pSaves += 1; let out = repo.url("build/portrait-\(pSaves).png"); try? FileManager.default.createDirectory(at: out.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try? rep.representation(using: .png, properties: [:])?.write(to: out); say("Wrote build/portrait-\(pSaves).png (64 x 64)", 10)
+        default: break }
+    }
+    func drawPortrait() {
+        let c = canvas
+        guard let P = portrait else { c.text(2, 3, "The portrait parts did not load (fonts/portrait-glyphs.json).", w: 60, fg: 12); return }
+        let px = P.render(recipe), s = 5, ox = 12, oy = 42
+        c.rect(ox - 2, oy - 2, 64 * s + 4, 64 * s + 4, slot(8))
+        for y in 0..<64 { for x in 0..<64 { c.rect(ox + x * s, oy + y * s, s, s, px[y * 64 + x]) } }
+        c.text(1, 1, "Portrait: a face from parts (the high-mouth layout)", w: 62, fg: 11)
+        let confl = P.conflicts(recipe), hairDE = P.hairClose(recipe)
+        // the slots at the right
+        for (i, sl) in PSlot.allCases.enumerated() {
+            let sel = i == pSel, row = 2 + i
+            c.fill(34, row, 29, 1, fg: sel ? 0 : 7, bg: sel ? 3 : 0)
+            c.text(35, row, sl.label, w: 12, fg: sel ? 0 : 7, bg: sel ? 3 : 0)
+            let v = P.shown(recipe, sl); c.text(47, row, v, w: 16, fg: sel ? 0 : 11, bg: sel ? 3 : 0)
+        }
+        // swatches for the colour slots
+        for (i, sl) in PSlot.allCases.enumerated() where sl.isColour {
+            let col: [Int] = sl == .skin ? portraitSkins[recipe.skin] : sl == .hair ? P.effectiveHair(recipe) : sl == .lip ? (portraitLips[recipe.lip].1 ?? shadeC(portraitSkins[recipe.skin], 0.5)) : portraitBacks[recipe.back]
+            c.rect(33 * 10 - 12, (2 + i) * 20 + 4, 10, 12, argb(col))
+        }
+        c.text(34, 18, confl.isEmpty ? "Every pair of parts joins." : "\(confl.count) pairs do not join:", w: 29, fg: confl.isEmpty ? 10 : 12)
+        if let first = confl.first { c.text(34, 19, first, w: 29, fg: 12) }
+        c.text(34, 20, String(format: "Hair vs skin: dE %.0f (min %.0f)%@", hairDE, P.data.minDeltaE, hairDE < P.data.minDeltaE ? (recipe.fixHair ? ", adjusted" : ", too close") : ""), w: 29, fg: hairDE < P.data.minDeltaE ? (recipe.fixHair ? 11 : 14) : 7)
+    }
+
     func goto(_ i: Int) { if i != pageIdx { prevPageIdx = pageIdx; pageIdx = i }; say("") ; redraw() }
     func handle(_ a: Act) {
         lastPress = actionNames[a] ?? "?"
@@ -145,6 +213,7 @@ final class Browser {
     }
     func pageInput(_ a: Act) {
         let p = current
+        if p == "Portrait" { portraitInput(a); return }
         if glyphPages.contains(p) {
             let list = glyphList(); if list.isEmpty { say("No glyphs yet.", 14); return }
             var n = gSel[p] ?? (p == "Glyphs" ? (list.firstIndex { $0.cp == 0x41 } ?? 0) : 0); let cols = gridCols(), per = cols * gridRows()
@@ -168,6 +237,7 @@ final class Browser {
         var items: [(String, String)] = []
         if lookPages.contains(current) { items.append(("Mark this page looked at", looked.contains(current) ? "yes" : "no")) }
         if glyphPages.contains(current) { for s in 1...6 { items.append(("Scale \(s)x", s == scale ? "*" : "")) } }
+        if current == "Portrait" { items += [("Randomise all", ""), ("Soft random", ""), ("Reset to the default", ""), ("Only compatible parts", recipe.compatOnly ? "on" : "off"), ("Adjust hair colour", recipe.fixHair ? "on" : "off"), ("Save a PNG", "")] }
         items.append(("Write the report", ""))
         dialog = Dialog(kind: .context, title: current, items: items)
     }
@@ -213,6 +283,7 @@ final class Browser {
             if label.hasPrefix("Mark") { looked.insert(current); say("\(current): marked looked at", 10) }
             else if label.hasPrefix("Scale ") { scale = Int(label.dropFirst(6).dropLast(1)) ?? scale; say("scale \(scale)x") }
             else if label.hasPrefix("Write") { writeReport() }
+            else if current == "Portrait" { portraitMenu(label) }
             dialog = nil
         default: break }
     }
@@ -276,6 +347,7 @@ final class Browser {
         case "Text": drawText()
         case "Scales": drawScales()
         case "Colour": drawColour()
+        case "Portrait": drawPortrait()
         default: drawLines()
         }
         if let d = dialog { drawDialog(d) }
@@ -296,6 +368,7 @@ final class Browser {
     }
     func promptHint() -> String {
         if dialog != nil { return "A choose  B back  up/down move" }
+        if current == "Portrait" { return "up/down slot  left/right change  A random  X reset  Y more" }
         if glyphPages.contains(current) { return "A scale+  X scale-  Y more  Start looked  T next page" }
         if current == "Colour" { return "left/right text colour  up/down background  Start looked" }
         if drawnPages.contains(current) { return "Start looked at  Y more  T next page" }
@@ -432,7 +505,8 @@ final class App: NSObject, NSApplicationDelegate {
         DispatchQueue.global(qos: .userInitiated).async {
             do {
                 try repo.load { msg, f in DispatchQueue.main.async { browser.loadMsg = "Loading: \(msg)"; browser.loadFrac = f * 0.5; browser.redraw() } }
-                let secs = runChecks(repo, looked: []) { msg in DispatchQueue.main.async { browser.loadMsg = "Checking: \(msg)"; browser.loadFrac = 0.75; browser.redraw() } }
+                let secs = runChecks(repo, looked: []) { msg in DispatchQueue.main.async { browser.loadMsg = "Checking: \(msg)"; browser.loadFrac = 0.75; browser.redraw() } } + [portraitSection(repo)]
+                if let pd = try? PortraitData(repo: repo) { let P = Portrait(pd); P.glyphLookup = { repo.byCp[$0] }; DispatchQueue.main.async { browser.portrait = P } }
                 DispatchQueue.main.async { browser.sections = secs; browser.loaded = true; browser.say("\(repo.glyphs.count) glyphs. L1 + R1 (Q + O or backquote) opens the menu; T is the next page."); browser.redraw() }
             } catch { DispatchQueue.main.async { browser.loadMsg = "Load failed: \(error.localizedDescription)"; browser.replyStyle = 12; browser.redraw() } }
         }
@@ -444,7 +518,8 @@ final class App: NSObject, NSApplicationDelegate {
 // headless picture of a page (a check that the screen draws; no window): --shot <Page name> <out.png> [menu|keymap|theme]
 if let i = args.firstIndex(of: "--shot"), i + 2 < args.count {
     do { try repo.load { _, _ in } } catch { exit(2) }
-    browser.sections = runChecks(repo, looked: []) { _ in }; browser.loaded = true
+    browser.sections = runChecks(repo, looked: []) { _ in } + [portraitSection(repo)]; browser.loaded = true
+    if let pd = try? PortraitData(repo: repo) { let P = Portrait(pd); P.glyphLookup = { repo.byCp[$0] }; browser.portrait = P; if let k = args.firstIndex(of: "--seed"), k + 1 < args.count, let sd = UInt64(args[k + 1]) { browser.pRng = SplitMix(s: sd); P.randomise(&browser.recipe, &browser.pRng, soft: false) } }
     browser.pageIdx = pageNames.firstIndex(of: args[i + 1]) ?? 0
     if i + 3 < args.count { switch args[i + 3] { case "menu": browser.openMain(); case "keymap": browser.dialog = Dialog(kind: .keymap, title: "Keymap", items: []); case "theme": browser.dialog = Dialog(kind: .theme, title: "Colour theme", items: r3Themes.map { ($0.name, $0.look) }); default: break } }
     browser.say("a reply line"); browser.draw()
