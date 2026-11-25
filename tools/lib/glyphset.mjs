@@ -3,6 +3,7 @@ import { loadSourceGlyphs, makeGlyph, emptyRows, unicodeNames } from './pixels.m
 import { blockGlyphs, brailleGlyphs, boxGlyphs, shapeGlyphs, powerlineGlyphs, legacyGlyphs, octantGlyphs } from './geom.mjs';
 import { composeAccents, tickLetters, spacingMarks, DIALYTIKA_TONOS, rowStr } from './compose.mjs';
 import { uiGlyphs } from './ui.mjs';
+import { registryUsedGlyphs } from './registryused.mjs';
 import { eyeParts, tileParts, allNosemouthParts, chinParts, jawParts, cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts } from './portraitparts.mjs';
 
 // Letters that look the same in Latin, Cyrillic and Greek: [copy, source]. Both ends are
@@ -40,6 +41,7 @@ export function buildGlyphSet() {
     put(a, 3, 0); put(b, 8, 4); for (let y = 3; y <= 12; y++) r[y] |= 0x80 >> Math.round(6 - (y - 3) * 6 / 9); add(makeGlyph(cp, r, { source: 'build:fractions' })); };
   frac(0x215B, 1, 8); frac(0x215C, 3, 8); frac(0x215D, 5, 8); frac(0x215E, 7, 8); frac(0xBC, 1, 4); frac(0xBD, 1, 2); frac(0xBE, 3, 4);
   for (const g of uiGlyphs()) add(g);
+  for (const g of registryUsedGlyphs()) add(g);
   const eyes = eyeParts(); for (const g of eyes.glyphs) add(g);
   for (const g of tileParts()) add(g);
   for (const g of allNosemouthParts()) add(g);

@@ -11,6 +11,21 @@ Drawn (72): `ui.pill.*`, `ui.bar.*` (including `ui.bar.m.0-10`), `ui.spinner.0-7
 `sys.lock`, `sys.unlock`, `sys.clock`, `sys.headphones`, and `code.ok`, `error`, `warn`,
 `info`, `add`, `del`, `fold.open`, `fold.closed`, `cursor`.
 
+## Names the apps call (2026-11-25)
+
+A read of r3i6nos's apps and tools finds **138 registry names** called literally; 42 were already drawn and **96 are not**. They are drawn in
+batches, each approved before the next (`src/registry/used.cells`, `tools/lib/registryused.mjs`, source `registry:used`; one-cell glyphs are 8 x 16,
+two-cell glyphs 16 x 16 split into the registry's code point and the next, the right half named `<name>.cell2`).
+
+- **Batch 1, pending approval:** the 17 file-type icons (`icon.file` and `.archive .code .data .disk .doc .exec .folder .folder.open .font .image .link
+  .midi .music .text .tracker .video`, two cells each) and the 6 thin frame cells (`ui.frame.thin.h`, `.v`, `.round.tl .tr .bl .br`). Pictograms: a page with a
+  folded corner and a mark inside (lines, a heading, braces, a mountain, a note, a ring of pins, columns, stacked discs, a play triangle, an A, an arrow), and
+  a box, a disc, a window with a prompt, a folder shut and open. `build/registry-batch1.png` (`node tools/preview.mjs`).
+- **Left (about 73 names):** the gamepad caps (`pad.btn`, `pad.shoulder`, `pad.pill`, `pad.dpad`, `pad.stick`, `pad.trig`), `key.u0041`, music (`staff.*`,
+  `mus.*`, `piano.*`), `sys.usb/dc/card/pad`, `ui.slider`, `ui.vslider`, `ui.switch`, `ui.wait.*`, `code.bp.on`, `icon.app.hydrolik/klamansi`.
+- The two-cell names are picture pairs that must be printed together; whole families that the apps build at run time (`ui.wait.<kind>.<0-7>`,
+  `pad.trig.<l/r>.<0-8>`, the staff notes) are not found by a text search and are not counted.
+
 Not drawn yet: `ui.slider.*`, `ui.vslider.*`, `ui.ring.*`, `ui.switch.*`, the 16
 `ui.wait.*` frames (two cells), `ui.frame.thin.*`, the rest of `code.*` and `sys.*`,
 and the keys, pads, music and icons of the registry.

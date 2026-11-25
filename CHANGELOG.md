@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-11-25: registry names the r3i6nos apps call, batch 1 drafted (pending approval): the 17 file-type icons (two cells each) and the 6 thin frame cells, 23 names, 29 glyphs, in `src/registry/used.cells` (`tools/lib/registryused.mjs`, source `registry:used`; names and code points from the registry, shapes drawn here). 96 of the 138 literally called names were undrawn; about 73 remain (`docs/UI-GLYPHS.md`, "Names the apps call"). The maintainer approved the low-eyes layout. 2,954 glyphs, 0 FAIL, 29 tests pass; one provenance row pending.
+
 - 2026-11-25: the maintainer approved the more lash and brow forms.
 
 - 2026-11-25: more lash and brow forms drafted (pending approval): four eye layers (`lashlong`, `lashbottom`, `flutter`, `dolly`) and five brow layers (`soft`, `bushy`, `sad`, `short`, `none`) in `src/portrait/eyes.layers`; with the existing ones that is 16 eyes x 10 brows = 160 products. The original 60 keep U+F0C00 and the 100 new products (with mirrors) are at U+F1200; 12 products are aliases because the sad brow is the angled brow on the other eye (`eyeParts` now returns glyphs and aliases). The Font Browser report is unchanged and passing with the larger option lists (16 eyes, 10 brows). `portrait/eyes-sheet.png` is now 16 x 10; `portrait/lashes-in-context.png` (`tools/portrait/lips-sheet.mjs lashes`). 2,914 glyphs, 0 FAIL, 29 tests pass; one provenance row pending.

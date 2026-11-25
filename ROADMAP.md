@@ -49,7 +49,12 @@ has the principles each item serves.
   font has 74 registry names. Replacing R3i6nos Mono in the r3i6nos apps needs the names the apps
   use, so the first step is a count of which names the apps actually call (a read of r3i6nos and
   its apps), then drawing those, then the rest by priority. Names only, never shapes (rule one).
-  Needs the maintainer to say how much of the 884 to cover before the swap.
+  First step done (2026-11-25, read only): **138 of the 884 names appear literally** in r3i6nos's apps and tools (outside the font and docs;
+  a lower bound, since names built at run time such as `ui.wait.hourglass.N` are not found), mostly `icon.file` 17, `sys.bat` 6, `ui.frame`, `ui.pill`,
+  `pad.pill` 6 each, `ui.scroll` 5, `staff.*`. Next: draw those 138 first (names only, never shapes).
+  **Drawing the called names started (2026-11-25):** 96 of the 138 were undrawn; batch 1 (17 file icons, 6 thin frame cells) is drafted, pending approval
+  (`docs/UI-GLYPHS.md`, "Names the apps call"); about 73 remain (gamepad caps, keys, staff and music, sys, sliders, switch, wait frames). The maintainer asked for
+  the 138 only; how much of the rest of the 884 to cover is still to say.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,
   the two-cell wait frames, thin frames and the rest of the `code.*` and `sys.*` names.
@@ -103,7 +108,7 @@ has the principles each item serves.
   Portrait page (compatibility matrix) is not built.
 - [x] Eyes and brows approved by the maintainer (2026-11-25): 13 layers, 40 products, 80 glyphs with mirrors, ink-only, U+F0C00-F0C4F
   (`portrait/eyes-sheet.png`, `portrait/eyes-in-context.png`). He noted that the parts also work one row lower (`portrait/eyes-low-context.png`).
-- [ ] [M] The low-eyes layout (`docs/PORTRAIT-PARTS.md`, "A lower row of eyes"): a second grid with hair and headgear in rows 0 and 1,
+- [ ] [M] The low-eyes layout (approved by the maintainer 2026-11-25; not yet built) (`docs/PORTRAIT-PARTS.md`, "A lower row of eyes"): a second grid with hair and headgear in rows 0 and 1,
   eyes in row 2, and a combined nose-and-mouth tile in row 3 (a new family); tall hair parts for rows 0 and 1. Part-list change for the maintainer to approve first.
 - [x] Nose tiles and bridge cells approved by the maintainer (2026-11-25): 8 noses, 5 bridges, 26 glyphs, U+F0D00-F0D4B.
 - [x] Mouth tiles approved by the maintainer (2026-11-25): 14 mouths, 28 glyphs, U+F0E00-F0E1B. He found them low in the face.
@@ -125,16 +130,16 @@ has the principles each item serves.
 - [x] More lash and brow forms approved by the maintainer (2026-11-25): four lash eyes (lashlong, lashbottom, flutter, dolly) and five brows (soft, bushy, sad, short, none); 16 eyes x 10 brows = 160 products, 100 new at U+F1200.
 - [x] Ponytail or tied hair at the side tried and dropped (2026-11-25): two forms drawn, the maintainer could not see the difference from the existing hanging hair, so no glyphs were spent on them. Colour does the work (red lips against dark ones read as feminine), so prefer colour rules over near-duplicate shapes.
 - [ ] [M] Still to make less masculine and more varied: earrings (a third colour: accessories parts); a fringe wants the low-eyes layout.
-- [ ] [M] More headgear and the low-eyes layout's rows 0 and 1 (tall hats, helms, an afro, hair that reaches row 1), after the hair tops are approved.
+- [ ] [M] More headgear and the low-eyes layout's rows 0 and 1 (tall hats, helms, an afro, hair that reaches row 1); the hair tops were approved ("ok", 2026-11-25), so this waits only on the low-eyes layout decision above.
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
   approved them as the targets. The gap between left and right is what the supplementary glyphs and the
   eye, nose and mouth design have to close.
-- [ ] [XL] Portrait supplementary glyphs, in seven families (Builder decided; about 215 glyphs proposed in `docs/PORTRAIT-PARTS.md`, Eyes and brows layers first; blocked on the approved part list and the edge-profile checks)
+- [ ] [XL] Portrait supplementary glyphs, in seven families (Builder decided; about 215 glyphs proposed in `docs/PORTRAIT-PARTS.md`, Eyes and brows layers first; the part list and edge-profile checks are approved and built, about 440 of the glyphs are drawn and approved: eyes and brows, nose and mouth, chin, jaw, cheeks, sides, hair tops, hanging hair, lips; left: the low-eyes layout, headgear, accessories)
   (contours, tone, eyes and brows, nose and cheek, mouth and chin, hair and
   ears, accessories), drawn clean-room as layers and emitted as products,
-  highest gain first, with `portrait-glyphs.json` (blocked on the gap
-  analysis and the Seams and edge-profile checks).
+  highest gain first, with `portrait-glyphs.json` (the sidecar exists; the gap
+  analysis and the checks are done).
 - [x] Font Browser Portrait page (2026-11-25, `docs/FONT-BROWSER.md`, "The Portrait page"): a builder (a slot per part family, colours, random, save a PNG), live join conflicts and the hair colour rule, and a `Portrait joins` page with the compatibility matrix; a `portrait` section in the report (default, 300 random recipes and every step have no conflict). Headless-tested; the window is untested.
 - [ ] [S] Run the Portrait page in the Font Browser window on the Mac and build faces (`scripts/build-font-browser.sh`): say what is awkward to use or look at. Waits on the maintainer.
 - [ ] [L] Phase 3: Hebrew and pre-composed combining marks.
