@@ -21,7 +21,13 @@ two-cell glyphs 16 x 16 split into the registry's code point and the next, the r
   .midi .music .text .tracker .video`, two cells each) and the 6 thin frame cells (`ui.frame.thin.h`, `.v`, `.round.tl .tr .bl .br`). Pictograms: a page with a
   folded corner and a mark inside (lines, a heading, braces, a mountain, a note, a ring of pins, columns, stacked discs, a play triangle, an A, an arrow), and
   a box, a disc, a window with a prompt, a folder shut and open. `build/registry-batch1.png` (`node tools/preview.mjs`).
-- **Left (about 73 names):** the gamepad caps (`pad.btn`, `pad.shoulder`, `pad.pill`, `pad.dpad`, `pad.stick`, `pad.trig`), `key.u0041`, music (`staff.*`,
+- **Batch 2, pending approval:** the 18 gamepad caps, two cells each: the round buttons `pad.btn.cir.on`, `cro.off`, `squ.on`, `tri.off` (a ring, outline when off and filled
+  with the symbol cut out when on), `pad.pill.sel/sta/fn` off and on (a pill with a bar mark, a triangle or "Fn"), `pad.shoulder.l1/r1` off and on (a slanted cap with the
+  letter and a 1), `pad.dpad.up` (a cross with the up arm lit), `pad.stick.0.0` and `pad.stick.press`, `pad.trig.l.4` (a bar filled to half). The letters on the shoulder
+  caps are the drawn ones; a face button's own label is not in the glyph. `build/registry-batch2.png`.
+- **Piano keys, added to batch 2 at the maintainer's direction:** `piano.bk.off` is the plain keys (two white keys with a black key between, drawn solid, no mark) and
+  `piano.bk.on` is the same with a dot cut out of the black key, so the on state is only a dot. Two cells each.
+- **Left (about 53 names):** `key.u0041`, music (`staff.*`,
   `mus.*`, `piano.*`), `sys.usb/dc/card/pad`, `ui.slider`, `ui.vslider`, `ui.switch`, `ui.wait.*`, `code.bp.on`, `icon.app.hydrolik/klamansi`.
 - The two-cell names are picture pairs that must be printed together; whole families that the apps build at run time (`ui.wait.<kind>.<0-7>`,
   `pad.trig.<l/r>.<0-8>`, the staff notes) are not found by a text search and are not counted.

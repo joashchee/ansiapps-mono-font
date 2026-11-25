@@ -53,7 +53,7 @@ has the principles each item serves.
   a lower bound, since names built at run time such as `ui.wait.hourglass.N` are not found), mostly `icon.file` 17, `sys.bat` 6, `ui.frame`, `ui.pill`,
   `pad.pill` 6 each, `ui.scroll` 5, `staff.*`. Next: draw those 138 first (names only, never shapes).
   **Drawing the called names started (2026-11-25):** 96 of the 138 were undrawn; batch 1 (17 file icons, 6 thin frame cells) is drafted, pending approval
-  (`docs/UI-GLYPHS.md`, "Names the apps call"); about 73 remain (gamepad caps, keys, staff and music, sys, sliders, switch, wait frames). The maintainer asked for
+  (`docs/UI-GLYPHS.md`, "Names the apps call"); batch 2 (18 gamepad caps) is drafted, pending approval; about 53 remain (keys, staff and music, sys, sliders, switch, wait frames). The maintainer asked for
   the 138 only; how much of the rest of the 884 to cover is still to say.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,

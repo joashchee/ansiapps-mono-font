@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 2026-11-25: piano key indicators added to batch 2 (pending approval), as the maintainer asked: `piano.bk.off` is the plain piano keys with nothing on them, `piano.bk.on` the same with only a dot on the black key (two cells each). 2,994 glyphs, 0 FAIL.
+
+- 2026-11-25: registry names the r3i6nos apps call, batch 2 drafted (pending approval): the 18 gamepad caps (`pad.btn` x4, `pad.pill` x6, `pad.shoulder` x4, `pad.dpad.up`, `pad.stick.0.0`, `pad.stick.press`, `pad.trig.l.4`), two cells each, 36 glyphs, appended to `src/registry/used.cells`. 2,990 glyphs, 0 FAIL; one provenance row pending.
+
 - 2026-11-25: registry names the r3i6nos apps call, batch 1 drafted (pending approval): the 17 file-type icons (two cells each) and the 6 thin frame cells, 23 names, 29 glyphs, in `src/registry/used.cells` (`tools/lib/registryused.mjs`, source `registry:used`; names and code points from the registry, shapes drawn here). 96 of the 138 literally called names were undrawn; about 73 remain (`docs/UI-GLYPHS.md`, "Names the apps call"). The maintainer approved the low-eyes layout. 2,954 glyphs, 0 FAIL, 29 tests pass; one provenance row pending.
 
 - 2026-11-25: the maintainer approved the more lash and brow forms.
