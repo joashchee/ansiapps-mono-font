@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 2026-11-25: two-cell versions of the weak sys art, as the maintainer asked (ansiapps mono is the default font; the sister apps will refresh to it): `sys.usb.wide`, `sys.dc.wide`, `sys.card.wide`, `sys.pad.wide` under **new names in our own `data/ansiapps-names.json`** (from U+10FE00, append only; R3i6nos Mono's registry is unchanged and still read from `data/registry-names.json`), and `icon.file.midi` redrawn as a piano roll. The loader reads both name files. 3,049 glyphs, 0 FAIL, 29 tests pass; one provenance row pending.
+
+- 2026-11-25: registry names the r3i6nos apps call, batch 3 (UI and system) drafted (pending approval): `sys.usb/dc/card/pad`, the slider tracks and ends, `code.bp.on`, the three switch states and all 16 wait frames (hourglass and orbit, 0 to 7; the apps print the frame by number), 28 names. The four `sys.*` glyphs were redrawn within their one cell (a USB trident, a barrel plug, a card, a controller): the registry's next names sit at the next code points, so a second cell is not possible. 3,041 glyphs, 0 FAIL; one provenance row pending.
+
 - 2026-11-25: piano key indicators added to batch 2 (pending approval), as the maintainer asked: `piano.bk.off` is the plain piano keys with nothing on them, `piano.bk.on` the same with only a dot on the black key (two cells each). 2,994 glyphs, 0 FAIL.
 
 - 2026-11-25: registry names the r3i6nos apps call, batch 2 drafted (pending approval): the 18 gamepad caps (`pad.btn` x4, `pad.pill` x6, `pad.shoulder` x4, `pad.dpad.up`, `pad.stick.0.0`, `pad.stick.press`, `pad.trig.l.4`), two cells each, 36 glyphs, appended to `src/registry/used.cells`. 2,990 glyphs, 0 FAIL; one provenance row pending.

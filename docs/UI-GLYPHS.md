@@ -27,7 +27,17 @@ two-cell glyphs 16 x 16 split into the registry's code point and the next, the r
   caps are the drawn ones; a face button's own label is not in the glyph. `build/registry-batch2.png`.
 - **Piano keys, added to batch 2 at the maintainer's direction:** `piano.bk.off` is the plain keys (two white keys with a black key between, drawn solid, no mark) and
   `piano.bk.on` is the same with a dot cut out of the black key, so the on state is only a dot. Two cells each.
-- **Left (about 53 names):** `key.u0041`, music (`staff.*`,
+- **Batch 3, pending approval (UI and system):** `sys.usb`, `sys.dc`, `sys.card`, `sys.pad` (a USB trident, a barrel plug, a solid card with a cut corner, a label window and contact slots, a solid controller with a d-pad, two buttons and handles; redrawn after the maintainer found the first versions weak: they are one cell by the registry, since the next names sit at the next code points, so they use the full 8 x 13 pixels instead), the slider `ui.slider.track`, `.end.l`, `.end.r` and `ui.vslider.track` (lines to the cell edges, so they join), `code.bp.on` (a disc),
+  `ui.switch.off/on/dis` (two cells: an outline pill with the knob at the left, a filled pill with the knob cut out at the right, a dotted pill) and **all 16 `ui.wait` frames**
+  (`hourglass.0-7`: the sand drains over 0 to 5, 6 is spent, 7 is turned on its side; `orbit.0-7`: eight dots with a lead dot and a shrinking tail), two cells each. The apps call
+  only frames 0 and 7 and orbit 7 by name, but print the frame by number at run time, so all 16 were drawn. 28 names. `build/registry-batch3.png`.
+- **Two-cell versions of the weak art, and the ansiapps names (2026-11-25, the maintainer: ansiapps mono is the default font and the sister apps will refresh to it, not to
+  R3i6nos Mono):** a one-cell registry name cannot take a second cell (the next name sits at the next code point), so the two-cell versions are **new names appended in
+  our own file**, `data/ansiapps-names.json`, from **U+10FE00** (R3i6nos Mono's registry ends at U+10FD88), append only like the registry: `sys.usb.wide` (a horizontal USB trident),
+  `sys.dc.wide` (a barrel plug lying down), `sys.card.wide` (a landscape card with a cut corner, contact slots and a label window) and `sys.pad.wide` (a controller with a d-pad,
+  four buttons and two small keys), 16 x 16 each, the left half at the code point and the right at the next (`<name>.cell2`). The one-cell versions stay for apps still on the
+  registry. `icon.file.midi` (already two cells) was redrawn as a piano roll (staggered bars) because the ring of pins was unclear. `build/registry-wide.png`.
+- **Left (about 38 names):** `key.u0041`, music (`staff.*`,
   `mus.*`, `piano.*`), `sys.usb/dc/card/pad`, `ui.slider`, `ui.vslider`, `ui.switch`, `ui.wait.*`, `code.bp.on`, `icon.app.hydrolik/klamansi`.
 - The two-cell names are picture pairs that must be printed together; whole families that the apps build at run time (`ui.wait.<kind>.<0-7>`,
   `pad.trig.<l/r>.<0-8>`, the staff notes) are not found by a text search and are not counted.

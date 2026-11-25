@@ -6,7 +6,7 @@ import path from 'node:path';
 import { makeGlyph, loadJSON, ROOT } from './pixels.mjs';
 
 export function registryUsedGlyphs() {
-  const reg = loadJSON('data/registry-names.json');
+  const reg = { ...loadJSON('data/registry-names.json'), ...loadJSON('data/ansiapps-names.json') };   // R3i6nos Mono's names, then the ansiapps additions (U+10FE00 and on, append only)
   const text = fs.readFileSync(path.join(ROOT, 'src/registry/used.cells'), 'utf8');
   const out = [];
   let cur = null;
