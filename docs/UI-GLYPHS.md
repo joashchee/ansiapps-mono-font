@@ -56,6 +56,11 @@ two-cell glyphs 16 x 16 split into the registry's code point and the next, the r
   Drawn: `piano.bk.off.tall` and `piano.bk.on.tall` (four cells wide, 32 x 32: a black key twice as tall as before, 12 pixels wide, with the white keys' divider below it and, when on,
   a 4 x 4 dot cut out of the key) and `piano.edge.tall` (two cells wide, 16 x 32), U+10FE44 on in `data/ansiapps-names.json`. Cells that repeat share a bitmap, which is allowed
   for registry names. The staff would be done the same way if this is approved (lines six pixels apart). `build/registry-tall.png`.
+- **Batch 7, pending approval: the tall staff (2026-11-25).** The same two-cells-tall blocks as the tall piano (`rows=2`), for the 22 `staff.*` cells and the three slurs: `<name>.tall`
+  (16 x 32, two cells wide and two tall; U+10FE5C on in `data/ansiapps-names.json`), the five lines **six pixels apart** (rows 4, 10, 16, 22, 28). Printed as two strings, one above the other. At this
+  size the clefs, the time signatures and the rests are drawn properly: a treble clef with a loop round the G line, a curl above and a hook below; a bass clef with a head, a curve, a tail and two
+  dots; an alto clef between bars; 6 x 9 time-signature digits; a C and a cut C; a zigzag quarter rest; the eighth and sixteenth rests with dots and a diagonal stem (the weakest); the note a round
+  head with a stem; long slurs. 25 names, 100 glyph entries. `build/registry-tall-staff.png`.
 - **Left (about 2 names):** `icon.app.hydrolik` and `icon.app.klamansi` (they need a picture of each app), the rest below is not called by name.
 - **Not yet drawn** (the old list, for the whole registry): `key.u0041`, music (`staff.*`,
   `mus.*`, `piano.*`), `sys.usb/dc/card/pad`, `ui.slider`, `ui.vslider`, `ui.switch`, `ui.wait.*`, `code.bp.on`, `icon.app.hydrolik/klamansi`.

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-11-25: the tall staff drafted (pending approval): `<name>.tall` for the 22 `staff.*` cells and the three slurs, two cells wide and two tall (16 x 32), the staff lines six pixels apart, U+10FE5C on. The clefs, time signatures and rests read as real notation at this size. 25 names, 3,268 glyphs, 0 FAIL; one provenance row pending.
+
 - 2026-11-25: tall blocks drafted (pending approval), the piano first, as the maintainer asked: a glyph can now be two cells tall (`rows=2` in `src/registry/used.cells`, the second row at the next code points as `<name>.row2`); `piano.bk.off.tall`, `piano.bk.on.tall` (32 x 32) and `piano.edge.tall` (16 x 32) at U+10FE44. 3,168 glyphs, 0 FAIL; one provenance row pending.
 
 - 2026-11-25: wide versions of the music notation and the piano keys drafted (pending approval), as the maintainer asked (two view sizes): `<name>.wide` for the 22 `staff.*` cells, the three slurs and `piano.edge` in two cells, and for `piano.bk.off/on` in four cells (28 names, U+10FE08 and on in `data/ansiapps-names.json`). The loader reads up to four cells (`.cell2` to `.cell4`). The clefs, time signatures and rests are drawn properly at this size. 3,148 glyphs, 0 FAIL; one provenance row pending.
