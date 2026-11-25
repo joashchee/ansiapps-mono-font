@@ -1,21 +1,183 @@
 {
-  "_note": "The portrait grid and the part families (docs/PORTRAIT-GLYPHS.md section 4, docs/PORTRAIT-PARTS.md). A cell holds one part; the part's kind is its family and, where the family is sided, its side: eye.L sits in column 2, eye.R in column 5, bridge.L and bridge.R are the left and right halves of the two-cell bridge, and so on. Hair parts sit anywhere in row 0.",
-  "grid": [
-    ["hair", "hair", "hair", "hair", "hair", "hair", "hair", "hair"],
-    ["side.L", "cheek.L", "eye.L", "bridge.L", "bridge.R", "eye.R", "cheek.R", "side.R"],
-    ["side.L", "cheek.L", "cheek.L", "nose.L", "nose.R", "cheek.R", "cheek.R", "side.R"],
-    ["neck.L", "jaw.L", "jaw.L", "mouth.L", "mouth.R", "jaw.R", "jaw.R", "neck.R"]
-  ],
-  "families": {
-    "eye": { "sided": true, "mirrored": true, "colour": { "ink": "hair or neutral dark", "paper": "skin" } },
-    "bridge": { "sided": true, "mirrored": false, "colour": { "ink": "shade", "paper": "skin" } },
-    "nose": { "sided": true, "mirrored": false, "colour": { "ink": "skin shade", "paper": "skin" } },
-    "mouth": { "sided": true, "mirrored": false, "colour": { "ink": "lip", "paper": "skin" } },
-    "cheek": { "sided": true, "mirrored": true, "colour": { "ink": "skin shade", "paper": "skin" } },
-    "jaw": { "sided": true, "mirrored": true, "colour": { "ink": "skin", "paper": "backdrop" } },
-    "hair": { "sided": false, "mirrored": false, "colour": { "ink": "hair", "paper": "backdrop or skin" } },
-    "side": { "sided": true, "mirrored": true, "colour": { "ink": "skin", "paper": "backdrop" } },
-    "neck": { "sided": true, "mirrored": true, "colour": { "ink": "skin shade", "paper": "backdrop" } }
+  "_note": "The portrait grids and the part families (docs/PORTRAIT-GLYPHS.md section 4, docs/PORTRAIT-PARTS.md). A cell holds one part; the part's kind is its family and, where the family is sided, its side: eye.L sits in column 2, eye.R in column 5, bridge.L and bridge.R are the left and right halves of the two-cell bridge, and so on. Hair parts sit anywhere in the top rows. Two layouts: 'high' (decided 2026-11-25: nose and mouth together in row 2, chin, neck and collar in row 3) and 'standard' (nose in row 2, mouth in row 3). Adjacency, and so the edge checks, covers both.",
+  "layouts": {
+    "high": [
+      [
+        "hair",
+        "hair",
+        "hair",
+        "hair",
+        "hair",
+        "hair",
+        "hair",
+        "hair"
+      ],
+      [
+        "side.L",
+        "cheek.L",
+        "eye.L",
+        "bridge.L",
+        "bridge.R",
+        "eye.R",
+        "cheek.R",
+        "side.R"
+      ],
+      [
+        "side.L",
+        "cheek.L",
+        "cheek.L",
+        "nosemouth.L",
+        "nosemouth.R",
+        "cheek.R",
+        "cheek.R",
+        "side.R"
+      ],
+      [
+        "neck.L",
+        "jaw.L",
+        "jaw.L",
+        "chin.L",
+        "chin.R",
+        "jaw.R",
+        "jaw.R",
+        "neck.R"
+      ]
+    ],
+    "standard": [
+      [
+        "hair",
+        "hair",
+        "hair",
+        "hair",
+        "hair",
+        "hair",
+        "hair",
+        "hair"
+      ],
+      [
+        "side.L",
+        "cheek.L",
+        "eye.L",
+        "bridge.L",
+        "bridge.R",
+        "eye.R",
+        "cheek.R",
+        "side.R"
+      ],
+      [
+        "side.L",
+        "cheek.L",
+        "cheek.L",
+        "nose.L",
+        "nose.R",
+        "cheek.R",
+        "cheek.R",
+        "side.R"
+      ],
+      [
+        "neck.L",
+        "jaw.L",
+        "jaw.L",
+        "mouth.L",
+        "mouth.R",
+        "jaw.R",
+        "jaw.R",
+        "neck.R"
+      ]
+    ]
   },
-  "kink": { "maxSlopeChange": 1, "note": "pixels of change in a contour's slope over two columns (or rows) either side of a seam before the join is called a kink" }
+  "families": {
+    "eye": {
+      "sided": true,
+      "mirrored": true,
+      "colour": {
+        "ink": "hair or neutral dark",
+        "paper": "skin"
+      }
+    },
+    "bridge": {
+      "sided": true,
+      "mirrored": false,
+      "colour": {
+        "ink": "shade",
+        "paper": "skin"
+      }
+    },
+    "nose": {
+      "sided": true,
+      "mirrored": false,
+      "colour": {
+        "ink": "skin shade",
+        "paper": "skin"
+      }
+    },
+    "mouth": {
+      "sided": true,
+      "mirrored": false,
+      "colour": {
+        "ink": "lip",
+        "paper": "skin"
+      }
+    },
+    "cheek": {
+      "sided": true,
+      "mirrored": true,
+      "colour": {
+        "ink": "skin shade",
+        "paper": "skin"
+      }
+    },
+    "jaw": {
+      "sided": true,
+      "mirrored": true,
+      "colour": {
+        "ink": "skin",
+        "paper": "backdrop"
+      }
+    },
+    "hair": {
+      "sided": false,
+      "mirrored": false,
+      "colour": {
+        "ink": "hair",
+        "paper": "backdrop or skin"
+      }
+    },
+    "side": {
+      "sided": true,
+      "mirrored": true,
+      "colour": {
+        "ink": "skin",
+        "paper": "backdrop"
+      }
+    },
+    "neck": {
+      "sided": true,
+      "mirrored": true,
+      "colour": {
+        "ink": "skin shade",
+        "paper": "backdrop"
+      }
+    },
+    "nosemouth": {
+      "sided": true,
+      "mirrored": false,
+      "colour": {
+        "ink": "skin shade",
+        "paper": "skin"
+      }
+    },
+    "chin": {
+      "sided": true,
+      "mirrored": false,
+      "colour": {
+        "ink": "skin",
+        "paper": "collar"
+      }
+    }
+  },
+  "kink": {
+    "maxSlopeChange": 1,
+    "note": "pixels of change in a contour's slope over two columns (or rows) either side of a seam before the join is called a kink"
+  }
 }

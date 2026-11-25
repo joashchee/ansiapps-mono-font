@@ -61,6 +61,7 @@ test('the real grid has the expected neighbours and the sidecar lists every part
   const real = slots(), adj = adjacencies(real);
   assert.ok(adj.some(p => p.a === 'bridge.L' && p.b === 'bridge.R' && p.dir === 'h') && adj.some(p => p.a === 'nose.R' && p.b === 'mouth.L') === false);
   assert.ok(adj.some(p => p.a === 'nose.L' && p.b === 'mouth.L' && p.dir === 'v') && adj.some(p => p.a === 'hair' && p.b === 'side.L' && p.dir === 'v'));
+  assert.ok(adj.some(p => p.a === 'bridge.L' && p.b === 'nosemouth.L' && p.dir === 'v') && adj.some(p => p.a === 'nosemouth.L' && p.b === 'chin.L' && p.dir === 'v') && adj.some(p => p.a === 'nosemouth.L' && p.b === 'nosemouth.R' && p.dir === 'h'), 'the high layout is in the adjacency');
   const sc = sidecar([part('portrait.eye.a.L', cell((x, y) => y >= x + 4))], real);
-  assert.equal(sc.parts.length, 1); assert.equal(sc.parts[0].kind, 'eye.L'); assert.equal(sc.parts[0].edges.right, 'paper_to_ink@11'); assert.equal(sc.grid.length, 4);
+  assert.equal(sc.parts.length, 1); assert.equal(sc.parts[0].kind, 'eye.L'); assert.equal(sc.parts[0].edges.right, 'paper_to_ink@11'); assert.equal(sc.layouts.standard.length, 4); assert.equal(sc.layouts.high.length, 4);
 });

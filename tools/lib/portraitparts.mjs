@@ -60,3 +60,29 @@ export function tileParts() {
   }
   return out;
 }
+
+// ---- the nose-and-mouth family (the high-mouth layout, decided 2026-11-25) --------------------------------------------------
+// A short nose on top and a mouth below it in one 16 x 16 tile, so row 3 is free for the chin, neck and collar. Made from the approved
+// nose and mouth tiles: the nose is cut to at most 8 rows (the first rows, which meet the bridge, and the last 3, the wings), the mouth is
+// placed with its lowest ink on row 14, with at least one blank row between them. The set is 4 noses x 7 mouths (the maintainer's choice).
+export const NOSEMOUTH = { noses: ['small', 'wide', 'pointed', 'upturned'], mouths: ['neutral', 'smile', 'grin', 'frown', 'open', 'smirk', 'tusks'] };
+const full = t => { const r = Array(16).fill('.'.repeat(16)); t.rows.forEach((s, i) => { r[t.top + i] = s; }); return r; };
+const inkSpan = rows => { let a = -1, b = -1; rows.forEach((s, i) => { if (s.includes('#')) { if (a < 0) a = i; b = i; } }); return [a, b]; };
+export function composeNoseMouth(nose, mouth) {
+  const nr = full(nose), [na, nb] = inkSpan(nr), keep = nb - na + 1 <= 8 ? nr.slice(na, nb + 1) : [...nr.slice(na, na + 5), ...nr.slice(nb - 2, nb + 1)];
+  const mr = full(mouth), [ma, mb] = inkSpan(mr), mouthRows = mr.slice(ma, mb + 1), mTop = 14 - (mouthRows.length - 1), noseEnd = na + keep.length - 1;
+  if (mTop <= noseEnd + 1) throw new Error(`nose ${nose.id} and mouth ${mouth.id} touch (nose ends on row ${noseEnd}, mouth starts on row ${mTop})`);
+  const rows = Array(16).fill('.'.repeat(16));
+  const put = (list, top) => list.forEach((s, i) => { rows[top + i] = [...rows[top + i]].map((ch, k) => (ch === '#' || s[k] === '#' ? '#' : '.')).join(''); });
+  put(keep, na); put(mouthRows, mTop);
+  return { family: 'nosemouth', id: `${nose.id}_${mouth.id}`, top: 0, rows };
+}
+export function nosemouthParts(base = 0xF0E40) {
+  const read = f => parseTiles(fs.readFileSync(path.join(ROOT, 'src', 'portrait', f), 'utf8'), 'src/portrait/' + f);
+  const noses = read('nose.tiles').filter(t => t.family === 'nose'), mouths = read('mouth.tiles').filter(t => t.family === 'mouth');
+  const list = []; for (const n of NOSEMOUTH.noses) for (const m of NOSEMOUTH.mouths) list.push(composeNoseMouth(noses.find(t => t.id === n), mouths.find(t => t.id === m)));
+  const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01)), out = [], hs = list.map(t => ({ ...t, ...halves(t) }));
+  hs.forEach((t, i) => out.push(makeGlyph(base + i, t.L, { name: `portrait.nosemouth.${t.id}.L`, source: 'portrait:nosemouth', joiner: border(t.L) })));
+  hs.forEach((t, i) => out.push(makeGlyph(base + hs.length + i, t.R, { name: `portrait.nosemouth.${t.id}.R`, source: 'portrait:nosemouth', joiner: border(t.R) })));
+  return out;
+}

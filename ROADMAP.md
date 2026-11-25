@@ -110,10 +110,7 @@ has the principles each item serves.
 - [x] Tested moving the mouth up into the nose's cell (2026-11-25, `portrait/mouth-up-test.png`): better proportions, row 3 freed for chin, neck and collar.
 - [x] Decided by the maintainer (2026-11-25): the **high-mouth layout** is adopted ("mouth up looks so much better"): nose and mouth
   together in row 2, row 3 for chin, neck and collar (`docs/PORTRAIT-PARTS.md`, "The chin under the mouth: tested").
-- [ ] [M] Build the nose-and-mouth product family from the approved nose and mouth tiles (a short nose cut from each, the mouth in the
-  lower rows; thin the 8 x 14 set, for example 4 noses x 7 mouths), as `portrait.nosemouth.<nose>_<mouth>.L/.R`, with the two grids in
-  `data/portrait-slots.json` (high-mouth as the main layout; the standard one kept) and the edge checks on both. Claude can do this;
-  the set to thin to needs the maintainer's say.
+- [x] Nose-and-mouth family approved by the maintainer (2026-11-25): 4 noses x 7 mouths, 56 glyphs, U+F0E40-F0E77, two grids in `data/portrait-slots.json`.
 - [ ] [M] The chin family for row 3 (two cells wide, skin on collar colour: chin and neck as ink, collar as paper), a few forms drawn as
   tiles, under the edge checks beside the jaw and neck cells. Design needs a look before approval.
 - [ ] [M] Next families, a batch each and each approved before the next: jaw contours, hair, cheeks, sides and neck (`docs/PORTRAIT-PARTS.md`). These have edges that touch, so the new edge-profile checks apply to them.
