@@ -15,11 +15,11 @@ export function checksum(b) { const p = pad4(b); let s = 0; for (let i = 0; i < 
 
 // ---- outlines: boundary tracing of the pixel set -----------------------------------
 // y-up font units; row r spans y from (13-r-1)*64 to (13-r)*64 (baseline at the bottom of row 12).
-export function contours(g, PX = 64, TOP = 13) {
-  const ink = (r, c) => r >= 0 && r < H && c >= 0 && c < W && ((g.rows[r] >> (7 - c)) & 1);
+export function contours(g, PX = 64, TOP = 13, w = W, h = H) {
+  const ink = (r, c) => r >= 0 && r < h && c >= 0 && c < w && ((g.rows[r] >> (w - 1 - c)) & 1);
   const edges = new Map(); // "x,y" -> array of [x2,y2]
   const add = (x1, y1, x2, y2) => { const k = x1 + ',' + y1; if (!edges.has(k)) edges.set(k, []); edges.get(k).push([x2, y2]); };
-  for (let r = 0; r < H; r++) for (let c = 0; c < W; c++) {
+  for (let r = 0; r < h; r++) for (let c = 0; c < w; c++) {
     if (!ink(r, c)) continue;
     const x0 = c, x1 = c + 1, yT = TOP - r, yB = TOP - r - 1; // grid coords, y up
     if (!ink(r - 1, c)) add(x0, yT, x1, yT);     // top edge, left to right (ink below = on the right)
@@ -61,8 +61,8 @@ export function contours(g, PX = 64, TOP = 13) {
   return loops;
 }
 
-function glyfData(g) {
-  const cs = g.cp === -2 ? [] : contours(g);
+function glyfData(g, o) {
+  const cs = g.cp === -2 ? [] : contours(g, 64, o.top, o.w, o.h);
   if (!cs.length) return Buffer.alloc(0);
   const xs = cs.flat().map(p => p[0]), ys = cs.flat().map(p => p[1]);
   const bb = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
@@ -77,10 +77,12 @@ function glyfData(g) {
   return { data: cat(...parts), bb, n, nc: cs.length };
 }
 
-export function buildSfnt(glyphs) {
-  const m = M(), F = m.font, PXu = F.pixel;
+// opt: the 10 x 20 size passes { w: 10, h: 20, top: 15, font: {unitsPerEm, pixel, advance, ascent, descent}, family, ps }.
+export function buildSfnt(glyphs, opt = {}) {
+  const m = M(), F = opt.font || m.font, PXu = F.pixel;
+  const o = { w: opt.w || W, h: opt.h || H, top: opt.top || 13 };
   const created = Math.floor((Date.UTC(2026, 10, 25) - Date.UTC(1904, 0, 1)) / 1000);
-  const gl = glyphs.map(g => ({ g, d: glyfData(g) }));
+  const gl = glyphs.map(g => ({ g, d: glyfData(g, o) }));
   // glyf and loca (long)
   const glyfParts = [], locs = []; let off = 0, maxPts = 0, maxCont = 0;
   let xMin = 1e9, yMin = 1e9, xMax = -1e9, yMax = -1e9, minLsb = 1e9, minRsb = 1e9, xMaxExt = -1e9;
@@ -113,7 +115,7 @@ export function buildSfnt(glyphs) {
   const hdr = 4 + recs.length * 8, o4 = hdr, o12 = hdr + f4.length;
   const cmap = cat(u16(0), u16(recs.length), ...recs.map(([p, e, f]) => cat(u16(p), u16(e), u32(f === 4 ? o4 : o12))), f4, f12);
   // name
-  const fam = m.names.working, ps = fam.replace(/ /g, '') + '-Regular';
+  const fam = opt.family || m.names.working, ps = opt.ps || fam.replace(/ /g, '') + '-Regular';
   const strings = { 0: `Copyright (c) 2026 ANSI Apps. Reserved Font Name "${m.names.reservedFontName}".`, 1: fam, 2: 'Regular', 3: `${fam} ${VERSION}`, 4: fam, 5: `Version ${VERSION}`, 6: ps,
     13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1.', 14: 'https://openfontlicense.org' };
   const ids = Object.keys(strings).map(Number).sort((a, b) => a - b);
@@ -132,7 +134,7 @@ export function buildSfnt(glyphs) {
   const os2 = cat(u16(4), i16(F.advance), u16(400), u16(5), u16(0), i16(F.unitsPerEm / 2), i16(F.unitsPerEm / 2), i16(0), i16(F.unitsPerEm / 8),
     i16(F.unitsPerEm / 2), i16(F.unitsPerEm / 2), i16(0), i16(F.unitsPerEm / 4), i16(64), i16(256), i16(0), Buffer.alloc(10), ...bits.map(u32), Buffer.from('ANSI', 'latin1'),
     u16(0x0040 | 0x80), u16(Math.min(...cpsAll)), u16(Math.max(...cpsAll)), i16(F.ascent), i16(-F.descent), i16(0), u16(F.ascent), u16(F.descent),
-    u32(1), u32(0), i16(8 * PXu), i16(10 * PXu), u16(0), u16(0x20), u16(1));
+    u32(1), u32(0), i16(o.w === 10 ? 10 * PXu : 8 * PXu), i16(o.w === 10 ? 12 * PXu : 10 * PXu), u16(0), u16(0x20), u16(1));
   const gasp = cat(u16(0), u16(1), u16(0xFFFF), u16(0x0001));
   const tables = { 'OS/2': os2, cmap, gasp, glyf, head, hhea, hmtx, loca, maxp, name, post };
   return assembleSfnt(tables);

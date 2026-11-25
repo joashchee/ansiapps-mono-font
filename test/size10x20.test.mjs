@@ -46,3 +46,44 @@ test('tiling glyphs: halves and quarters are exact, light box lines 1 pixel, hea
   for (let c = 0; c < 10; c++) assert.deepEqual([...Array(20).keys()].filter(y => bit(h, y, c)), [9]);
   const cross = by.get(0x253C); for (let y = 0; y < 20; y++) assert.ok(bit(cross, y, 4)); for (let c = 0; c < 10; c++) assert.ok(bit(cross, 9, c));
 });
+
+import { readFont } from '../tools/lib/sfntread.mjs';
+import { readSfnt } from '../tools/lib/sfnt.mjs';
+import { parsePsf20 } from '../tools/lib/scaledfmt.mjs';
+import zlib from 'node:zlib';
+
+test('10 x 20 TrueType: every glyph rasterises back to its bitmap, cmap complete, metrics sane', () => {
+  const f = readFont(built.files['AnsiappsMono10x20-Regular.ttf']);
+  assert.equal(f.numGlyphs, built.glyphs.length);
+  built.glyphs.forEach((g, i) => {
+    if (g.cp >= 0) assert.equal(f.cmap.get(g.cp), i, 'cmap U+' + g.cp.toString(16));
+    assert.deepEqual(f.raster(i, 10, 20, 15), g.rows, 'glyph ' + g.cp.toString(16));
+  });
+  const t = f.tables;
+  assert.equal(t.head.readUInt16BE(18), 1280); // unitsPerEm
+  assert.equal(t.hmtx.readUInt16BE(0), 640);    // advance = 10 pixels
+  assert.equal(t.hhea.readInt16BE(4), 960); assert.equal(t.hhea.readInt16BE(6), -320);
+});
+
+test('10 x 20 WOFF and WOFF2 carry the TrueType tables', () => {
+  const ttf = built.files['AnsiappsMono10x20-Regular.ttf'], t = readSfnt(ttf);
+  const w = built.files['AnsiappsMono10x20-Regular.woff'];
+  assert.equal(w.toString('latin1', 0, 4), 'wOFF');
+  for (let i = 0; i < w.readUInt16BE(12); i++) {
+    const o = 44 + i * 20, tag = w.toString('latin1', o, o + 4), off = w.readUInt32BE(o + 4), cl = w.readUInt32BE(o + 8), ol = w.readUInt32BE(o + 12);
+    const d = w.subarray(off, off + cl); assert.ok((cl < ol ? zlib.inflateSync(d) : d).equals(t[tag]), tag);
+  }
+  const w2 = built.files['AnsiappsMono10x20-Regular.woff2'];
+  assert.equal(w2.toString('latin1', 0, 4), 'wOF2'); assert.equal(w2.readUInt32BE(16), ttf.length);
+});
+
+test('10 x 20 PSF and Rust table agree with the bitmaps', () => {
+  const psf = parsePsf20(built.files['AnsiappsMono10x20-Regular.psf']);
+  assert.equal(psf.length, built.glyphs.length);
+  psf.forEach((p, i) => { assert.deepEqual(p.rows, built.glyphs[i].rows); if (built.glyphs[i].cp >= 0) assert.deepEqual(p.cps, [built.glyphs[i].cp]); });
+  const rs = built.files['ansiapps_mono10x20.rs'].toString();
+  const m = [...rs.matchAll(/Glyph \{ cp: 0x([0-9A-F]+), name: "[^"]*", rows: \[([^\]]*)\] \}/g)];
+  assert.equal(m.length, built.glyphs.filter(g => g.cp >= 0).length);
+  for (const [, cp, rows] of m) assert.deepEqual(rows.split(', ').map(s => parseInt(s, 16)), by.get(parseInt(cp, 16)).rows);
+  assert.ok(m.every((x, i) => i === 0 || parseInt(x[1], 16) > parseInt(m[i - 1][1], 16)), 'sorted');
+});

@@ -25,15 +25,15 @@ export function readFont(buf) {
     const loops = []; let s = 0; for (const e of ends) { loops.push(xs.slice(s, e + 1).map((x, i) => [x, ys[s + i]])); s = e + 1; }
     return loops;
   };
-  const raster = gid => {
-    const loops = glyph(gid), rows = new Array(16).fill(0);
-    for (let r = 0; r < 16; r++) for (let c = 0; c < 8; c++) {
-      const x = (c + 0.5) * 64, y = (13 - r - 0.5) * 64; let w = 0;
+  const raster = (gid, cw = 8, h = 16, top = 13) => {
+    const loops = glyph(gid), rows = new Array(h).fill(0);
+    for (let r = 0; r < h; r++) for (let c = 0; c < cw; c++) {
+      const x = (c + 0.5) * 64, y = (top - r - 0.5) * 64; let w = 0;
       for (const L of loops) for (let i = 0; i < L.length; i++) {
         const [x1, y1] = L[i], [x2, y2] = L[(i + 1) % L.length];
         if ((y1 <= y) !== (y2 <= y)) { const xi = x1 + (y - y1) * (x2 - x1) / (y2 - y1); if (xi > x) w += y2 > y1 ? 1 : -1; }
       }
-      if (w) rows[r] |= 0x80 >> c;
+      if (w) rows[r] |= 1 << (cw - 1 - c);
     }
     return rows;
   };

@@ -3,7 +3,7 @@
 For r3i6nos's theme (its text-mode UI is a 10 x 20 cell). `node tools/build10x20.mjs` writes
 `fonts/10x20/`: `ansiapps_mono10x20.h` (the theme's header, the same identifiers as r3i6nos's
 `r3i6nos_mono10x20.h`: `r3mono_glyph`, `r3mono_cp`, `r3mono_idx`, `r3mono_find`, so the theme takes it
-unchanged), `AnsiappsMono10x20-Regular.bdf` and `ansiapps-mono10x20.json`. `node tools/preview20.mjs out.png 3 "text"`
+unchanged), `AnsiappsMono10x20-Regular.bdf` and `ansiapps-mono10x20.json`, and since 2026-11-26 `AnsiappsMono10x20-Regular.ttf`, `.woff`, `.woff2`, `.psf` (2 bytes a row, 10 bits left-aligned) and `ansiapps_mono10x20.rs` (u16 rows). `node tools/preview20.mjs out.png 3 "text"`
 draws it. It is made from this font's own 8 x 16 pixels by `tools/lib/scale10x20.mjs`: nothing from any other font.
 
 A plain 1.25 x enlargement cannot keep stroke weight, so there are two rules.
@@ -22,6 +22,6 @@ and rows 0, 4, 11 and 15 are repeated, so edges between cells line up exactly as
 stay 2 and centred (columns 4-5, rows 9-10), double lines symmetric, braille dots 2 x 2, sextant bands 7, 6 and 7.
 
 Tests: `test/size10x20.test.mjs`. **Untested**: the theme has not been built with this header or run on a unit;
-no TrueType, PSF or Rust table of this size yet; the generator has not been looked at beyond ASCII and the box and
+the TrueType, WOFF, WOFF2, PSF and Rust files are read back by our own reader only (not loaded by a browser, FreeType or the Linux console); the generator has not been looked at beyond ASCII and the box and
 block sheets (look at Text, the accented letters and the Plane 15/16 glyphs); the 8 x 16 checks (confusables,
 metrics linter) are not run on the 10 x 20 bitmaps; hand redrawing of any glyph that looks wrong is not started.
