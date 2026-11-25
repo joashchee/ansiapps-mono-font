@@ -1,6 +1,6 @@
 # UI and status glyphs (draft)
 
-Under the R3i6nos Mono registry names (`data/registry-names.json`, 74 names, names
+Under the R3i6nos Mono registry names (`data/registry-names.json`, all 884 names, names
 only) at their Plane 16 code points, so apps can swap fonts without code changes.
 Drawn in `tools/lib/ui.mjs`; the word for each, so no state is shown by a picture
 alone, is in `data/ui-words.json`.
@@ -76,3 +76,35 @@ part column dithered in fifths (the registry says only 0 to 10); the spinner's l
 place is a 2 x 2 block and the others single dots; `ui.pill.line.*` and `ui.bar.*.empty`
 share a picture, as do `ui.pill.solid.m` and `ui.bar.m.10` (the registry names a role,
 not a shape; `tools/check.mjs` lists them).
+
+## The replacement set (2026-11-25, pending approval)
+
+The font is to replace R3i6nos Mono entirely, so **every one of the 884 registry names has a glyph** (the check `R3i6nos Mono registry by code point` is 884 of 884).
+The 183 hand-drawn and approved names are kept as they are; the other 701 are drawn by code in `tools/lib/registryrest.mjs` and `tools/lib/rg/` (provenance
+batches R1 to R6, source `registry:rest`). `node tools/build.mjs` is byte-for-byte reproducible; nothing reads another font.
+
+How they are drawn, so a later look knows what to change:
+
+- **A vector drawer** (`rg/vec.mjs`): lines, rings, arcs, discs and polygons in pixel units, rasterised by supersampling (6 x 6 samples a pixel, a pixel is ink at half cover),
+  so every ring, knob and arrow in a family comes out the same way. `rg/sheet.mjs` makes contact sheets for looking.
+- **Legends are the font's own letters** (`rg/legend.mjs`): the ASCII glyph shrunk by a box filter (six rows on a keycap, as the approved `key.u0041`; a few columns narrower in a
+  one-cell button). Named keys use a 3 x 5 micro alphabet drawn in `rg/keys.mjs` (small capitals: there is no room for lower case).
+- **Sizes follow the registry's spans.** A name whose next name is at the next code point is one cell (8 x 16); the others are two cells. A one-cell name cannot take a second cell, so
+  the face buttons (`pad.btn.*`, 81 names, one cell by the registry) are drawn in one cell (a 7 x 14 oval cap: off an outline, on filled with the legend cut out, dis a dashed outline) **and** in
+  two cells as `pad.btn.<key>.<state>.wide` under new ansiapps names from U+10FEC0 (`data/ansiapps-names.json`, append only; the four approved hand-drawn two-cell caps were renamed `.wide`).
+- **Gamepad**: shoulder caps (slab with a cut corner, label `L1`...`R`; the right caps are mirrors with the label redrawn, not mirrored), pills (the three drawn ones keep their legends, and get `dis`),
+  triggers (`pad.trig.l/r.0-8`, the fill rises by 14/8 rows a level), the d-pad (the cross outline with the pressed arm or arms lit), the stick (the approved ring with the 4 x 4 dot moved by -3, -2, 0, 2, 3 pixels,
+  pulled in until it does not touch the ring).
+- **Keycaps** (`key.*`, `.up` raised, `.dn` pressed): the approved cap of `key.u0041` with the legend row of the character's own letter; `key.up` and the other named keys use words, arrows and symbols.
+- **UI**: slider thumbs at 9 places, vertical slider thumbs at 10, rings filled by eighths clockwise from the top, the nine thin-frame joins on the centre lines of the approved thin frame.
+- **Staff**: `staff.note.q/h/w.0-12` have the head centred on row 15 minus the position (one row a step: the approved `staff.note.q.4` sat on row 11), a stem up below the middle and down above it, the head open for half and whole notes;
+  the time signatures use 4 x 5 numerals with the staff lines kept at the cell edges as the approved ones do.
+- **Music**: marks from common notation; `mus.knob.s/l.0-12` sweep a pointer 270 degrees from lower left to lower right; `mus.slur.down.*` are the approved up slurs turned over; waves and curves are two cells.
+- **Piano cells** (`piano.R/L/LR/N.<abc>`): one white key (separator on its left, lines top and bottom) with a black key straddling the join on the side the letter names; the digits are read as
+  white key down, left black key down, right black key down (only those digit patterns exist for each letter, which is what makes that reading fit); `piano.name.C-B` is a white key with its letter.
+- **Icons**: `icon.sys.*` are two-cell pictograms (`icon.sys.pad` is the approved `sys.pad.wide`); `icon.app.*` are a rounded tile with an emblem for what each app does (read from its README), **not the apps' real icons**.
+
+**Guessed from the names, untested against the apps:** the meaning of `staff.note` positions 0 to 12 (one row a step is not diatonic), the three digits of `piano.*`, `mus.knob` position 0 to 12 as a 270-degree sweep,
+`pad.trig` level 0 to 8 as a fill, `pad.stick.x.y` (-2 to 2) as the dot's place, and each app's emblem. **Weakest, look first:** the keycap legends of `show`, `hide`, `ctrl` (shown `ctl`), the one-cell face buttons (the legend is 4 x 6),
+`mus.segno`, `mus.trill`, the notes at the extreme positions, `icon.app.*` and `icon.sys.settings`.
+

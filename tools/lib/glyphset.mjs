@@ -4,6 +4,7 @@ import { blockGlyphs, brailleGlyphs, boxGlyphs, shapeGlyphs, powerlineGlyphs, le
 import { composeAccents, tickLetters, spacingMarks, DIALYTIKA_TONOS, rowStr } from './compose.mjs';
 import { uiGlyphs } from './ui.mjs';
 import { registryUsedGlyphs } from './registryused.mjs';
+import { registryRestGlyphs } from './registryrest.mjs';
 import { eyeParts, tileParts, allNosemouthParts, chinParts, jawParts, cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts } from './portraitparts.mjs';
 
 // Letters that look the same in Latin, Cyrillic and Greek: [copy, source]. Both ends are
@@ -42,6 +43,7 @@ export function buildGlyphSet() {
   frac(0x215B, 1, 8); frac(0x215C, 3, 8); frac(0x215D, 5, 8); frac(0x215E, 7, 8); frac(0xBC, 1, 4); frac(0xBD, 1, 2); frac(0xBE, 3, 4);
   for (const g of uiGlyphs()) add(g);
   for (const g of registryUsedGlyphs()) add(g);
+  for (const g of registryRestGlyphs(byCp)) add(g);
   const eyes = eyeParts(); for (const g of eyes.glyphs) add(g);
   for (const g of tileParts()) add(g);
   for (const g of allNosemouthParts()) add(g);

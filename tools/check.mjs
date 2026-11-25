@@ -123,6 +123,9 @@ export function runChecks() {
   line(m437.length ? 'FAIL' : 'PASS', `CP437 by code point (bytes 01-1F and 7F as their pictures; 00 is blank): ${255 - m437.length}/255${m437.length ? ' missing ' + m437.join(' ') : ''}`);
   { const wr = loadJSON('data/wgl4.json').ranges; const want = []; for (const [a, b] of wr) for (let cp = parseInt(a, 16); cp <= parseInt(b, 16); cp++) want.push(cp); const miss = want.filter(cp => !have.has(cp));
     line('INFO', `WGL4 by code point (Microsoft's tables, ${want.length} entries; see data/wgl4.json): ${want.length - miss.length}/${want.length}${miss.length && miss.length <= 40 ? ' missing ' + miss.map(c => c.toString(16).toUpperCase()).join(' ') : ''}`); }
+  { const rg = { ...loadJSON('data/registry-names.json') }; const ra = loadJSON('data/ansiapps-names.json'); const miss = Object.entries(rg).filter(([, c]) => !have.has(c)).map(x => x[0]); const missA = Object.entries(ra).filter(([, c]) => !have.has(c)).map(x => x[0]);
+    line(miss.length ? 'FAIL' : 'PASS', `R3i6nos Mono registry by code point (replacement: every name has a glyph): ${Object.keys(rg).length - miss.length}/${Object.keys(rg).length}${miss.length ? ' missing ' + miss.slice(0, 20).join(' ') : ''}`);
+    line(missA.length ? 'FAIL' : 'PASS', `ansiapps registry additions (wide, tall) by code point: ${Object.keys(ra).length - missA.length}/${Object.keys(ra).length}${missA.length ? ' missing ' + missA.slice(0, 20).join(' ') : ''}`); }
   line('INFO', 'Arabic and Indic scripts are out of scope for a grid font (they need shaping)');
   if (missing.length) line('INFO', `Latin compositions not made (${missing.length}): ${missing.map(([cp, why]) => `${hexcp(cp)} ${why}`).join('; ')}`);
 

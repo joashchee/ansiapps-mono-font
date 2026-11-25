@@ -44,18 +44,15 @@ has the principles each item serves.
   32 of 32, Braille 256 of 256 and 13 Geometric Shapes; the confusables were drawn first.
   Letters were redrawn 6 wide for more space between them (2026-11-25; look at Text and Scales). Left: the missing Latin letters (side marks for
   tall letters), the rest of the geometric shapes the UI uses, and fixes from looking.
-- [ ] [XL] Registry coverage for adoption: R3i6nos Mono's `glyph-names.json` now has 884 names
-  (508 of them two-cell wait-state and icon glyphs, `theme/font/r3i6nos-mono/` in r3i6nos), and this
-  font has 74 registry names. Replacing R3i6nos Mono in the r3i6nos apps needs the names the apps
-  use, so the first step is a count of which names the apps actually call (a read of r3i6nos and
-  its apps), then drawing those, then the rest by priority. Names only, never shapes (rule one).
-  First step done (2026-11-25, read only): **138 of the 884 names appear literally** in r3i6nos's apps and tools (outside the font and docs;
-  a lower bound, since names built at run time such as `ui.wait.hourglass.N` are not found), mostly `icon.file` 17, `sys.bat` 6, `ui.frame`, `ui.pill`,
-  `pad.pill` 6 each, `ui.scroll` 5, `staff.*`. Next: draw those 138 first (names only, never shapes).
-  **The 138 called names are drawn and approved (2026-11-25, `docs/UI-GLYPHS.md`, "Names the apps call"):** batches 1 to 7: file icons and thin frame, gamepad caps and piano keys,
-  UI and system (sliders, switch, wait frames), music and keys, the `.wide` and `.tall` sizes of the notation and the piano (ansiapps names from U+10FE00, `data/ansiapps-names.json`).
-  Left of the 138: `icon.app.hydrolik` and `icon.app.klamansi` (need a picture of each app). How much of the rest of the 884 to cover is still to say; the one-size marks (`mus.*`) have no
-  wide or tall size yet.
+- [ ] [M] Registry coverage for adoption (the font is to replace R3i6nos Mono completely): **drafted 2026-11-25, all 884 of R3i6nos Mono's registry names now have a glyph** (the check
+  `R3i6nos Mono registry by code point` is 884/884, and the 141 ansiapps additions 141/141). 183 were hand-drawn and approved (batches 1 to 7 of the names the apps call, `docs/UI-GLYPHS.md`);
+  the other 701 are drawn by code and **pending approval** (`provenance/LOG.md`, batches R1 to R6, source `registry:rest`; `tools/lib/registryrest.mjs`, `tools/lib/rg/`): the gamepad
+  (all 81 face buttons in one cell and 77 more as two-cell `.wide` names from U+10FEC0, shoulders, pills, triggers, d-pad, stick), 264 keycaps, the UI thumbs, rings and frame joins,
+  the staff (notes, time signatures), music marks, knobs, waves, curves, piano cells, 23 `code.*`, 5 `sys.*`, 32 `icon.sys.*`, 19 `icon.app.*` and `icon.file.audio`. Names only, never shapes (rule one).
+  Two approved things changed: the four hand-drawn two-cell face buttons were renamed `.wide` (a one-cell registry name cannot take a second cell), and `staff.note.q.4` was redrawn to match
+  the other 38 notes. Left: the maintainer looks at and approves batches R1 to R6 (look first at the weakest: the clefs, rests and notes on the staff, `icon.app.*`, the tiny `pad.btn`
+  caps in one cell, the eyes on `key.show` and `key.hide`, `mus.segno`), and the apps are not yet switched to this font (r3i6nos's `theme/font`); the registry's own
+  semantics (which digit of `piano.*.<bits>` is which key, what `staff.note` position 0 to 12 means) were inferred from the names and are untested against the apps. The one-size marks (`mus.*`) have no wide or tall size.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,
   the rest of the `code.*` and `sys.*` names, rings and the unnamed families (sliders, switches, wait frames and thin frames are drawn and approved: see the 138 called names above).
