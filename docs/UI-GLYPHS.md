@@ -37,7 +37,27 @@ two-cell glyphs 16 x 16 split into the registry's code point and the next, the r
   `sys.dc.wide` (a barrel plug lying down), `sys.card.wide` (a landscape card with a cut corner, contact slots and a label window) and `sys.pad.wide` (a controller with a d-pad,
   four buttons and two small keys), 16 x 16 each, the left half at the code point and the right at the next (`<name>.cell2`). The one-cell versions stay for apps still on the
   registry. `icon.file.midi` (already two cells) was redrawn as a piano roll (staggered bars) because the ring of pins was unclear. `build/registry-wide.png`.
-- **Left (about 38 names):** `key.u0041`, music (`staff.*`,
+- **Batch 4, pending approval (music and keys), 36 names:** the staff cells with five lines three pixels apart (rows 2, 5, 8, 11, 14): `staff.blank`, `staff.bar`, `.bar.double`, `.bar.end`,
+  `staff.repeat.start/end/both`, the clefs `treble`, `bass`, `alto`, `perc`, the time signatures `3_4`, `4_4`, `6_8`, `common`, `cut`, the rests `whole`, `half`, `quarter`, `eighth`,
+  `sixteenth` and `staff.note.q.4` (a quarter note on G4); the marks `mus.mute` (a boxed M), `mus.solo` (a boxed S), `mus.recarm`, `mus.metronome`, `mus.repeat` (two opposing
+  arrows), `mus.loop` (a ring with an arrowhead), `mus.shuffle` (crossing arrows) and `mus.slur.up.l/m/r`; `piano.edge`; `mus.wave.sine` and the A key cap raised and pressed
+  `key.u0041.up/dn` (two cells each). **The clefs and the rests are weak**: a few pixels each in a cell 8 wide; a two-cell version is the same option as for the sys pictograms. The
+  staff and the time signatures read well. `build/registry-batch4.png`.
+- **Batch 5, pending approval: a second, wide size for music notation and piano keys (the maintainer's expansion, 2026-11-25),** under new ansiapps names in
+  `data/ansiapps-names.json` (U+10FE08 and on, append only), each the name of the small one plus `.wide`: the 22 `staff.*` cells, the three `mus.slur.up.*` and `piano.edge`
+  in **two cells (16 x 16)**, and `piano.bk.off` and `piano.bk.on` in **four cells (32 x 16)**: 28 names. They are the same pictures drawn with room: the clefs are drawn with
+  curves (a treble clef with a loop and a curl, a bass clef with a head and two dots, an alto clef between bars), the time signatures have wider digits, the rests and the note are
+  larger, the bars and repeats have thicker and thinner lines and bigger dots, the slurs are one long arc in three parts, the black key is wide with a bigger dot. The staff keeps five
+  lines three pixels apart (a cell is 16 tall). Printed together as one string, never split (`.cell2` to `.cell4` name the later cells). `build/registry-batch5.png` and
+  `build/registry-piano.png`. Rows of a larger vertical size (two cells tall) are not drawn.
+- **Batch 6, pending approval: tall blocks, the piano first (2026-11-25).** The `.wide` piano key was too squat for its width, and printing the same cells in more rows cannot make
+  the art taller, so a new strategy: a glyph may be a **block of cells two tall** (`cell <name> cells=4 rows=2` in `src/registry/used.cells`). The first row sits at the name's code
+  point and the next three, the **second row at the following code points**, named `<name>.row2`, `<name>.row2.cell2` and so on; an app prints two strings, one under the other.
+  Drawn: `piano.bk.off.tall` and `piano.bk.on.tall` (four cells wide, 32 x 32: a black key twice as tall as before, 12 pixels wide, with the white keys' divider below it and, when on,
+  a 4 x 4 dot cut out of the key) and `piano.edge.tall` (two cells wide, 16 x 32), U+10FE44 on in `data/ansiapps-names.json`. Cells that repeat share a bitmap, which is allowed
+  for registry names. The staff would be done the same way if this is approved (lines six pixels apart). `build/registry-tall.png`.
+- **Left (about 2 names):** `icon.app.hydrolik` and `icon.app.klamansi` (they need a picture of each app), the rest below is not called by name.
+- **Not yet drawn** (the old list, for the whole registry): `key.u0041`, music (`staff.*`,
   `mus.*`, `piano.*`), `sys.usb/dc/card/pad`, `ui.slider`, `ui.vslider`, `ui.switch`, `ui.wait.*`, `code.bp.on`, `icon.app.hydrolik/klamansi`.
 - The two-cell names are picture pairs that must be printed together; whole families that the apps build at run time (`ui.wait.<kind>.<0-7>`,
   `pad.trig.<l/r>.<0-8>`, the staff notes) are not found by a text search and are not counted.

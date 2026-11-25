@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- 2026-11-25: tall blocks drafted (pending approval), the piano first, as the maintainer asked: a glyph can now be two cells tall (`rows=2` in `src/registry/used.cells`, the second row at the next code points as `<name>.row2`); `piano.bk.off.tall`, `piano.bk.on.tall` (32 x 32) and `piano.edge.tall` (16 x 32) at U+10FE44. 3,168 glyphs, 0 FAIL; one provenance row pending.
+
+- 2026-11-25: wide versions of the music notation and the piano keys drafted (pending approval), as the maintainer asked (two view sizes): `<name>.wide` for the 22 `staff.*` cells, the three slurs and `piano.edge` in two cells, and for `piano.bk.off/on` in four cells (28 names, U+10FE08 and on in `data/ansiapps-names.json`). The loader reads up to four cells (`.cell2` to `.cell4`). The clefs, time signatures and rests are drawn properly at this size. 3,148 glyphs, 0 FAIL; one provenance row pending.
+
+- 2026-11-25: registry names the r3i6nos apps call, batch 4 (music and keys) drafted (pending approval): 22 staff cells, 11 `mus.*` marks (the sine wave is two cells), `piano.edge` and the raised and pressed A key cap (two cells each), 36 names. The staff has five lines three pixels apart. The clefs and rests are weak first drawings. Only `icon.app.hydrolik` and `icon.app.klamansi` of the 138 called names remain. 3,088 glyphs, 0 FAIL; one provenance row pending.
+
 - 2026-11-25: two-cell versions of the weak sys art, as the maintainer asked (ansiapps mono is the default font; the sister apps will refresh to it): `sys.usb.wide`, `sys.dc.wide`, `sys.card.wide`, `sys.pad.wide` under **new names in our own `data/ansiapps-names.json`** (from U+10FE00, append only; R3i6nos Mono's registry is unchanged and still read from `data/registry-names.json`), and `icon.file.midi` redrawn as a piano roll. The loader reads both name files. 3,049 glyphs, 0 FAIL, 29 tests pass; one provenance row pending.
 
 - 2026-11-25: registry names the r3i6nos apps call, batch 3 (UI and system) drafted (pending approval): `sys.usb/dc/card/pad`, the slider tracks and ends, `code.bp.on`, the three switch states and all 16 wait frames (hourglass and orbit, 0 to 7; the apps print the frame by number), 28 names. The four `sys.*` glyphs were redrawn within their one cell (a USB trident, a barrel plug, a card, a controller): the registry's next names sit at the next code points, so a second cell is not possible. 3,041 glyphs, 0 FAIL; one provenance row pending.
