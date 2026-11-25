@@ -23,6 +23,8 @@ Everything else is code, in `tools/lib/`:
 | `geom.mjs` | Block Elements, Braille, Box Drawing (arms and styles parsed from each Unicode name), a few Geometric Shapes, Powerline separators, sextants and one-eighth bars |
 | `compose.mjs` | Latin accents: a drawn base and a drawn mark, by Unicode decomposition |
 | `ui.mjs` | UI and status glyphs under the registry names (`data/registry-names.json`, names only), Plane 16 |
+| `edgeprofile.mjs`, `portrait.mjs` | edge classes and the smooth-join test of 8 x 16 cells; the portrait parts against the 8 x 4 grid in `data/portrait-slots.json`, and the sidecar |
+| `portraitparts.mjs` | the Eyes and brows parts: every eye layer x brow layer in `src/portrait/eyes.layers`, and the mirrored right eyes |
 | `glyphset.mjs` | puts them together, fractions, stroke letters, the notdef box |
 
 Data (facts, no artwork): `data/unicode-names.json` and `data/cp437*.json` come from
@@ -38,12 +40,13 @@ is the word for each UI glyph.
 | `.bdf`, `.psf`, `.pcf` | PCF is Basic Multilingual Plane only (its encoding index is two bytes); Planes 1 and above are in the BDF, PSF, TrueType and Rust table. The PCF is read back by the Node test only |
 | `ansiapps_mono.rs` | `GLYPHS`, sorted by code point, `glyph(cp)`; compiled with `rustc` (type-checks) |
 | `ansiapps-mono.json` | every glyph: code point, id, name, rows, source |
+| `portrait-glyphs.json` | the portrait parts' slot, family, edge classes and joiner flag, and the compatibility of neighbouring slots (a sidecar, never in a font table; empty until parts are drawn) |
 | `specimen.html` | the glyphs at 1x to 6x, running text and code through the WOFF2, the confusables |
 
 ## What the checks say
 
 `tools/check.mjs` sections: glyphs, metrics, collisions, seams, confusables, coverage,
-formats, tables, provenance, similarity, looked at. `PASS` and `FAIL` have a goal; `SKIP`
+formats, tables, portrait parts, provenance, similarity, looked at. `PASS` and `FAIL` have a goal; `SKIP`
 is a check that could not run or a page nobody has looked at; a batch of glyphs with no
 `provenance/LOG.md` row is a `FAIL`, and one the maintainer has not approved is a `SKIP`.
 The Font Browser (`docs/FONT-BROWSER.md`) runs its own copy of the main checks and draws

@@ -11,6 +11,7 @@ import { readFont } from './lib/sfntread.mjs';
 import { parseBdf, parsePsf2, parsePcf } from './lib/bitmapfmt.mjs';
 import { parseBoxName } from './lib/geom.mjs';
 import { CONFUSABLES } from './lib/confusables.mjs';
+import { analyse as analyseParts, isPart, adjacencies } from './lib/portrait.mjs';
 
 export const CONFUSABLE_MIN = 4; // pixels of difference, in the 8 x 16 source; scales multiply it by the scale squared
 
@@ -64,7 +65,7 @@ export function runChecks() {
 
   sec('collisions');
   const seen = new Map(); const dups = []; const regAlias = []; const fragAlias = [];
-  for (const g of real) { if (!inkCount(g)) continue; const k = Buffer.from(g.rows).toString('hex'); if (seen.has(k)) { const a = seen.get(k); if (a.cp >= 0x10F000 || g.cp >= 0x10F000) { regAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } const frag = c => c >= 0xF0928 && c <= 0xF09FF; if (frag(a.cp) || frag(g.cp)) { fragAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } /* a tile fragment may equal another piece: identical pieces are expected */ if (!(a.source.startsWith('compose') && g.source.startsWith('compose')) && !(HOMOGLYPH_CPS.has(a.cp) && HOMOGLYPH_CPS.has(g.cp)) && !ALIASES.some(([x, y]) => x === a.cp && y === g.cp)) dups.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); } else seen.set(k, g); }
+  for (const g of real) { if (!inkCount(g)) continue; const k = Buffer.from(g.rows).toString('hex'); if (seen.has(k)) { const a = seen.get(k); if (a.cp >= 0x10F000 || g.cp >= 0x10F000) { regAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } const mirrorPair = (x, y) => isPart(x) && isPart(y) && x.name.replace(/\.[LR]$/, '') === y.name.replace(/\.[LR]$/, '') && x.name.slice(-2) !== y.name.slice(-2); if (mirrorPair(a, g)) continue; /* a symmetric part and its mirror are the same picture */ const frag = c => c >= 0xF0928 && c <= 0xF09FF; if (frag(a.cp) || frag(g.cp)) { fragAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } /* a tile fragment may equal another piece: identical pieces are expected */ if (!(a.source.startsWith('compose') && g.source.startsWith('compose')) && !(HOMOGLYPH_CPS.has(a.cp) && HOMOGLYPH_CPS.has(g.cp)) && !ALIASES.some(([x, y]) => x === a.cp && y === g.cp)) dups.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); } else seen.set(k, g); }
   line(dups.length ? 'FAIL' : 'PASS', dups.length ? `duplicate bitmaps: ${dups.join(' ')}` : 'no two glyphs share a bitmap (documented aliases aside)');
   if (regAlias.length) line('INFO', `registry names that share one picture with another name (allowed: the registry names a role, not a shape): ${regAlias.join(' ')}`);
   if (fragAlias.length) line("INFO", `tile fragments that equal another glyph or fragment (allowed: a piece of a picture): ${fragAlias.length} pairs`);
@@ -149,6 +150,19 @@ export function runChecks() {
   line(nm.includes('SIL Open Font License') && nm.includes('Reserved Font Name') ? 'PASS' : 'FAIL', 'name table carries the OFL notice and the reserved font name');
   line('INFO', `reserved font name: ${m.names.reservedFontName} (${m.names.status})`);
   line('SKIP', 'WOFF2 tables are the same payload as the TrueType (see the build test); real WOFF2 consumers untested');
+
+  sec('portrait parts');
+  { const parts = real.filter(isPart), a = analyseParts(parts), nm = (arr, n = 6) => arr.slice(0, n).join('; ') + (arr.length > n ? `; and ${arr.length - n} more` : '');
+    if (!parts.length) line('SKIP', 'no portrait parts are drawn yet (docs/PORTRAIT-PARTS.md): the edge-profile checks below pass on none; test/portrait-edges.test.mjs runs them on synthetic parts');
+    else {
+      line(a.errors.length ? 'FAIL' : 'PASS', a.errors.length ? `parts with a bad name: ${nm(a.errors)}` : `${parts.length} parts, every name is portrait.<family>.<id>[.L|.R] for a known family`);
+      line(a.borderNoJoiner.length ? 'FAIL' : 'PASS', a.borderNoJoiner.length ? `parts with ink on a cell edge that are not joiners: ${nm(a.borderNoJoiner)}` : 'every part with ink on a cell edge is a joiner');
+      line(a.holes.length ? 'FAIL' : 'PASS', a.holes.length ? `${a.holes.length} contour edges with no partner in the next slot: ${nm(a.holes)}` : 'every contour edge (an edge that is not flat) has at least one partner in each neighbouring slot');
+      line(a.kinkedOnly.length ? 'FAIL' : 'PASS', a.kinkedOnly.length ? `parts whose every join bends the contour: ${nm(a.kinkedOnly)}` : 'every part with a partner has at least one smooth join');
+      line('INFO', `${a.pairs} contour joins measured, ${a.kinkedPairs} bend the contour by more than the allowed slope change`);
+      line(a.mirrorErrors.length ? 'FAIL' : 'PASS', a.mirrorErrors.length ? `mirrored parts that are not mirrors: ${nm(a.mirrorErrors)}` : 'every right part of a mirrored family is its left part reversed');
+      for (const m of a.matrix) if (m.of) line('INFO', `compatibility ${m.a} ${m.dir === 'h' ? 'beside' : 'above'} ${m.b}: ${m.compatible} of ${m.of} pairs join`);
+    } }
 
   sec('provenance');
   const log = fs.readFileSync(path.join(ROOT, 'provenance', 'LOG.md'), 'utf8');

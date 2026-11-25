@@ -36,7 +36,7 @@ jaw, jaw, neck). A part is one cell glyph with a foreground and background colou
 
 | Family | Parts (options a maker picks from) | Glyphs | Notes |
 |---|---|---:|---|
-| Eyes and brows | 8 eye shapes (round, almond, narrow, big, sleepy, closed, wide-set lid, lashed) x 5 brow bands (thin, thick, arched, flat, angled) = **40 products** from 13 drawn layers; the right eye is the mirror, flagged | 40 | **ink-only** (decided): dark lid, pupil and brow on skin colour; no iris colour |
+| Eyes and brows | 8 eye shapes (round, almond, narrow, big, sleepy, closed, flick, lashed) x 5 brow bands (thin, thick, arched, flat, angled) = **40 products** from 13 drawn layers; the right eye is the mirror, generated and checked | **80** (40 left, 40 mirrored right) | **ink-only** (decided): dark lid, pupil and brow on skin colour; no iris colour. **Drawn 2026-11-25** (`src/portrait/eyes.layers`, U+F0C00-F0C4F) |
 | Bridge | 6 forms (plain, shaded left, shaded right, glasses bridge, scar, none) | 12 (two cells) | joins eye to nose |
 | Nose | 8 forms (small, long, wide, button, pointed, broken, upturned, flat), two cells each | 16 | a 16 x 16 tile, left and right fragments |
 | Mouth and chin | 14 forms (neutral, smile, grin, frown, open, smirk, small, teeth, tongue, pout, lip bite, fangs, tusks, beard-covered), two cells each | 28 | a 16 x 16 tile |
@@ -44,7 +44,7 @@ jaw, jaw, neck). A part is one cell glyph with a foreground and background colou
 | Jaw | 12 contours (round, oval, square, narrow, heart, long, wide, double chin, cleft, bearded, orc, elf) x 2 sides | 24 | the contour slopes the plan called Contours; both sides mirrored |
 | Hair (row 0) | 14 styles x the top cells they need (short, fringe, long, curly, bun, mohawk, bald, hat, cap, hood, helm, afro, side-swept, braid), each a row of eight cells | about 60 | pieces repeat across styles: a dome is the same cell in several styles |
 | Sides, neck | 6 ear forms (small, big, pointed, none, hat-covered, earring) x 2 sides, 4 neck and collar forms | 16 | |
-| **Total (proposal)** | | **about 215** | **under the plan's 420 to 610 and the Builder needs no more** |
+| **Total (proposal)** | | **about 255** | **under the plan's 420 to 610; the eyes count 80 because the right eye is a glyph of its own (the earlier 215 counted the 40 products once)** |
 
 Layers become products: a brow band and an eye shape are drawn as separate layers and the build emits
 every combination, so 13 pieces of drawing make 40 glyphs, as the plan describes. Drawing effort is the
@@ -65,6 +65,38 @@ the build, with slot, family, profiles, mirror partner and default colour roles 
 duplicate bitmap, a design-rule break (one pixel of bearing, rows 0 and 15 only for joiners), or a part with
 no compatible neighbour in its slot.
 
+## A lower row of eyes (the maintainer's observation, 2026-11-25)
+
+The eye parts work in row 2 as well as row 1 (`portrait/eyes-low-context.png`: the same parts with the portrait's own eyes
+cleared, one pair of eyes). Placed a row lower they read as a baby, as a high brow, or as a face with more room above it; rows 0
+and 1 are then free for hair and headgear (a tall hat, an afro, a helm). The in-context sheet that first showed "two sets of
+eyes" did so because the baby portrait already draws its own eyes in row 2 and the sheet only replaced row 1.
+
+What it needs, not yet done: a second grid, **the low layout**, with hair and headgear allowed in rows 0 and 1, `eye.L`,
+`bridge.L`, `bridge.R`, `eye.R` in row 2 (the cheeks and sides as now), and row 3 left with **one** 16 x 16 tile for both nose
+and mouth, because only one tile row remains. That means a new family, a combined **nose and mouth** tile (small features low in the
+face, as the baby has), plus hair parts tall enough to fill rows 0 and 1. `data/portrait-slots.json` would carry both grids and a
+portrait would choose one; the edge-profile checks already take the grid as data. Eyes need no new parts.
+
+## The edge-profile checks (built 2026-11-25)
+
+`tools/lib/edgeprofile.mjs` and `tools/lib/portrait.mjs`, the `portrait parts` section of `tools/check.mjs`, the
+sidecar `fonts/portrait-glyphs.json` and `data/portrait-slots.json` (the grid and the families). A glyph named
+`portrait.<family>.<id>` (plus `.L` or `.R` for a sided family: eye, bridge, nose, mouth, cheek, jaw, side, neck;
+hair has no side) is a part. The checks, which fail the build:
+
+- the name is a known family, sided or not as the family says;
+- a part with ink on a cell edge is a joiner;
+- **every contour edge has a partner**: an edge that is not wholly ink or wholly paper must match, pixel for pixel, the touching edge of at least one part in each neighbouring slot of the grid (a flat edge joins a flat fill, which always exists);
+- **every part has a smooth join**: if all its partners bend the contour (its slope differs from the partner's by more than 1 pixel over two columns or rows, `data/portrait-slots.json` `kink`), it fails; bent pairs are counted;
+- **mirrors**: the `.R` part of a mirrored family (eye, cheek, jaw, side, neck) is its `.L` part reversed left to right.
+
+An edge's class names how the contour crosses it: `paper`, `ink`, `ink_to_paper@k`, `paper_to_ink@k` (a single
+boundary after k pixels), `ink_run@start+length`, `paper_gap@start+length` (a line or a gap), or `complex:<bits>`.
+The check also lists the compatibility matrix (how many pairs of parts in neighbouring slots join) for the Font
+Browser's Portrait page. No part is drawn yet, so the section reports `SKIP`; `test/portrait-edges.test.mjs`
+runs every rule on synthetic parts. Untested on real parts.
+
 ## How the corpus is used now
 
 The portraits are the **test of the Builder, not its source**: for each hand-drawn portrait the maker
@@ -78,7 +110,6 @@ its compatible neighbours) measures that; it is built once parts exist.
 1. **The maintainer approves or edits this part list and the edge-profile classes.**
 2. **The edge-profile and Seams checks**, with a test that tiles every part against its neighbours (they
    must exist before contour parts are drawn, per the plan).
-3. **Draw the Eyes and brows layers first** (13 layers, 40 products): the weak cell in every measurement,
-   and the one that most needs looking at; show it in the Font Browser Portrait page.
+3. **Draw the Eyes and brows layers first** (13 layers, 40 products, 80 glyphs with mirrors): done 2026-11-25, pending approval; `portrait/eyes-sheet.png` shows all 40 and `portrait/eyes-in-context.png` six hand-drawn portraits with their eyes replaced. The Font Browser's Game glyphs page lists them (U+F0C00 and on).
 4. **Nose and mouth tiles, then jaw contours, then hair and cheeks**, a batch per family, each approved before the next.
 5. **The Font Browser Portrait page**, then a Builder-restricted fit against the hand-drawn portraits as the hole check.

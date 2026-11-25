@@ -1,0 +1,77 @@
+# Eyes and brows, drawn as layers (docs/PORTRAIT-PARTS.md). The eye cell is 8 x 16 and sits in row 1 of the portrait, column 2
+# (the left eye, the nose to its right) and column 5 (the mirror). Ink-only: ink is the dark of lid, pupil and brow, paper is the
+# skin. Ink stays in columns 1-6 and rows 1-14, so the cell edges are flat paper and the eye joins any neighbour.
+# Brow layers fill cell rows 2-4; row 5 is always blank so a brow never merges with an eye; eye layers fill rows 6-10.
+# The build emits every eye x brow product as portrait.eye.<eye>_<brow>.L and its mirror as .R (never redrawn).
+# Format: `layer eye|brow <name> top=<cell row>` then 8-column rows; a blank line ends a layer.
+
+layer eye round top=6
+........
+.######.
+...##...
+...##...
+
+layer eye almond top=6
+........
+..####..
+.#.##.#.
+...##...
+
+layer eye narrow top=6
+........
+.######.
+...##...
+
+layer eye big top=6
+..####..
+.#....#.
+.#.##.#.
+.#.##.#.
+..####..
+
+layer eye sleepy top=6
+........
+.######.
+.######.
+...##...
+
+layer eye closed top=6
+........
+........
+.#....#.
+..####..
+
+layer eye flick top=6
+.#......
+.######.
+...##...
+...##...
+
+layer eye lashed top=6
+.#.#.#..
+.######.
+...##...
+...##...
+
+layer brow thin top=2
+........
+.######.
+
+layer brow thick top=2
+........
+.######.
+.######.
+
+layer brow arched top=2
+..####..
+.#....#.
+
+layer brow flat top=2
+........
+........
+.######.
+
+layer brow angled top=2
+.##.....
+...##...
+.....##.

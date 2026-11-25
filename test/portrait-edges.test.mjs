@@ -1,0 +1,66 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { edges, classOf, isFlat, compatible, kinkAcross, mirror } from '../tools/lib/edgeprofile.mjs';
+import { analyse, parsePartName, adjacencies, slots, sidecar } from '../tools/lib/portrait.mjs';
+
+// a cell from a predicate: ink where f(x, y)
+const cell = f => Uint8Array.from({ length: 16 }, (_, y) => { let v = 0; for (let x = 0; x < 8; x++) if (f(x, y)) v |= 0x80 >> x; return v; });
+const part = (name, rows, joiner = true) => ({ name, cp: 0xF0A00, rows, joiner });
+const S = { grid: [['eye.L', 'eye.R']], families: { eye: { sided: true, mirrored: true } }, kink: { maxSlopeChange: 1 } };
+
+test('edge classes say how a contour crosses the edge', () => {
+  assert.equal(classOf([0, 0, 0, 0, 0, 0, 0, 0]), 'paper');
+  assert.equal(classOf([1, 1, 1, 1, 1, 1, 1, 1]), 'ink');
+  assert.equal(classOf([1, 1, 1, 0, 0, 0, 0, 0]), 'ink_to_paper@3');
+  assert.equal(classOf([0, 0, 0, 0, 0, 1, 1, 1]), 'paper_to_ink@5');
+  assert.equal(classOf([0, 0, 1, 1, 0, 0, 0, 0]), 'ink_run@2+2');
+  assert.equal(classOf([1, 1, 0, 0, 0, 1, 1, 1]), 'paper_gap@2+3');
+  assert.match(classOf([1, 0, 1, 0, 1, 0, 1, 0]), /^complex:/);
+});
+
+test('edges are read from the four sides of the cell', () => {
+  const e = edges(cell((x, y) => y >= 11)); // ink in the bottom five rows
+  assert.equal(classOf(e.right), 'paper_to_ink@11'); assert.equal(classOf(e.left), 'paper_to_ink@11');
+  assert.equal(classOf(e.top), 'paper'); assert.equal(classOf(e.bottom), 'ink');
+  assert.ok(isFlat(e.top) && isFlat(e.bottom) && !isFlat(e.left));
+  assert.ok(compatible(e.left, e.right) && !compatible(e.left, edges(cell(() => false)).left));
+});
+
+test('a diagonal contour continues smoothly across a seam; a flat one after a slope is a kink', () => {
+  const A = cell((x, y) => y >= x + 4), smooth = cell((x, y) => y >= x + 11), flat = cell((x, y) => y >= 11);
+  assert.equal(kinkAcross(A, smooth, 'h'), false);
+  assert.equal(kinkAcross(A, flat, 'h'), true);
+  assert.equal(kinkAcross(cell(() => true), flat, 'h'), null); // nothing to measure
+});
+
+test('parts: names, joiners, partners, holes, kinks and mirrors', () => {
+  assert.equal(parsePartName('portrait.eye.round_thin.L', S).kind, 'eye.L');
+  assert.ok(parsePartName('portrait.eye.round_thin', S).error); assert.ok(parsePartName('portrait.wing.x.L', S).error); assert.ok(parsePartName('eye.x.L', S).error);
+  const L = cell((x, y) => y >= x + 4), R = cell((x, y) => y >= x + 11);   // R joins L and continues its slope
+  let a = analyse([part('portrait.eye.a.L', L), part('portrait.eye.a.R', R)], S);
+  assert.deepEqual(a.errors, []);
+  assert.equal(a.matrix.length, 1);
+  // L's right edge (rows 11-15 ink) meets R's left edge (the same): a partner. R's right edge is flat paper. L's left edge is not checked (no neighbour on that side).
+  assert.equal(a.holes.filter(h => h.startsWith('portrait.eye.a.L')).length, 0);
+  assert.equal(a.matrix[0].compatible, 1);
+  // a part whose contour edge has no match is a hole
+  a = analyse([part('portrait.eye.b.L', L), part('portrait.eye.b.R', cell((x, y) => y >= x + 2))], S);
+  assert.ok(a.holes.length >= 1 && a.holes.every(h => /no partner/.test(h)));
+  // matching edges but a bend: every join of the part bends
+  a = analyse([part('portrait.eye.c.L', L), part('portrait.eye.c.R', cell((x, y) => y >= 11))], S);
+  assert.equal(a.kinkedPairs, 1); assert.ok(a.kinkedOnly.includes('portrait.eye.c.L'));
+  // ink on the edge of a part that is not a joiner
+  assert.deepEqual(analyse([part('portrait.eye.d.L', L, false)], S).borderNoJoiner, ['portrait.eye.d.L']);
+  // mirrors: R reversed from L passes; any other R fails
+  assert.deepEqual(analyse([part('portrait.eye.e.L', L), part('portrait.eye.e.R', mirror(L))], S).mirrorErrors, []);
+  assert.equal(analyse([part('portrait.eye.f.L', L), part('portrait.eye.f.R', R)], S).mirrorErrors.length, 1);
+  assert.equal(analyse([part('portrait.eye.g.L', L)], S).mirrorErrors.length, 1);
+});
+
+test('the real grid has the expected neighbours and the sidecar lists every part', () => {
+  const real = slots(), adj = adjacencies(real);
+  assert.ok(adj.some(p => p.a === 'bridge.L' && p.b === 'bridge.R' && p.dir === 'h') && adj.some(p => p.a === 'nose.R' && p.b === 'mouth.L') === false);
+  assert.ok(adj.some(p => p.a === 'nose.L' && p.b === 'mouth.L' && p.dir === 'v') && adj.some(p => p.a === 'hair' && p.b === 'side.L' && p.dir === 'v'));
+  const sc = sidecar([part('portrait.eye.a.L', cell((x, y) => y >= x + 4))], real);
+  assert.equal(sc.parts.length, 1); assert.equal(sc.parts[0].kind, 'eye.L'); assert.equal(sc.parts[0].edges.right, 'paper_to_ink@11'); assert.equal(sc.grid.length, 4);
+});
