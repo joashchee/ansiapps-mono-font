@@ -3,7 +3,7 @@ import { loadSourceGlyphs, makeGlyph, emptyRows, unicodeNames } from './pixels.m
 import { blockGlyphs, brailleGlyphs, boxGlyphs, shapeGlyphs, powerlineGlyphs, legacyGlyphs, octantGlyphs } from './geom.mjs';
 import { composeAccents, tickLetters, spacingMarks, DIALYTIKA_TONOS, rowStr } from './compose.mjs';
 import { uiGlyphs } from './ui.mjs';
-import { eyeParts, tileParts, nosemouthParts, chinParts, jawParts, cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts } from './portraitparts.mjs';
+import { eyeParts, tileParts, allNosemouthParts, chinParts, jawParts, cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts } from './portraitparts.mjs';
 
 // Letters that look the same in Latin, Cyrillic and Greek: [copy, source]. Both ends are
 // allowed to share a bitmap (tools/check.mjs reads HOMOGLYPH_CPS).
@@ -42,7 +42,7 @@ export function buildGlyphSet() {
   for (const g of uiGlyphs()) add(g);
   for (const g of eyeParts()) add(g);
   for (const g of tileParts()) add(g);
-  for (const g of nosemouthParts()) add(g);
+  for (const g of allNosemouthParts()) add(g);
   for (const g of chinParts()) add(g);
   for (const g of jawParts()) add(g);
   const aliases = [];

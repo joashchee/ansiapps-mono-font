@@ -315,6 +315,19 @@
     "hairVsSkin": {
       "minDeltaE": 20,
       "note": "The hair colour must differ from the skin tone of the same portrait by at least this CIE Lab delta E (1976). Hair too close to the skin stops reading as hair and the head reads as very fat, strange, or a monster (maintainer, 2026-11-25). tools/lib/portraitcolour.mjs measures it and can move a hair colour toward black or white until it passes. Measured: black, brown, red, blue, green and grey pass on most skin tones; white on very pale skin (17, 13), brown on the darkest (8) and tan on tan (1-18) fail."
+    },
+    "makeup": {
+      "note": "Colour suggestions for the maker, not checks. Lip colour: a red or a rose (a filled lip reads as a lip in colour, a line does not). Blush: a soft pink for the cheek marks. The nose-and-mouth cell has one ink, so a red lip also colours that cell's nose line: a muted rose or red-brown keeps both readable. Eyes: the dark line colour; a doe eye's highlight is the skin showing through; a cat eye's wing is the eyeliner.",
+      "lip": [
+        "#C23B4B",
+        "#D06A7A",
+        "#9A3050",
+        "#B05A58"
+      ],
+      "blush": [
+        "#E88A8A",
+        "#E8A0A0"
+      ]
     }
   }
 }

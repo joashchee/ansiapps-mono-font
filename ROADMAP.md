@@ -121,7 +121,8 @@ has the principles each item serves.
 - [x] Hair tops looked at by the maintainer (2026-11-25): "looks ok"; hair may be wider than the brow (overhang limit raised to 12). 8 styles, 54 named parts, about 46 new glyphs.
 - [x] Hair beside the face approved (2026-11-25, "generally much better with more hair styling"); ears dropped except the elf's pointed ear, the sides given to hair styles instead.
 - [x] Seven hanging-hair forms and the hair colour rule approved by the maintainer (2026-11-25): bob, long, wave, straight, curly, puff, flip; hair must differ from the skin by a Lab delta E of 20.
-- [ ] [M] More feminine and varied options: fuller and bow-shaped lips, more lash and brow forms, a ponytail or hair tied up at the side, earrings (a third colour: accessories parts); a fringe wants the low-eyes layout.
+- [x] Lips and makeup approved by the maintainer (2026-11-25): five fuller lips, four larger eyes, red and rose lip colours ("the colour on the lips definitely helps a lot"). The lip colour also colouring the nose line is handled by option 1: keep the cell as it is and recommend muted inks.
+- [ ] [M] Still to make less masculine and more varied: more lash and brow forms, a ponytail or hair tied up at the side, earrings (a third colour: accessories parts); a fringe wants the low-eyes layout.
 - [ ] [M] More headgear and the low-eyes layout's rows 0 and 1 (tall hats, helms, an afro, hair that reaches row 1), after the hair tops are approved.
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and

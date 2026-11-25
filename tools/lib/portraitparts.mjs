@@ -65,7 +65,7 @@ export function tileParts() {
 // A short nose on top and a mouth below it in one 16 x 16 tile, so row 3 is free for the chin, neck and collar. Made from the approved
 // nose and mouth tiles: the nose is cut to at most 8 rows (the first rows, which meet the bridge, and the last 3, the wings), the mouth is
 // placed with its lowest ink on row 14, with at least one blank row between them. The set is 4 noses x 7 mouths (the maintainer's choice).
-export const NOSEMOUTH = { noses: ['small', 'wide', 'pointed', 'upturned'], mouths: ['neutral', 'smile', 'grin', 'frown', 'open', 'smirk', 'tusks'] };
+export const NOSEMOUTH = { noses: ['small', 'wide', 'pointed', 'upturned'], mouths: ['neutral', 'smile', 'grin', 'frown', 'open', 'smirk', 'tusks'], lips: ['full', 'bow', 'cupid', 'smilefull', 'heart'] };   // the lips are the fuller, filled mouths, in a block of their own so no approved code point moves
 const full = t => { const r = Array(16).fill('.'.repeat(16)); t.rows.forEach((s, i) => { r[t.top + i] = s; }); return r; };
 const inkSpan = rows => { let a = -1, b = -1; rows.forEach((s, i) => { if (s.includes('#')) { if (a < 0) a = i; b = i; } }); return [a, b]; };
 export function composeNoseMouth(nose, mouth) {
@@ -77,15 +77,17 @@ export function composeNoseMouth(nose, mouth) {
   put(keep, na); put(mouthRows, mTop);
   return { family: 'nosemouth', id: `${nose.id}_${mouth.id}`, top: 0, rows };
 }
-export function nosemouthParts(base = 0xF0E40) {
+export function nosemouthParts(base = 0xF0E40, mouthIds = NOSEMOUTH.mouths) {
   const read = f => parseTiles(fs.readFileSync(path.join(ROOT, 'src', 'portrait', f), 'utf8'), 'src/portrait/' + f);
   const noses = read('nose.tiles').filter(t => t.family === 'nose'), mouths = read('mouth.tiles').filter(t => t.family === 'mouth');
-  const list = []; for (const n of NOSEMOUTH.noses) for (const m of NOSEMOUTH.mouths) list.push(composeNoseMouth(noses.find(t => t.id === n), mouths.find(t => t.id === m)));
+  const list = []; for (const n of NOSEMOUTH.noses) for (const m of mouthIds) list.push(composeNoseMouth(noses.find(t => t.id === n), mouths.find(t => t.id === m)));
   const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01)), out = [], hs = list.map(t => ({ ...t, ...halves(t) }));
   hs.forEach((t, i) => out.push(makeGlyph(base + i, t.L, { name: `portrait.nosemouth.${t.id}.L`, source: 'portrait:nosemouth', joiner: border(t.L) })));
   hs.forEach((t, i) => out.push(makeGlyph(base + hs.length + i, t.R, { name: `portrait.nosemouth.${t.id}.R`, source: 'portrait:nosemouth', joiner: border(t.R) })));
   return out;
 }
+/** Every nose-and-mouth product: the 4 x 7 set at U+F0E40, then the 4 x 5 lips at U+F1100. */
+export const allNosemouthParts = () => [...nosemouthParts(0xF0E40, NOSEMOUTH.mouths), ...nosemouthParts(0xF1100, NOSEMOUTH.lips)];
 
 // ---- the chin family (the high-mouth layout, row 3): the chin lines in src/portrait/chin.tiles, each split into a left and a right part -------
 export function chinParts(base = 0xF0E80) {

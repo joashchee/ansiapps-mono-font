@@ -305,6 +305,19 @@
   "hairVsSkin": {
    "minDeltaE": 20,
    "note": "The hair colour must differ from the skin tone of the same portrait by at least this CIE Lab delta E (1976). Hair too close to the skin stops reading as hair and the head reads as very fat, strange, or a monster (maintainer, 2026-11-25). tools/lib/portraitcolour.mjs measures it and can move a hair colour toward black or white until it passes. Measured: black, brown, red, blue, green and grey pass on most skin tones; white on very pale skin (17, 13), brown on the darkest (8) and tan on tan (1-18) fail."
+  },
+  "makeup": {
+   "note": "Colour suggestions for the maker, not checks. Lip colour: a red or a rose (a filled lip reads as a lip in colour, a line does not). Blush: a soft pink for the cheek marks. The nose-and-mouth cell has one ink, so a red lip also colours that cell's nose line: a muted rose or red-brown keeps both readable. Eyes: the dark line colour; a doe eye's highlight is the skin showing through; a cat eye's wing is the eyeliner.",
+   "lip": [
+    "#C23B4B",
+    "#D06A7A",
+    "#9A3050",
+    "#B05A58"
+   ],
+   "blush": [
+    "#E88A8A",
+    "#E8A0A0"
+   ]
   }
  },
  "kink": {
@@ -1457,10 +1470,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.round_thin.R",
+   "name": "portrait.eye.doe_thin.L",
    "codePoint": 986152,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1470,10 +1483,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.round_thick.R",
+   "name": "portrait.eye.doe_thick.L",
    "codePoint": 986153,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1483,10 +1496,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.round_arched.R",
+   "name": "portrait.eye.doe_arched.L",
    "codePoint": 986154,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1496,10 +1509,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.round_flat.R",
+   "name": "portrait.eye.doe_flat.L",
    "codePoint": 986155,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1509,10 +1522,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.round_angled.R",
+   "name": "portrait.eye.doe_angled.L",
    "codePoint": 986156,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1522,10 +1535,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.almond_thin.R",
+   "name": "portrait.eye.doelash_thin.L",
    "codePoint": 986157,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1535,10 +1548,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.almond_thick.R",
+   "name": "portrait.eye.doelash_thick.L",
    "codePoint": 986158,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1548,10 +1561,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.almond_arched.R",
+   "name": "portrait.eye.doelash_arched.L",
    "codePoint": 986159,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1561,10 +1574,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.almond_flat.R",
+   "name": "portrait.eye.doelash_flat.L",
    "codePoint": 986160,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1574,10 +1587,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.almond_angled.R",
+   "name": "portrait.eye.doelash_angled.L",
    "codePoint": 986161,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1587,10 +1600,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.narrow_thin.R",
+   "name": "portrait.eye.cat_thin.L",
    "codePoint": 986162,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1600,10 +1613,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.narrow_thick.R",
+   "name": "portrait.eye.cat_thick.L",
    "codePoint": 986163,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1613,10 +1626,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.narrow_arched.R",
+   "name": "portrait.eye.cat_arched.L",
    "codePoint": 986164,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1626,10 +1639,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.narrow_flat.R",
+   "name": "portrait.eye.cat_flat.L",
    "codePoint": 986165,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1639,10 +1652,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.narrow_angled.R",
+   "name": "portrait.eye.cat_angled.L",
    "codePoint": 986166,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1652,10 +1665,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.big_thin.R",
+   "name": "portrait.eye.sparkle_thin.L",
    "codePoint": 986167,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1665,10 +1678,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.big_thick.R",
+   "name": "portrait.eye.sparkle_thick.L",
    "codePoint": 986168,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1678,10 +1691,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.big_arched.R",
+   "name": "portrait.eye.sparkle_arched.L",
    "codePoint": 986169,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1691,10 +1704,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.big_flat.R",
+   "name": "portrait.eye.sparkle_flat.L",
    "codePoint": 986170,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1704,10 +1717,10 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.big_angled.R",
+   "name": "portrait.eye.sparkle_angled.L",
    "codePoint": 986171,
    "family": "eye",
-   "kind": "eye.R",
+   "kind": "eye.L",
    "edges": {
     "top": "paper",
     "right": "paper",
@@ -1717,7 +1730,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.sleepy_thin.R",
+   "name": "portrait.eye.round_thin.R",
    "codePoint": 986172,
    "family": "eye",
    "kind": "eye.R",
@@ -1730,7 +1743,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.sleepy_thick.R",
+   "name": "portrait.eye.round_thick.R",
    "codePoint": 986173,
    "family": "eye",
    "kind": "eye.R",
@@ -1743,7 +1756,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.sleepy_arched.R",
+   "name": "portrait.eye.round_arched.R",
    "codePoint": 986174,
    "family": "eye",
    "kind": "eye.R",
@@ -1756,7 +1769,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.sleepy_flat.R",
+   "name": "portrait.eye.round_flat.R",
    "codePoint": 986175,
    "family": "eye",
    "kind": "eye.R",
@@ -1769,7 +1782,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.sleepy_angled.R",
+   "name": "portrait.eye.round_angled.R",
    "codePoint": 986176,
    "family": "eye",
    "kind": "eye.R",
@@ -1782,7 +1795,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.closed_thin.R",
+   "name": "portrait.eye.almond_thin.R",
    "codePoint": 986177,
    "family": "eye",
    "kind": "eye.R",
@@ -1795,7 +1808,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.closed_thick.R",
+   "name": "portrait.eye.almond_thick.R",
    "codePoint": 986178,
    "family": "eye",
    "kind": "eye.R",
@@ -1808,7 +1821,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.closed_arched.R",
+   "name": "portrait.eye.almond_arched.R",
    "codePoint": 986179,
    "family": "eye",
    "kind": "eye.R",
@@ -1821,7 +1834,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.closed_flat.R",
+   "name": "portrait.eye.almond_flat.R",
    "codePoint": 986180,
    "family": "eye",
    "kind": "eye.R",
@@ -1834,7 +1847,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.closed_angled.R",
+   "name": "portrait.eye.almond_angled.R",
    "codePoint": 986181,
    "family": "eye",
    "kind": "eye.R",
@@ -1847,7 +1860,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.flick_thin.R",
+   "name": "portrait.eye.narrow_thin.R",
    "codePoint": 986182,
    "family": "eye",
    "kind": "eye.R",
@@ -1860,7 +1873,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.flick_thick.R",
+   "name": "portrait.eye.narrow_thick.R",
    "codePoint": 986183,
    "family": "eye",
    "kind": "eye.R",
@@ -1873,7 +1886,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.flick_arched.R",
+   "name": "portrait.eye.narrow_arched.R",
    "codePoint": 986184,
    "family": "eye",
    "kind": "eye.R",
@@ -1886,7 +1899,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.flick_flat.R",
+   "name": "portrait.eye.narrow_flat.R",
    "codePoint": 986185,
    "family": "eye",
    "kind": "eye.R",
@@ -1899,7 +1912,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.flick_angled.R",
+   "name": "portrait.eye.narrow_angled.R",
    "codePoint": 986186,
    "family": "eye",
    "kind": "eye.R",
@@ -1912,7 +1925,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.lashed_thin.R",
+   "name": "portrait.eye.big_thin.R",
    "codePoint": 986187,
    "family": "eye",
    "kind": "eye.R",
@@ -1925,7 +1938,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.lashed_thick.R",
+   "name": "portrait.eye.big_thick.R",
    "codePoint": 986188,
    "family": "eye",
    "kind": "eye.R",
@@ -1938,7 +1951,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.lashed_arched.R",
+   "name": "portrait.eye.big_arched.R",
    "codePoint": 986189,
    "family": "eye",
    "kind": "eye.R",
@@ -1951,7 +1964,7 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.lashed_flat.R",
+   "name": "portrait.eye.big_flat.R",
    "codePoint": 986190,
    "family": "eye",
    "kind": "eye.R",
@@ -1964,8 +1977,528 @@
    "joiner": false
   },
   {
-   "name": "portrait.eye.lashed_angled.R",
+   "name": "portrait.eye.big_angled.R",
    "codePoint": 986191,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sleepy_thin.R",
+   "codePoint": 986192,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sleepy_thick.R",
+   "codePoint": 986193,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sleepy_arched.R",
+   "codePoint": 986194,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sleepy_flat.R",
+   "codePoint": 986195,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sleepy_angled.R",
+   "codePoint": 986196,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.closed_thin.R",
+   "codePoint": 986197,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.closed_thick.R",
+   "codePoint": 986198,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.closed_arched.R",
+   "codePoint": 986199,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.closed_flat.R",
+   "codePoint": 986200,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.closed_angled.R",
+   "codePoint": 986201,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.flick_thin.R",
+   "codePoint": 986202,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.flick_thick.R",
+   "codePoint": 986203,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.flick_arched.R",
+   "codePoint": 986204,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.flick_flat.R",
+   "codePoint": 986205,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.flick_angled.R",
+   "codePoint": 986206,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.lashed_thin.R",
+   "codePoint": 986207,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.lashed_thick.R",
+   "codePoint": 986208,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.lashed_arched.R",
+   "codePoint": 986209,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.lashed_flat.R",
+   "codePoint": 986210,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.lashed_angled.R",
+   "codePoint": 986211,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doe_thin.R",
+   "codePoint": 986212,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doe_thick.R",
+   "codePoint": 986213,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doe_arched.R",
+   "codePoint": 986214,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doe_flat.R",
+   "codePoint": 986215,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doe_angled.R",
+   "codePoint": 986216,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doelash_thin.R",
+   "codePoint": 986217,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doelash_thick.R",
+   "codePoint": 986218,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doelash_arched.R",
+   "codePoint": 986219,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doelash_flat.R",
+   "codePoint": 986220,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.doelash_angled.R",
+   "codePoint": 986221,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.cat_thin.R",
+   "codePoint": 986222,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.cat_thick.R",
+   "codePoint": 986223,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.cat_arched.R",
+   "codePoint": 986224,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.cat_flat.R",
+   "codePoint": 986225,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.cat_angled.R",
+   "codePoint": 986226,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sparkle_thin.R",
+   "codePoint": 986227,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sparkle_thick.R",
+   "codePoint": 986228,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sparkle_arched.R",
+   "codePoint": 986229,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sparkle_flat.R",
+   "codePoint": 986230,
+   "family": "eye",
+   "kind": "eye.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": false
+  },
+  {
+   "name": "portrait.eye.sparkle_angled.R",
+   "codePoint": 986231,
    "family": "eye",
    "kind": "eye.R",
    "edges": {
@@ -3030,8 +3563,73 @@
    "joiner": true
   },
   {
-   "name": "portrait.mouth.neutral.R",
+   "name": "portrait.mouth.full.L",
    "codePoint": 986638,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0000101110000000",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.bow.L",
+   "codePoint": 986639,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@4+3",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.cupid.L",
+   "codePoint": 986640,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@4+3",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.smilefull.L",
+   "codePoint": 986641,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@4+3",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.heart.L",
+   "codePoint": 986642,
+   "family": "mouth",
+   "kind": "mouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "ink_run@4+5",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.neutral.R",
+   "codePoint": 986643,
    "family": "mouth",
    "kind": "mouth.R",
    "edges": {
@@ -3044,71 +3642,6 @@
   },
   {
    "name": "portrait.mouth.smile.R",
-   "codePoint": 986639,
-   "family": "mouth",
-   "kind": "mouth.R",
-   "edges": {
-    "top": "paper",
-    "right": "paper",
-    "bottom": "paper",
-    "left": "ink_run@4+1"
-   },
-   "joiner": true
-  },
-  {
-   "name": "portrait.mouth.grin.R",
-   "codePoint": 986640,
-   "family": "mouth",
-   "kind": "mouth.R",
-   "edges": {
-    "top": "paper",
-    "right": "paper",
-    "bottom": "paper",
-    "left": "complex:0001010000000000"
-   },
-   "joiner": true
-  },
-  {
-   "name": "portrait.mouth.frown.R",
-   "codePoint": 986641,
-   "family": "mouth",
-   "kind": "mouth.R",
-   "edges": {
-    "top": "paper",
-    "right": "paper",
-    "bottom": "paper",
-    "left": "ink_run@3+1"
-   },
-   "joiner": true
-  },
-  {
-   "name": "portrait.mouth.open.R",
-   "codePoint": 986642,
-   "family": "mouth",
-   "kind": "mouth.R",
-   "edges": {
-    "top": "paper",
-    "right": "paper",
-    "bottom": "paper",
-    "left": "ink_run@2+6"
-   },
-   "joiner": true
-  },
-  {
-   "name": "portrait.mouth.smirk.R",
-   "codePoint": 986643,
-   "family": "mouth",
-   "kind": "mouth.R",
-   "edges": {
-    "top": "paper",
-    "right": "paper",
-    "bottom": "paper",
-    "left": "ink_run@4+1"
-   },
-   "joiner": true
-  },
-  {
-   "name": "portrait.mouth.small.R",
    "codePoint": 986644,
    "family": "mouth",
    "kind": "mouth.R",
@@ -3121,8 +3654,73 @@
    "joiner": true
   },
   {
-   "name": "portrait.mouth.teeth.R",
+   "name": "portrait.mouth.grin.R",
    "codePoint": 986645,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0001010000000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.frown.R",
+   "codePoint": 986646,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@3+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.open.R",
+   "codePoint": 986647,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@2+6"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.smirk.R",
+   "codePoint": 986648,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.small.R",
+   "codePoint": 986649,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+1"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.teeth.R",
+   "codePoint": 986650,
    "family": "mouth",
    "kind": "mouth.R",
    "edges": {
@@ -3135,7 +3733,7 @@
   },
   {
    "name": "portrait.mouth.tongue.R",
-   "codePoint": 986646,
+   "codePoint": 986651,
    "family": "mouth",
    "kind": "mouth.R",
    "edges": {
@@ -3148,7 +3746,7 @@
   },
   {
    "name": "portrait.mouth.pout.R",
-   "codePoint": 986647,
+   "codePoint": 986652,
    "family": "mouth",
    "kind": "mouth.R",
    "edges": {
@@ -3161,7 +3759,7 @@
   },
   {
    "name": "portrait.mouth.bite.R",
-   "codePoint": 986648,
+   "codePoint": 986653,
    "family": "mouth",
    "kind": "mouth.R",
    "edges": {
@@ -3174,7 +3772,7 @@
   },
   {
    "name": "portrait.mouth.fangs.R",
-   "codePoint": 986649,
+   "codePoint": 986654,
    "family": "mouth",
    "kind": "mouth.R",
    "edges": {
@@ -3187,7 +3785,7 @@
   },
   {
    "name": "portrait.mouth.tusks.R",
-   "codePoint": 986650,
+   "codePoint": 986655,
    "family": "mouth",
    "kind": "mouth.R",
    "edges": {
@@ -3200,7 +3798,7 @@
   },
   {
    "name": "portrait.mouth.surprised.R",
-   "codePoint": 986651,
+   "codePoint": 986656,
    "family": "mouth",
    "kind": "mouth.R",
    "edges": {
@@ -3208,6 +3806,71 @@
     "right": "paper",
     "bottom": "paper",
     "left": "complex:0100000100000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.full.R",
+   "codePoint": 986657,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0000101110000000"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.bow.R",
+   "codePoint": 986658,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+3"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.cupid.R",
+   "codePoint": 986659,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+3"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.smilefull.R",
+   "codePoint": 986660,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+3"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.mouth.heart.R",
+   "codePoint": 986661,
+   "family": "mouth",
+   "kind": "mouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "ink_run@4+5"
    },
    "joiner": true
   },
@@ -5188,6 +5851,526 @@
    "joiner": true
   },
   {
+   "name": "portrait.nosemouth.small_full.L",
+   "codePoint": 987392,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111110000101110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_bow.L",
+   "codePoint": 987393,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111110000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_cupid.L",
+   "codePoint": 987394,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111110000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_smilefull.L",
+   "codePoint": 987395,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111110000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_heart.L",
+   "codePoint": 987396,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111110000111110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_full.L",
+   "codePoint": 987397,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "ink_run@6+1",
+    "right": "complex:0000001000101110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_bow.L",
+   "codePoint": 987398,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "ink_run@6+1",
+    "right": "complex:0000001000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_cupid.L",
+   "codePoint": 987399,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "ink_run@6+1",
+    "right": "complex:0000001000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_smilefull.L",
+   "codePoint": 987400,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "ink_run@6+1",
+    "right": "complex:0000001000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_heart.L",
+   "codePoint": 987401,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "ink_run@6+1",
+    "right": "complex:0000001000111110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_full.L",
+   "codePoint": 987402,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111100100101110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_bow.L",
+   "codePoint": 987403,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111100100001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_cupid.L",
+   "codePoint": 987404,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111100100001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_smilefull.L",
+   "codePoint": 987405,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111100100001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_heart.L",
+   "codePoint": 987406,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper_to_ink@7",
+    "right": "complex:1111100100111110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_full.L",
+   "codePoint": 987407,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0011111000101110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_bow.L",
+   "codePoint": 987408,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0011111000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_cupid.L",
+   "codePoint": 987409,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0011111000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_smilefull.L",
+   "codePoint": 987410,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0011111000001110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_heart.L",
+   "codePoint": 987411,
+   "family": "nosemouth",
+   "kind": "nosemouth.L",
+   "edges": {
+    "top": "paper",
+    "right": "complex:0011111000111110",
+    "bottom": "paper",
+    "left": "paper"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_full.R",
+   "codePoint": 987412,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111110000101110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_bow.R",
+   "codePoint": 987413,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111110000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_cupid.R",
+   "codePoint": 987414,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111110000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_smilefull.R",
+   "codePoint": 987415,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111110000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.small_heart.R",
+   "codePoint": 987416,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111110000111110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_full.R",
+   "codePoint": 987417,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_run@1+1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0000001000101110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_bow.R",
+   "codePoint": 987418,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_run@1+1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0000001000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_cupid.R",
+   "codePoint": 987419,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_run@1+1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0000001000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_smilefull.R",
+   "codePoint": 987420,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_run@1+1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0000001000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.wide_heart.R",
+   "codePoint": 987421,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_run@1+1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0000001000111110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_full.R",
+   "codePoint": 987422,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111100100101110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_bow.R",
+   "codePoint": 987423,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111100100001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_cupid.R",
+   "codePoint": 987424,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111100100001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_smilefull.R",
+   "codePoint": 987425,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111100100001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.pointed_heart.R",
+   "codePoint": 987426,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "ink_to_paper@1",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:1111100100111110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_full.R",
+   "codePoint": 987427,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0011111000101110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_bow.R",
+   "codePoint": 987428,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0011111000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_cupid.R",
+   "codePoint": 987429,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0011111000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_smilefull.R",
+   "codePoint": 987430,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0011111000001110"
+   },
+   "joiner": true
+  },
+  {
+   "name": "portrait.nosemouth.upturned_heart.R",
+   "codePoint": 987431,
+   "family": "nosemouth",
+   "kind": "nosemouth.R",
+   "edges": {
+    "top": "paper",
+    "right": "paper",
+    "bottom": "paper",
+    "left": "complex:0011111000111110"
+   },
+   "joiner": true
+  },
+  {
    "name": "portrait.cheek.w4_a.L",
    "codePoint": 9616,
    "alias": true,
@@ -5632,9 +6815,9 @@
    "b": "eye.L",
    "dir": "v",
    "partsA": 8,
-   "partsB": 40,
+   "partsB": 60,
    "compatible": 0,
-   "of": 320,
+   "of": 480,
    "compared": false
   },
   {
@@ -5692,9 +6875,9 @@
    "b": "eye.R",
    "dir": "v",
    "partsA": 8,
-   "partsB": 40,
+   "partsB": 60,
    "compatible": 0,
-   "of": 320,
+   "of": 480,
    "compared": false
   },
   {
@@ -5802,9 +6985,9 @@
    "b": "eye.L",
    "dir": "h",
    "partsA": 18,
-   "partsB": 40,
+   "partsB": 60,
    "compatible": 0,
-   "of": 720,
+   "of": 1080,
    "compared": false
   },
   {
@@ -5821,20 +7004,20 @@
    "a": "eye.L",
    "b": "bridge.L",
    "dir": "h",
-   "partsA": 40,
+   "partsA": 60,
    "partsB": 5,
-   "compatible": 200,
-   "of": 200,
+   "compatible": 300,
+   "of": 300,
    "compared": true
   },
   {
    "a": "eye.L",
    "b": "cheek.L.b",
    "dir": "v",
-   "partsA": 40,
+   "partsA": 60,
    "partsB": 7,
-   "compatible": 280,
-   "of": 280,
+   "compatible": 420,
+   "of": 420,
    "compared": true
   },
   {
@@ -5852,9 +7035,9 @@
    "b": "nosemouth.L",
    "dir": "v",
    "partsA": 5,
-   "partsB": 28,
-   "compatible": 56,
-   "of": 140,
+   "partsB": 48,
+   "compatible": 96,
+   "of": 240,
    "compared": true
   },
   {
@@ -5862,9 +7045,9 @@
    "b": "eye.R",
    "dir": "h",
    "partsA": 5,
-   "partsB": 40,
-   "compatible": 200,
-   "of": 200,
+   "partsB": 60,
+   "compatible": 300,
+   "of": 300,
    "compared": true
   },
   {
@@ -5872,29 +7055,29 @@
    "b": "nosemouth.R",
    "dir": "v",
    "partsA": 5,
-   "partsB": 28,
-   "compatible": 56,
-   "of": 140,
+   "partsB": 48,
+   "compatible": 96,
+   "of": 240,
    "compared": true
   },
   {
    "a": "eye.R",
    "b": "cheek.R.a",
    "dir": "h",
-   "partsA": 40,
+   "partsA": 60,
    "partsB": 18,
    "compatible": 0,
-   "of": 720,
+   "of": 1080,
    "compared": false
   },
   {
    "a": "eye.R",
    "b": "cheek.R.b",
    "dir": "v",
-   "partsA": 40,
+   "partsA": 60,
    "partsB": 7,
-   "compatible": 280,
-   "of": 280,
+   "compatible": 420,
+   "of": 420,
    "compared": true
   },
   {
@@ -6052,9 +7235,9 @@
    "b": "nosemouth.L",
    "dir": "h",
    "partsA": 7,
-   "partsB": 28,
-   "compatible": 196,
-   "of": 196,
+   "partsB": 48,
+   "compatible": 336,
+   "of": 336,
    "compared": true
   },
   {
@@ -6071,40 +7254,40 @@
    "a": "nosemouth.L",
    "b": "nosemouth.R",
    "dir": "h",
-   "partsA": 28,
-   "partsB": 28,
-   "compatible": 60,
-   "of": 784,
+   "partsA": 48,
+   "partsB": 48,
+   "compatible": 104,
+   "of": 2304,
    "compared": true
   },
   {
    "a": "nosemouth.L",
    "b": "chin.L",
    "dir": "v",
-   "partsA": 28,
+   "partsA": 48,
    "partsB": 7,
-   "compatible": 196,
-   "of": 196,
+   "compatible": 336,
+   "of": 336,
    "compared": true
   },
   {
    "a": "nosemouth.R",
    "b": "cheek.R.b",
    "dir": "h",
-   "partsA": 28,
+   "partsA": 48,
    "partsB": 7,
-   "compatible": 196,
-   "of": 196,
+   "compatible": 336,
+   "of": 336,
    "compared": true
   },
   {
    "a": "nosemouth.R",
    "b": "chin.R",
    "dir": "v",
-   "partsA": 28,
+   "partsA": 48,
    "partsB": 7,
-   "compatible": 196,
-   "of": 196,
+   "compatible": 336,
+   "of": 336,
    "compared": true
   },
   {
@@ -6332,9 +7515,9 @@
    "b": "mouth.L",
    "dir": "v",
    "partsA": 8,
-   "partsB": 14,
-   "compatible": 112,
-   "of": 112,
+   "partsB": 19,
+   "compatible": 152,
+   "of": 152,
    "compared": true
   },
   {
@@ -6352,9 +7535,9 @@
    "b": "mouth.R",
    "dir": "v",
    "partsA": 8,
-   "partsB": 14,
-   "compatible": 112,
-   "of": 112,
+   "partsB": 19,
+   "compatible": 152,
+   "of": 152,
    "compared": true
   },
   {
@@ -6362,29 +7545,29 @@
    "b": "mouth.L",
    "dir": "h",
    "partsA": 12,
-   "partsB": 14,
+   "partsB": 19,
    "compatible": 0,
-   "of": 168,
+   "of": 228,
    "compared": false
   },
   {
    "a": "mouth.L",
    "b": "mouth.R",
    "dir": "h",
-   "partsA": 14,
-   "partsB": 14,
-   "compatible": 34,
-   "of": 196,
+   "partsA": 19,
+   "partsB": 19,
+   "compatible": 45,
+   "of": 361,
    "compared": true
   },
   {
    "a": "mouth.R",
    "b": "jaw.R.b",
    "dir": "h",
-   "partsA": 14,
+   "partsA": 19,
    "partsB": 12,
    "compatible": 0,
-   "of": 168,
+   "of": 228,
    "compared": false
   }
  ]

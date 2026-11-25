@@ -75,3 +75,33 @@ layer brow angled top=2
 .##.....
 ...##...
 .....##.
+
+# Larger, softer eyes and makeup (2026-11-25, the maintainer: larger eyes, doe shaped, hints of makeup). Rows 6-11, a row more than the first eight:
+# `doe` a big round pupil with a skin-coloured highlight pixel; `doelash` the same under lashes; `cat` an almond eye with an eyeliner wing; `sparkle` a round eye with a highlight.
+layer eye doe top=6
+........
+.######.
+..####..
+..#.##..
+..####..
+..####..
+
+layer eye doelash top=6
+.#.##.#.
+.######.
+..####..
+..#.##..
+..####..
+..####..
+
+layer eye cat top=6
+.##.....
+..#####.
+...##...
+...##...
+
+layer eye sparkle top=6
+........
+.######.
+..####..
+..#.##..
