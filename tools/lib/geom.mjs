@@ -2,7 +2,9 @@
 // Block Elements, Braille, Box Drawing, and a few Geometric Shapes.
 // These are definitions of geometry (a half block is half the cell), so
 // there is no artwork to take from anywhere.
-import { W, H, makeGlyph, emptyRows, nameOf, unicodeNames } from './pixels.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { W, H, ROOT, makeGlyph, emptyRows, nameOf, unicodeNames } from './pixels.mjs';
 
 const set = (rows, r, c) => { if (r >= 0 && r < H && c >= 0 && c < W) rows[r] |= 0x80 >> c; };
 const rect = (rows, r0, r1, c0, c1) => { for (let r = r0; r <= r1; r++) for (let c = c0; c <= c1; c++) set(rows, r, c); };
@@ -242,6 +244,18 @@ export function powerlineGlyphs() {
 // A sextant is a 2 x 3 grid. The cell is 16 rows, which does not divide by 3, so the bands are
 // 5, 6 and 5 rows (rows 0-4, 5-10, 11-15), a choice recorded here and in docs/METRICS.md; sextant
 // "1" is upper left, "2" upper right, "3" middle left, "4" middle right, "5" lower left, "6" lower right.
+/** Octants U+1CD00-1CDE5 (Unicode 16): a 2 x 4 grid, cell k numbered left to right and top to bottom, bands of 4 rows. Names in data/octant-names.json. */
+export function octantGlyphs() {
+  const names = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'octant-names.json'), 'utf8')).names;
+  const out = [];
+  for (const [hex, name] of Object.entries(names)) {
+    const rows = emptyRows();
+    for (const d of name.slice('BLOCK OCTANT-'.length)) { const k = +d - 1, band = k >> 1, left = (k & 1) === 0; rect(rows, band * 4, band * 4 + 3, left ? 0 : 4, left ? 3 : 7); }
+    out.push(makeGlyph(parseInt(hex, 16), rows, { joiner: true, source: 'geom:octants', name }));
+  }
+  return out;
+}
+
 export function legacyGlyphs() {
   const out = [];
   const bands = [[0, 4], [5, 10], [11, 15]];

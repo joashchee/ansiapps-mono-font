@@ -21,8 +21,10 @@ has the principles each item serves.
   fonts, which Claude does not open.
 - [x] WGL4 list in `data/wgl4.json` and its coverage line in the report (2026-11-25). Written from
   memory: it totals 654 code points against the published 652, so two entries are wrong.
-- [ ] [S] Check `data/wgl4.json` against Microsoft's published WGL4 list and fix the two extra
-  entries. Waits on the maintainer (a web lookup; Claude's run had none).
+- [x] Checked `data/wgl4.json` against Microsoft's published tables (2026-11-25, through the fetch
+  tool): four Cyrillic letters with grave (U+0400, U+040D, U+0450, U+045D) were missing and U+FFFD
+  was extra; the list is now 655 entries. Microsoft states no total, and lists U+F001 and U+F002
+  only as a legacy footnote. WGL4 coverage 653 of 655 (missing `Ǻ ǻ`).
 - [ ] [S] Open `fonts/specimen.html` in Safari, Chrome and Firefox and look at the
   WOFF2 text blocks beside the canvas grid (the converter check says they should match).
 - [x] Font Browser skeleton, the Glyphs, Metrics, Formats and Tables pages, the report in
@@ -42,6 +44,12 @@ has the principles each item serves.
   32 of 32, Braille 256 of 256 and 13 Geometric Shapes; the confusables were drawn first.
   Letters were redrawn 6 wide for more space between them (2026-11-25; look at Text and Scales). Left: the missing Latin letters (side marks for
   tall letters), the rest of the geometric shapes the UI uses, and fixes from looking.
+- [ ] [XL] Registry coverage for adoption: R3i6nos Mono's `glyph-names.json` now has 884 names
+  (508 of them two-cell wait-state and icon glyphs, `theme/font/r3i6nos-mono/` in r3i6nos), and this
+  font has 74 registry names. Replacing R3i6nos Mono in the r3i6nos apps needs the names the apps
+  use, so the first step is a count of which names the apps actually call (a read of r3i6nos and
+  its apps), then drawing those, then the rest by priority. Names only, never shapes (rule one).
+  Needs the maintainer to say how much of the 884 to cover before the swap.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,
   the two-cell wait frames, thin frames and the rest of the `code.*` and `sys.*` names.
@@ -56,10 +64,11 @@ has the principles each item serves.
   `fi fl`. WGL4 is 652 of 654 (missing `Ǻ ǻ`, which need three stacked marks). Phase 2 batch 1 (2026-11-25, approved): 2,031 glyphs now; single-mark accents across Latin Extended-B, Latin Extended Additional and Cyrillic U+0400-04FF, tailed and barred Cyrillic letters, turned and mirrored IPA letters. Left: Cyrillic
   historic letters and the ones with two marks, Greek Extended, the rest of Latin Extended-B and IPA, Vietnamese with two marks (357 compositions are not made), the rest of currency, math and
   arrows (41 more drafted 2026-11-25: diagonal and double arrows, set and logic signs, rupee, ruble, won, Powerline U+E0A0-E0A2; approved 2026-11-25), file-tree glyphs, and a look at the new letters (Љ Њ ℓ ſ ľ ť ℅ № ‰ are the roughest).
-- [ ] [M] Symbols for Legacy Computing: sextants (60 of 60) and one-eighth bars (12) are
-  drafted (bands of 5, 6 and 5 rows). Left: octants (Unicode 16; blocked on adding its
-  character names to `data/`, the generator uses Python's Unicode 13), the rest of the
-  eighths, the remaining arrows and technical symbols.
+- [ ] [S] Symbols for Legacy Computing: sextants (60 of 60) and one-eighth bars (12) are approved;
+  **octants U+1CD00-1CDE5 (230 of 230) approved 2026-11-25** (names in
+  `data/octant-names.json`, read from the Unicode names list through a summarising fetch and checked
+  for order and for the 25 patterns Unicode encodes elsewhere; compare with the chart when to hand).
+  Left: the rest of the eighths, the remaining arrows and technical symbols.
 - [ ] [M] Game glyphs for R36S Rogue in Plane 15 (2026-11-25: **every glyph drawn**: the 325
   single-cell IDs are approved, and the tile block U+F0900-F09D7 is approved:
   24 square tiles as L and R fragments, 16 large tiles as eight fragments each, and 40

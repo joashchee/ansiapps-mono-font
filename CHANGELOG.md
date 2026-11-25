@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-11-25: roadmap refresh and next items. Sister repos read only (nothing run): BitArmy 43 open items, r3i6nos 125, Diskette 32 (none rated), Crunchy 8, KlamANSI 15; nothing in them changed this font's items except r3i6nos's R3i6nos Mono now having 884 registry names (new roadmap item). WGL4 list checked against Microsoft's tables (four Cyrillic grave letters added, U+FFFD removed, 655 entries). Octants U+1CD00-1CDE5 (230) drafted, pending approval, from names read from the Unicode names list; 2,261 glyphs, 0 FAIL, 8 tests pass.
+
 - 2026-11-25: Phase 2 batch 1 drafted (pending approval): the accent composer gained hook above, double grave, inverted breve, dot below, macron below and horn, and now covers Latin Extended-B, Latin Extended Additional and Cyrillic U+0400-04FF by decomposition; tailed and barred Cyrillic letters, turned and mirrored letters (ə ɐ ʌ ɔ Ɔ Ɛ Ə), Ѣ ѣ Ʒ ʒ ʃ ʔ ɪ ʊ drawn, and same-letter copies (Ү Һ Ѵ and others). The name list now includes IPA and Greek Extended. 2,031 glyphs, 0 FAIL, 8 tests pass; 357 compositions still not made (two or more marks, or a descender under a below mark).
 
 - 2026-11-25: Plane 15 tile block U+F0900-F09D7 drafted (`src/glyphs/game-tiles.glyphs`): 24 square tiles (L and R fragments), 16 large tiles (TL T1 T2 TR over BL B1 B2 BR, drawn as 16 x 16 sprites doubled) and 40 single-cell fallbacks reduced from the tile pictures; fragments are joiners. The collision check now treats a tile fragment equal to another piece as INFO (4 pairs), not a failure. 1761 glyphs, 0 FAIL, 8 tests pass; one provenance row pending. Every Plane 15 glyph the game lists now exists.

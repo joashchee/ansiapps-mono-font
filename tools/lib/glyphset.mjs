@@ -1,6 +1,6 @@
 // Assemble the whole glyph set: drawn source + generated geometry + accent composition.
 import { loadSourceGlyphs, makeGlyph, emptyRows, unicodeNames } from './pixels.mjs';
-import { blockGlyphs, brailleGlyphs, boxGlyphs, shapeGlyphs, powerlineGlyphs, legacyGlyphs } from './geom.mjs';
+import { blockGlyphs, brailleGlyphs, boxGlyphs, shapeGlyphs, powerlineGlyphs, legacyGlyphs, octantGlyphs } from './geom.mjs';
 import { composeAccents, tickLetters, spacingMarks, DIALYTIKA_TONOS, rowStr } from './compose.mjs';
 import { uiGlyphs } from './ui.mjs';
 
@@ -32,7 +32,7 @@ export function buildGlyphSet() {
   add(makeGlyph(0x20, emptyRows(), { source: 'build:space' }));
   add(makeGlyph(0xA0, emptyRows(), { source: 'build:nbsp' }));
   add(makeGlyph(0xAD, byCp.get(0x2D).rows, { source: 'build:shy' }));
-  for (const g of [...blockGlyphs(), ...brailleGlyphs(), ...boxGlyphs(), ...shapeGlyphs(), ...powerlineGlyphs(), ...legacyGlyphs()]) add(g);
+  for (const g of [...blockGlyphs(), ...brailleGlyphs(), ...boxGlyphs(), ...shapeGlyphs(), ...powerlineGlyphs(), ...legacyGlyphs(), ...octantGlyphs()]) add(g);
   // vulgar fractions: small digits (3 x 5) either side of a slash, built from the digit shapes below
   const SD = { 5: ['###', '#..', '##.', '..#', '##.'], 7: ['###', '..#', '.#.', '.#.', '.#.'], 8: ['.#.', '#.#', '.#.', '#.#', '.#.'], 1: ['.#.', '##.', '.#.', '.#.', '###'], 2: ['##.', '..#', '.#.', '#..', '###'], 3: ['##.', '..#', '.#.', '..#', '##.'], 4: ['#.#', '#.#', '###', '..#', '..#'] };
   const frac = (cp, a, b) => { const r = emptyRows(); const put = (d, r0, c0) => SD[d].forEach((s, i) => { for (let c = 0; c < 3; c++) if (s[c] === '#') r[r0 + i] |= 0x80 >> (c0 + c); });

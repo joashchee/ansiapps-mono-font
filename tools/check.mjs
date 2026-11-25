@@ -121,7 +121,7 @@ export function runChecks() {
   const cp437 = { ...loadJSON('data/cp437.json'), ...Object.fromEntries(Object.entries(loadJSON('data/cp437-pictures.json')).filter(([k]) => k[0] !== '_')) }; const m437 = Object.entries(cp437).filter(([b, h]) => b !== '00' && !have.has(parseInt(h, 16))).map(x => x[1]);
   line(m437.length ? 'FAIL' : 'PASS', `CP437 by code point (bytes 01-1F and 7F as their pictures; 00 is blank): ${255 - m437.length}/255${m437.length ? ' missing ' + m437.join(' ') : ''}`);
   { const wr = loadJSON('data/wgl4.json').ranges; const want = []; for (const [a, b] of wr) for (let cp = parseInt(a, 16); cp <= parseInt(b, 16); cp++) want.push(cp); const miss = want.filter(cp => !have.has(cp));
-    line('INFO', `WGL4 by code point (list unverified, ${want.length} entries; see data/wgl4.json): ${want.length - miss.length}/${want.length}${miss.length && miss.length <= 40 ? ' missing ' + miss.map(c => c.toString(16).toUpperCase()).join(' ') : ''}`); }
+    line('INFO', `WGL4 by code point (Microsoft's tables, ${want.length} entries; see data/wgl4.json): ${want.length - miss.length}/${want.length}${miss.length && miss.length <= 40 ? ' missing ' + miss.map(c => c.toString(16).toUpperCase()).join(' ') : ''}`); }
   line('INFO', 'Arabic and Indic scripts are out of scope for a grid font (they need shaping)');
   if (missing.length) line('INFO', `Latin compositions not made (${missing.length}): ${missing.map(([cp, why]) => `${hexcp(cp)} ${why}`).join('; ')}`);
 
@@ -173,7 +173,7 @@ export function runChecks() {
   return R;
 }
 
-const JOINER_BLOCKS = [[0x2500, 0x259F], [0xE0B0, 0xE0B7], [0x1FB00, 0x1FB3B], [0x1FB70, 0x1FB7B]];
+const JOINER_BLOCKS = [[0x2500, 0x259F], [0xE0B0, 0xE0B7], [0x1FB00, 0x1FB3B], [0x1FB70, 0x1FB7B], [0x1CD00, 0x1CDE5]];
 function inBlock(cp, bl) { return bl.some(([a, b]) => cp >= a && cp <= b); }
 
 export function formatReport(R) {
