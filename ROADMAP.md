@@ -53,6 +53,7 @@ has the principles each item serves.
   the other 38 notes. Left: the maintainer looks at and approves batches R1 to R6 (look first at the weakest: the clefs, rests and notes on the staff, `icon.app.*`, the tiny `pad.btn`
   caps in one cell, the eyes on `key.show` and `key.hide`, `mus.segno`), and the apps are not yet switched to this font (r3i6nos's `theme/font`); the registry's own
   semantics (which digit of `piano.*.<bits>` is which key, what `staff.note` position 0 to 12 means) were inferred from the names and are untested against the apps. The one-size marks (`mus.*`) have no wide or tall size.
+- [ ] [M] 10 x 20 size for r3i6nos's theme (`docs/SIZE-10X20.md`): **drafted 2026-11-25** (`fonts/10x20/ansiapps_mono10x20.h`, BDF, JSON; 5 tests). Left: the maintainer looks at it (Text, accented letters, Plane 15/16, `node tools/preview20.mjs`) and approves the provenance row; hand-redraw glyphs that look wrong; swap it into r3i6nos's `theme/font` and run on a unit (untested); TrueType, PSF and Rust table of this size; the confusables and metrics checks at 10 x 20.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,
   the rest of the `code.*` and `sys.*` names, rings and the unnamed families (sliders, switches, wait frames and thin frames are drawn and approved: see the 138 called names above).
