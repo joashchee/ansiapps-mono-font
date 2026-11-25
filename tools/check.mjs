@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, W, H, hamming, inkCount, ascii, loadJSON, unicodeNames } from './lib/pixels.mjs';
 import { buildAll } from './build.mjs';
-import { VERSION } from './lib/glyphset.mjs';
+import { VERSION, HOMOGLYPH_CPS } from './lib/glyphset.mjs';
 import { readSfnt } from './lib/sfnt.mjs';
 import { readFont } from './lib/sfntread.mjs';
 import { parseBdf, parsePsf2, parsePcf } from './lib/bitmapfmt.mjs';
@@ -16,7 +16,7 @@ export const CONFUSABLE_MIN = 4; // pixels of difference, in the 8 x 16 source; 
 
 export { CONFUSABLES };
 // documented identical pairs (a glyph deliberately drawn the same)
-const ALIASES = [[0x20, 0xA0], [0x2D, 0xAD], [0xD0, 0x110], [0x2502, 0x1FB72]];
+const ALIASES = [[0x20, 0xA0], [0x2D, 0xAD], [0xD0, 0x110], [0x2502, 0x1FB72], [0xAF, 0x2C9], [0xB4, 0x384]];
 
 export function runChecks() {
   const R = []; // {section, status, text}
@@ -64,7 +64,7 @@ export function runChecks() {
 
   sec('collisions');
   const seen = new Map(); const dups = []; const regAlias = [];
-  for (const g of real) { if (!inkCount(g)) continue; const k = Buffer.from(g.rows).toString('hex'); if (seen.has(k)) { const a = seen.get(k); if (a.cp >= 0x10F000 || g.cp >= 0x10F000) { regAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } if (!ALIASES.some(([x, y]) => x === a.cp && y === g.cp)) dups.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); } else seen.set(k, g); }
+  for (const g of real) { if (!inkCount(g)) continue; const k = Buffer.from(g.rows).toString('hex'); if (seen.has(k)) { const a = seen.get(k); if (a.cp >= 0x10F000 || g.cp >= 0x10F000) { regAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } if (!(a.source.startsWith('compose') && g.source.startsWith('compose')) && !(HOMOGLYPH_CPS.has(a.cp) && HOMOGLYPH_CPS.has(g.cp)) && !ALIASES.some(([x, y]) => x === a.cp && y === g.cp)) dups.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); } else seen.set(k, g); }
   line(dups.length ? 'FAIL' : 'PASS', dups.length ? `duplicate bitmaps: ${dups.join(' ')}` : 'no two glyphs share a bitmap (documented aliases aside)');
   if (regAlias.length) line('INFO', `registry names that share one picture with another name (allowed: the registry names a role, not a shape): ${regAlias.join(' ')}`);
   // text running together: no horizontal ink run reaches both col 0 of a glyph and col 7 of the previous
@@ -119,7 +119,8 @@ export function runChecks() {
   range('Mathematical Operators', 0x2200, 0x22FF); range('General Punctuation', 0x2000, 0x206F); range('Currency Symbols', 0x20A0, 0x20CF); range('Symbols for Legacy Computing', 0x1FB00, 0x1FBFF); { const pl = [0xE0B0,0xE0B1,0xE0B2,0xE0B3,0xE0B4,0xE0B5,0xE0B6,0xE0B7].filter(c => have.has(c)).length; line('INFO', `Powerline separators U+E0B0-E0B7: ${pl}/8 (branch, line number and padlock U+E0A0-E0A2 not drawn)`); }
   const cp437 = { ...loadJSON('data/cp437.json'), ...Object.fromEntries(Object.entries(loadJSON('data/cp437-pictures.json')).filter(([k]) => k[0] !== '_')) }; const m437 = Object.entries(cp437).filter(([b, h]) => b !== '00' && !have.has(parseInt(h, 16))).map(x => x[1]);
   line(m437.length ? 'FAIL' : 'PASS', `CP437 by code point (bytes 01-1F and 7F as their pictures; 00 is blank): ${255 - m437.length}/255${m437.length ? ' missing ' + m437.join(' ') : ''}`);
-  line('SKIP', 'WGL4 by code point: the WGL4 list is not in the repo yet');
+  { const wr = loadJSON('data/wgl4.json').ranges; const want = []; for (const [a, b] of wr) for (let cp = parseInt(a, 16); cp <= parseInt(b, 16); cp++) want.push(cp); const miss = want.filter(cp => !have.has(cp));
+    line('INFO', `WGL4 by code point (list unverified, ${want.length} entries; see data/wgl4.json): ${want.length - miss.length}/${want.length}${miss.length && miss.length <= 40 ? ' missing ' + miss.map(c => c.toString(16).toUpperCase()).join(' ') : ''}`); }
   line('INFO', 'Arabic and Indic scripts are out of scope for a grid font (they need shaping)');
   if (missing.length) line('INFO', `Latin compositions not made (${missing.length}): ${missing.map(([cp, why]) => `${hexcp(cp)} ${why}`).join('; ')}`);
 

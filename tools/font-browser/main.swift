@@ -45,6 +45,13 @@ final class PageView: NSView {
     var kind: Kind = .report
     var scale: CGFloat = 3
     var selected = 0x41
+    var rowOffset = 0
+    let headerH: CGFloat = 200   // label line plus the 128 px detail, above the grid
+    func visibleRows() -> Int { max(1, Int((bounds.height - headerH) / (16 * scale + 6))) }
+    func totalRows() -> Int { (repo.glyphs.count + gridCols() - 1) / gridCols() }
+    func clampOffset() { rowOffset = min(max(rowOffset, 0), max(0, totalRows() - visibleRows())) }
+    func revealSelected() { let i = repo.glyphs.firstIndex { $0.cp == selected } ?? 0; let r = i / gridCols(); if r < rowOffset { rowOffset = r } else if r >= rowOffset + visibleRows() { rowOffset = r - visibleRows() + 1 }; clampOffset() }
+    override func scrollWheel(with e: NSEvent) { guard kind == .glyphs else { return }; rowOffset -= Int((e.scrollingDeltaY / (e.hasPreciseScrollingDeltas ? 16 : 1)).rounded()); clampOffset(); needsDisplay = true }
     var fg = NSColor.labelColor, bg = NSColor.textBackgroundColor
     var sections: [Section] = []
     var onLooked: ((String) -> Void)?
@@ -67,17 +74,20 @@ final class PageView: NSView {
     func gridCols() -> Int { max(1, Int((bounds.width - 20) / (8 * scale + 6))) }
     func drawGlyphs(_ ctx: CGContext) {
         let cols = gridCols(); let cw = 8 * scale + 6, ch = 16 * scale + 6
-        let top = bounds.height - 90
-        for (i, g) in repo.glyphs.enumerated() {
-            let x = 10 + CGFloat(i % cols) * cw, y = top - CGFloat(i / cols + 1) * ch
-            if y < -ch { break }
+        let top = bounds.height - headerH
+        clampOffset()
+        let first = rowOffset * cols
+        for (k, g) in repo.glyphs.dropFirst(first).enumerated() {
+            let x = 10 + CGFloat(k % cols) * cw, y = top - CGFloat(k / cols + 1) * ch
+            if y < 0 { break }
             if g.cp == selected { NSColor.selectedContentBackgroundColor.withAlphaComponent(0.4).setFill(); NSRect(x: x - 3, y: y - 3, width: cw, height: ch).fill() }
             blit(g, in: ctx, x: x, y: y, scale: scale, fg: NSColor.labelColor)
         }
         if let g = repo.byCp[selected] {
-            label("U+\(hex4(g.cp))  \(g.name)  [\(g.source)]\(g.joiner ? "  joiner" : "")   scale \(Int(scale)) (keys 1-6, arrows move, L looks, Cmd-R report)", 10, bounds.height - 20)
+            label("U+\(hex4(g.cp))  \(g.name)  [\(g.source)]\(g.joiner ? "  joiner" : "")   scale \(Int(scale))", 10, bounds.height - 20)
+            label("page \(rowOffset / visibleRows() + 1)/\((totalRows() + visibleRows() - 1) / visibleRows())  keys 1-6 scale, arrows move, PgUp/PgDn page, wheel scrolls, L looks, Cmd-R report", 10, bounds.height - 36)
             // detail with guide rows: reserved 0 and 15, ascender 2, cap 3, x-height 5, baseline 12, descender 14
-            let ds: CGFloat = 8, dx: CGFloat = 10, dy = bounds.height - 40 - 16 * ds
+            let ds: CGFloat = 8, dx: CGFloat = 10, dy = bounds.height - 44 - 16 * ds
             let guides: [Int: NSColor] = [0: .systemRed, 15: .systemRed, 2: .systemBlue, 3: .systemBlue, 5: .systemGreen, 12: .systemOrange, 14: .systemPurple]
             for r in 0..<16 { for c in 0..<8 { if let gc = guides[r] { gc.withAlphaComponent(0.15).setFill(); NSRect(x: dx + CGFloat(c) * ds, y: dy + CGFloat(15 - r) * ds, width: ds, height: ds).fill() } } }
             blit(g, in: ctx, x: dx, y: dy, scale: ds, fg: NSColor.labelColor)
@@ -120,14 +130,14 @@ final class PageView: NSView {
     override func keyDown(with e: NSEvent) {
         guard kind == .glyphs else { if e.characters?.lowercased() == "l" { onLooked?("page") }; return }
         let idx = repo.glyphs.firstIndex { $0.cp == selected } ?? 0; let cols = gridCols(); var n = idx
-        switch e.keyCode { case 123: n -= 1; case 124: n += 1; case 125: n += cols; case 126: n -= cols; case 116: n -= cols * 8; case 121: n += cols * 8; default:
+        switch e.keyCode { case 123: n -= 1; case 124: n += 1; case 125: n += cols; case 126: n -= cols; case 116: n -= cols * visibleRows(); case 121: n += cols * visibleRows(); default:
             if let ch = e.characters, let v = Int(ch), v >= 1 && v <= 6 { scale = CGFloat(v) } else if e.characters?.lowercased() == "l" { onLooked?("Glyphs") } }
-        n = min(max(n, 0), repo.glyphs.count - 1); selected = repo.glyphs[n].cp; needsDisplay = true
+        n = min(max(n, 0), repo.glyphs.count - 1); selected = repo.glyphs[n].cp; revealSelected(); needsDisplay = true
     }
     override func mouseDown(with e: NSEvent) {
         guard kind == .glyphs else { return }
         let p = convert(e.locationInWindow, from: nil); let cols = gridCols(); let cw = 8 * scale + 6, ch = 16 * scale + 6
-        let col = Int((p.x - 10) / cw); let row = Int(((bounds.height - 90) - p.y) / ch); let i = row * cols + col
+        let col = Int((p.x - 10) / cw); let row = Int(((bounds.height - headerH) - p.y) / ch); let i = (row + rowOffset) * cols + col
         if col >= 0, col < cols, row >= 0, i < repo.glyphs.count { selected = repo.glyphs[i].cp; needsDisplay = true; window?.makeFirstResponder(self) }
     }
 }

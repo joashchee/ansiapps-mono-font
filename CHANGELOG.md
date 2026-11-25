@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 2026-11-25: Font Browser Glyphs page fixed (the large preview covered the first row and the grid could not be paged): the grid starts below a header, and PgUp/PgDn, the wheel and the arrows scroll it. Confirmed on the Mac by the maintainer.
+
+- 2026-11-25: drafted (pending approval) Cyrillic, Greek and typographic/currency/math additions, the Latin Extended-A gaps (now 128 of 128), spacing modifiers and the WGL4 list (`data/wgl4.json`, unverified, 654 vs 652 entries); WGL4 coverage 652 of 654 (`Ǻ ǻ` missing). Letters identical across scripts are copies (`HOMOGLYPHS`, allowed to share a bitmap). 0 FAIL, 8 tests pass; four new provenance rows pending. Not done: similarity scan, Mac runs, people, Plane 15, portrait, Phases 3-4 (each waits on approval, the maintainer or people).
+
 - 2026-11-25: the maintainer approved all ten Phase 1 batches in `provenance/LOG.md` (ASCII, Latin-1, accents, space, fractions, blocks, braille, box, shapes, letter spacing). UI, CP437, Powerline and legacy sextants stay pending. This unblocks Plane 15 game glyphs, the portrait gap analysis (still needs octants), the BitArmy swap and adoption in the other apps; the similarity scan and legibility testing still wait on you and on people.
 - 2026-11-25: letters given more room: A-Z, a-z and `Æ æ Œ œ ß Ð ð Þ þ Ø ø µ ı ĸ ª º` redrawn 6 pixels wide (ink in columns 1-6) so letters have a 2 pixel gap instead of 1; the accented letters follow. Digits and symbols unchanged. 8 tests pass, 0 FAIL, confusables still 4 px or more. Wants a look in Text and Scales.
 - 2026-11-25: the name and reserved font name `ANSIapps Mono` confirmed; the metrics approved for visual inspection (final after it).

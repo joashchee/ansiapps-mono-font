@@ -17,6 +17,7 @@ const MARK = {
   0x030C: { cap: ['..#.#..', '...#...'], low: ['..#.#..', '...#...'] },                    // caron
   0x0327: { below: ['...#...', '..##...'] },                                              // cedilla
   0x0328: { below: ['....#..', '....##.'] },                                              // ogonek
+  0x0312: { low: ['..##...', '..#....'], cap: ['..##...', '..#....'] },                    // turned comma above (g with cedilla above)
   0x0326: { below: ['...#...', '..#....'] },                                              // comma below
 };
 
@@ -46,14 +47,18 @@ export function composeAccents(base /* Map cp->glyph */, wanted) {
     let [b, m] = d;
     const isCap = ch !== ch.toLowerCase();
     // dotless bases for i and j
-    if (b === 0x69) b = 0x131;
+    if (b === 0x69 || b === 0x456) b = 0x131;
+    if (b === 0x6A) b = 0x237;
     const bg = base.get(b) || (b === 0x131 ? null : null);
     if (!bg) { missing.push([cp, 'no base U+' + b.toString(16)]); continue; }
     let rows = Array.from(bg.rows);
     const mk = MARK[m];
     if (mk.below) {
       // below marks go in rows 13-14, clear of descenders
-      if (rows[13] || rows[14]) { missing.push([cp, 'base has a descender']); continue; }
+      if (rows[13] || rows[14]) {
+        if (m === 0x327 && !hasAscender(rows)) { MARK[0x312].low.forEach((s, i) => { rows[2 + i] |= rowStr(s); }); out.push(makeGlyph(cp, rows, { source: 'compose' })); continue; } // g with a turned comma above
+        missing.push([cp, 'base has a descender']); continue;
+      }
       mk.below.forEach((s, i) => { rows[13 + i] |= rowStr(s); });
     } else if (isCap) {
       const sq = squash(rows);
@@ -61,10 +66,48 @@ export function composeAccents(base /* Map cp->glyph */, wanted) {
       rows = sq;
       mk.cap.forEach((s, i) => { rows[1 + i] |= rowStr(s); });
     } else {
-      if (hasAscender(rows)) { missing.push([cp, 'base has an ascender']); continue; }
+      if (hasAscender(rows)) {
+        // a tall letter (h, l): squash a stem row so the mark fits above, as for a capital
+        const sq = squash(rows);
+        if (!sq) { missing.push([cp, 'base has an ascender']); continue; }
+        rows = sq; mk.cap.forEach((s, i) => { rows[1 + i] |= rowStr(s); }); out.push(makeGlyph(cp, rows, { source: 'compose' })); continue;
+      }
       mk.low.forEach((s, i) => { rows[2 + i] |= rowStr(s); });
     }
     out.push(makeGlyph(cp, rows, { source: 'compose' }));
   }
   return { glyphs: out, missing };
 }
+
+/** Letters with a tick (apostrophe) beside the top of the stem: d' l' t'. */
+export function tickLetters(base) {
+  const out = [];
+  const tick = (cp, src, rowsAt) => {
+    const g = base.get(src); if (!g) return;
+    const rows = Array.from(g.rows); const r0 = rowsAt[0];
+    let right = -1; for (let c = 0; c < 8; c++) if (getBit(rows, r0, c)) right = c;
+    if (right < 0 || right >= 6) {
+      // stem already at the last ink column: squash the letter and put the tick above, apart
+      const sq = squash(rows); if (!sq) return; sq[1] |= 0x80 >> 6; out.push(makeGlyph(cp, sq, { source: 'compose:tick' })); return;
+    }
+    for (const r of rowsAt) rows[r] |= 0x80 >> (right + 1);
+    out.push(makeGlyph(cp, rows, { source: 'compose:tick' }));
+  };
+  tick(0x13E, 0x6C, [2, 3]);   // l with caron: tick right of the stem
+  tick(0x165, 0x74, [3, 4]);   // t with caron
+  tick(0x10F, 0x64, [2, 3]);   // d with caron (stem at the last column: tick above)
+  return out;
+}
+
+/** Spacing modifier marks (U+02C6 ...): the same marks, alone, at rows 3-4. */
+export function spacingMarks() {
+  const pick = [[0x2C6, 0x302], [0x2C7, 0x30C], [0x2D8, 0x306], [0x2D9, 0x307], [0x2DA, 0x30A], [0x2DC, 0x303], [0x2DD, 0x30B]];
+  const out = pick.map(([cp, m]) => { const r = emptyRows(); MARK[m].low.forEach((s, i) => { r[3 + i] = rowStr(s); }); return makeGlyph(cp, r, { source: 'compose:modifier' }); });
+  const mac = emptyRows(); mac[3] = rowStr('.#####.'); out.push(makeGlyph(0x2C9, mac, { source: 'compose:modifier' }));
+  const og = emptyRows(); MARK[0x328].below.forEach((s, i) => { og[13 + i] = rowStr(s); }); out.push(makeGlyph(0x2DB, og, { source: 'compose:modifier' }));
+  const tonos = emptyRows(); ['....#..', '...#...'].forEach((s, i) => { tonos[3 + i] = rowStr(s); }); out.push(makeGlyph(0x384, tonos, { source: 'compose:modifier' }));
+  const dt = emptyRows(); ['.#.#.#.'].forEach((s, i) => { dt[2 + i] = rowStr(s); }); out.push(makeGlyph(0x385, dt, { source: 'compose:modifier' }));
+  return out;
+}
+export const DIALYTIKA_TONOS = ['.#.#.#.'];
+export { rowStr };

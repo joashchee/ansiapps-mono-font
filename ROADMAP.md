@@ -19,8 +19,10 @@ has the principles each item serves.
   the Mac and record each flagged glyph's review in
   `provenance/similarity-reviews.json`. Waits on the maintainer: the scan reads other
   fonts, which Claude does not open.
-- [ ] [S] Add the WGL4 code point list (a fact, from Microsoft's published list) to
-  `data/` and its coverage line to the report.
+- [x] WGL4 list in `data/wgl4.json` and its coverage line in the report (2026-11-25). Written from
+  memory: it totals 654 code points against the published 652, so two entries are wrong.
+- [ ] [S] Check `data/wgl4.json` against Microsoft's published WGL4 list and fix the two extra
+  entries. Waits on the maintainer (a web lookup; Claude's run had none).
 - [ ] [S] Open `fonts/specimen.html` in Safari, Chrome and Firefox and look at the
   WOFF2 text blocks beside the canvas grid (the converter check says they should match).
 - [x] Font Browser skeleton, the Glyphs, Metrics, Formats and Tables pages, the report in
@@ -28,13 +30,12 @@ has the principles each item serves.
   (2026-11-25, `docs/FONT-BROWSER.md`). The headless report was run in a sandbox:
   CoreText read the TrueType, WOFF and WOFF2 and every glyph matched the source.
 - [ ] [S] Run the Font Browser window on the Mac (`scripts/build-font-browser.sh`, then
-  open the app): the pages, `L` and Command-R are untested, and the Seams picture page and
+  open the app): the Glyphs page is confirmed on the Mac (2026-11-25: it scrolls with PgUp/PgDn and the wheel, and the preview no longer covers the first row); the other pages, `L` and Command-R are untested, and the Seams picture page and
   the Game glyphs page are placeholders (Seams are checked by `tools/check.mjs`).
 - [ ] [M] Font Browser pages that follow the glyphs: a person looks at Confusables, Text,
   Scales and Colour (drawn, `SKIP` until looked at); the Seams picture page; Game glyphs
   with the Plane 15 item; Portrait with the portrait items. Waits on the maintainer.
-- [ ] [M] Phase 1, drafted and **approved 2026-11-25** (`provenance/LOG.md`, all ten batches): ASCII, Latin-1 (96 of 96), Latin Extended-A (115 of 128; `ĳ Ĳ ŀ Ŀ ŉ ſ` and the
-  accented tall letters `ď ĥ ĵ ĺ ľ ť` and `ģ` are not made), Box Drawing 128 of 128, Blocks
+- [ ] [M] Phase 1, drafted and **approved 2026-11-25** (`provenance/LOG.md`, all ten batches): ASCII, Latin-1 (96 of 96), Latin Extended-A (128 of 128), Box Drawing 128 of 128, Blocks
   32 of 32, Braille 256 of 256 and 13 Geometric Shapes; the confusables were drawn first.
   Letters were redrawn 6 wide for more space between them (2026-11-25; look at Text and Scales). Left: the missing Latin letters (side marks for
   tall letters), the rest of the geometric shapes the UI uses, and fixes from looking.
@@ -46,8 +47,12 @@ has the principles each item serves.
   people and on the maintainer's approval of Phase 1.
 - [ ] [L] Phase 2, started: CP437 by code point is complete (255 of 255, the pictures
   and Greek and math letters it uses) and the Powerline separators U+E0B0-E0B7 are drawn.
-  Left: complete Greek and Cyrillic, WGL4, Latin Extended-B, IPA, Vietnamese,
-  typographic punctuation, currency and math, Powerline U+E0A0-E0A2, file-tree glyphs.
+  Also drafted 2026-11-25 (pending approval): Cyrillic U+0400-045F and `Ґ ґ`, Greek tonos and
+  dialytika letters and the missing capitals and lower case, the Latin gaps (`ĳ Ĳ ŀ Ŀ ŉ ſ`, tall
+  letters with marks, `ģ`), spacing modifiers, typographic punctuation, `€ ℅ ℓ № ™ ℮`, eighths,
+  `fi fl`. WGL4 is 652 of 654 (missing `Ǻ ǻ`, which need three stacked marks). Left: Cyrillic
+  beyond WGL4, Greek Extended, Latin Extended-B, IPA, Vietnamese, the rest of currency, math and
+  arrows, Powerline U+E0A0-E0A2, file-tree glyphs, and a look at the new letters (Љ Њ ℓ ſ ľ ť ℅ № ‰ are the roughest).
 - [ ] [M] Symbols for Legacy Computing: sextants (60 of 60) and one-eighth bars (12) are
   drafted (bands of 5, 6 and 5 rows). Left: octants (Unicode 16; blocked on adding its
   character names to `data/`, the generator uses Python's Unicode 13), the rest of the
