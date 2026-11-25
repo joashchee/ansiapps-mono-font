@@ -3,7 +3,7 @@ import { loadSourceGlyphs, makeGlyph, emptyRows, unicodeNames } from './pixels.m
 import { blockGlyphs, brailleGlyphs, boxGlyphs, shapeGlyphs, powerlineGlyphs, legacyGlyphs, octantGlyphs } from './geom.mjs';
 import { composeAccents, tickLetters, spacingMarks, DIALYTIKA_TONOS, rowStr } from './compose.mjs';
 import { uiGlyphs } from './ui.mjs';
-import { eyeParts } from './portraitparts.mjs';
+import { eyeParts, tileParts } from './portraitparts.mjs';
 
 // Letters that look the same in Latin, Cyrillic and Greek: [copy, source]. Both ends are
 // allowed to share a bitmap (tools/check.mjs reads HOMOGLYPH_CPS).
@@ -41,6 +41,7 @@ export function buildGlyphSet() {
   frac(0x215B, 1, 8); frac(0x215C, 3, 8); frac(0x215D, 5, 8); frac(0x215E, 7, 8); frac(0xBC, 1, 4); frac(0xBD, 1, 2); frac(0xBE, 3, 4);
   for (const g of uiGlyphs()) add(g);
   for (const g of eyeParts()) add(g);
+  for (const g of tileParts()) add(g);
   for (const [cp, src] of HOMOGLYPHS) if (!byCp.has(cp) && byCp.get(src)) add(makeGlyph(cp, byCp.get(src).rows, { source: 'build:homoglyph', name: cp === 0xF001 ? 'WGL4 FI LIGATURE' : cp === 0xF002 ? 'WGL4 FL LIGATURE' : undefined }));
   // dotless j, and letters that do not fit a composition (drawn here from the brief)
   { const j = byCp.get(0x6A); if (j && !byCp.has(0x237)) { const r = Array.from(j.rows); for (let y = 0; y < 5; y++) r[y] = 0; add(makeGlyph(0x237, r, { source: 'compose:dotless' })); } }

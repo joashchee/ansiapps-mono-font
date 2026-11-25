@@ -37,8 +37,8 @@ jaw, jaw, neck). A part is one cell glyph with a foreground and background colou
 | Family | Parts (options a maker picks from) | Glyphs | Notes |
 |---|---|---:|---|
 | Eyes and brows | 8 eye shapes (round, almond, narrow, big, sleepy, closed, flick, lashed) x 5 brow bands (thin, thick, arched, flat, angled) = **40 products** from 13 drawn layers; the right eye is the mirror, generated and checked | **80** (40 left, 40 mirrored right) | **ink-only** (decided): dark lid, pupil and brow on skin colour; no iris colour. **Drawn 2026-11-25** (`src/portrait/eyes.layers`, U+F0C00-F0C4F) |
-| Bridge | 6 forms (plain, shaded left, shaded right, glasses bridge, scar, none) | 12 (two cells) | joins eye to nose |
-| Nose | 8 forms (small, long, wide, button, pointed, broken, upturned, flat), two cells each | 16 | a 16 x 16 tile, left and right fragments |
+| Bridge | **5 forms drawn 2026-11-25** (shade_long, shade, shade_short, wide, dot); plain is the existing blank cell; glasses and scar bridges wait for eyes with glasses rims and for cheek parts | **10** (two cells) | joins eye to nose; U+F0D40-F0D49 |
+| Nose | 8 forms (small, long, wide, button, pointed, broken, upturned, flat), two cells each, **drawn 2026-11-25** (`src/portrait/nose.tiles`) | 16 | a 16 x 16 tile, left and right fragments; U+F0D00-F0D0F |
 | Mouth and chin | 14 forms (neutral, smile, grin, frown, open, smirk, small, teeth, tongue, pout, lip bite, fangs, tusks, beard-covered), two cells each | 28 | a 16 x 16 tile |
 | Cheeks | 10 (plain, shaded, blush, dimple, freckles, wrinkle, scar, cheekbone, jowl, beard edge), each in a left and a right variant | 20 | tone is mostly colour |
 | Jaw | 12 contours (round, oval, square, narrow, heart, long, wide, double chin, cleft, bearded, orc, elf) x 2 sides | 24 | the contour slopes the plan called Contours; both sides mirrored |
@@ -111,5 +111,5 @@ its compatible neighbours) measures that; it is built once parts exist.
 2. **The edge-profile and Seams checks**, with a test that tiles every part against its neighbours (they
    must exist before contour parts are drawn, per the plan).
 3. **Draw the Eyes and brows layers first** (13 layers, 40 products, 80 glyphs with mirrors): done 2026-11-25, pending approval; `portrait/eyes-sheet.png` shows all 40 and `portrait/eyes-in-context.png` six hand-drawn portraits with their eyes replaced. The Font Browser's Game glyphs page lists them (U+F0C00 and on).
-4. **Nose and mouth tiles, then jaw contours, then hair and cheeks**, a batch per family, each approved before the next.
+4. **Nose tiles with their bridges: done 2026-11-25, pending approval** (`portrait/nose-sheet.png`, `portrait/nose-in-context.png`). **Then mouth tiles, jaw contours, hair and cheeks**, a batch per family, each approved before the next.
 5. **The Font Browser Portrait page**, then a Builder-restricted fit against the hand-drawn portraits as the hole check.

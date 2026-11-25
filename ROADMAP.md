@@ -105,8 +105,8 @@ has the principles each item serves.
   (`portrait/eyes-sheet.png`, `portrait/eyes-in-context.png`). He noted that the parts also work one row lower (`portrait/eyes-low-context.png`).
 - [ ] [M] The low-eyes layout (`docs/PORTRAIT-PARTS.md`, "A lower row of eyes"): a second grid with hair and headgear in rows 0 and 1,
   eyes in row 2, and a combined nose-and-mouth tile in row 3 (a new family); tall hair parts for rows 0 and 1. Part-list change for the maintainer to approve first.
-- [ ] [M] Next families, a batch each and each approved before the next: nose tiles, mouth tiles, jaw contours, hair, cheeks,
-  bridge, sides and neck (`docs/PORTRAIT-PARTS.md`). These have edges that touch, so the new edge-profile checks apply to them.
+- [x] Nose tiles and bridge cells approved by the maintainer (2026-11-25): 8 noses, 5 bridges, 26 glyphs, U+F0D00-F0D4B.
+- [ ] [M] Next families, a batch each and each approved before the next: mouth tiles, jaw contours, hair, cheeks, sides and neck (`docs/PORTRAIT-PARTS.md`). These have edges that touch, so the new edge-profile checks apply to them.
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
   approved them as the targets. The gap between left and right is what the supplementary glyphs and the
