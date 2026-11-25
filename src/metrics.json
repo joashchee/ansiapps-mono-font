@@ -1,0 +1,28 @@
+{
+  "status": "APPROVED by the maintainer 2026-11-25 for visual inspection; final once the inspection is done",
+  "cell": { "width": 8, "height": 16 },
+  "rows": {
+    "reservedTop": 0,
+    "ascenderTop": 2,
+    "capTop": 3,
+    "xHeightTop": 5,
+    "baseline": 12,
+    "descenderBottom": 14,
+    "reservedBottom": 15,
+    "accentCapRows": [1, 2],
+    "accentLowerRows": [2, 3]
+  },
+  "columns": { "inkFirst": 0, "inkLast": 6, "rightBearing": 7 },
+  "font": {
+    "unitsPerEm": 1024,
+    "pixel": 64,
+    "advance": 512,
+    "ascent": 832,
+    "descent": 192
+  },
+  "names": {
+    "working": "ANSIapps Mono",
+    "reservedFontName": "ANSIapps Mono",
+    "status": "confirmed by the maintainer 2026-11-25"
+  }
+}

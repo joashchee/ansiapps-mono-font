@@ -1,0 +1,12 @@
+{
+  "_note": "The word alternative for each UI and status glyph: no state is shown by a picture alone (docs/DESIGN-BRIEF.md). Apps print the word beside, or instead of, the picture.",
+  "ui.radio.on": "selected", "ui.radio.off": "not selected", "ui.check.mixed": "partly checked",
+  "ui.chevron.up": "up", "ui.chevron.down": "down", "ui.chevron.left": "left", "ui.chevron.right": "right",
+  "ui.badge.dot": "new", "ui.badge.ring": "none new", "ui.grip": "drag handle",
+  "ui.scroll.track": "scroll track", "ui.scroll.thumb.top": "scroll thumb", "ui.scroll.thumb.mid": "scroll thumb", "ui.scroll.thumb.bot": "scroll thumb", "ui.scroll.thumb.solo": "scroll thumb",
+  "sys.bat.0": "battery empty", "sys.bat.1": "battery 25%", "sys.bat.2": "battery 50%", "sys.bat.3": "battery 75%", "sys.bat.4": "battery full", "sys.bat.charge": "charging",
+  "sys.wifi.0": "no Wi-Fi", "sys.wifi.1": "Wi-Fi weak", "sys.wifi.2": "Wi-Fi fair", "sys.wifi.3": "Wi-Fi strong",
+  "sys.vol.0": "volume off", "sys.vol.1": "volume low", "sys.vol.2": "volume medium", "sys.vol.3": "volume high", "sys.mute": "muted",
+  "sys.lock": "locked", "sys.unlock": "unlocked", "sys.clock": "time", "sys.headphones": "headphones",
+  "code.ok": "ok", "code.error": "error", "code.warn": "warning", "code.info": "info", "code.add": "added", "code.del": "deleted", "code.fold.open": "open", "code.fold.closed": "closed", "code.cursor": "cursor"
+}

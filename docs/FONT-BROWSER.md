@@ -68,6 +68,16 @@ The Browser is an ordinary Mac window (it is not the 48 x 25 text-mode UI).
 Arrow keys move through glyphs, Page Up and Down move by block, 1 to 6 set
 the scale, `L` marks the page looked at, and Command-R writes the report.
 
+## Status (2026-11-25)
+
+Built: `tools/font-browser/` (Swift, AppKit and CoreText, no packages) and
+`scripts/build-font-browser.sh`. **Headless `--report` has been run** (in a sandbox, no
+window): CoreText opened the TrueType, WOFF and WOFF2 and drew every glyph pixel for pixel
+against the pixel source; BDF, PSF and the Rust table agree. **The window has not been
+run by anyone** (a sandbox cannot open an app): the Glyphs, Confusables, Text, Scales and
+Colour pages, the sidebar findings, `L` and Command-R are untested. The Seams picture
+page and the Game glyphs page are placeholders; Seams are checked by `tools/check.mjs`.
+
 ## Roadmap
 
 See `ROADMAP.md`: the Browser's skeleton comes with the build and checks,

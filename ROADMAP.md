@@ -5,44 +5,57 @@ few hours to a day, **L** several days, **XL** a week or more. Moved here
 from BitArmy's roadmap (section 3b) on 2026-11-25. `docs/DESIGN-BRIEF.md`
 has the principles each item serves.
 
-- [ ] [M] Choose the working name and the reserved font name, and fix the
-  metrics in the brief (ascent, descent, cap and x-heights, stem, side
-  bearings, accent room, the reserved top and bottom rows), by drawing the
-  confusables first; the maintainer approves.
-- [ ] [L] The build and the checks, before any glyph: pixel source format,
-  generator to OpenType, WOFF2, PCF/BDF/PSF and the Rust table; coverage
-  report; metrics linter; collision and seam tests; confusables matrix;
-  similarity scan against other fonts; reproducible output; a specimen page
-  that shows every glyph at 1x to 6x and in running text and code.
-- [ ] [L] Font Browser, the macOS tool that shows every aspect of the font
-  (`docs/FONT-BROWSER.md`, modelled on r3i6nos's IO Checker): the skeleton
-  and the Glyphs, Metrics, Formats and Tables pages with the build (above),
-  `scripts/build-font-browser.sh`, the report in the device-report grammar and
-  a headless `--report`. Untested until built and run on the Mac.
-- [ ] [M] Font Browser pages that follow the glyphs: Confusables, Seams, Text
-  and Scales with Phase 1; Coverage, Provenance and Similarity as their
-  checks land; Game glyphs with the Plane 15 item. Each page is `SKIP` until
-  its data exists and a person has looked.
-- [ ] [L] Phase 1: ASCII, Latin-1 and Latin Extended-A, with the
-  confusables solved first (digits, `Il1|`, `O0`, quotes, brackets),
-  then box drawing, blocks, braille and the geometric shapes the UI uses.
-  This is enough to replace the interim font in BitArmy.
-- [ ] [M] The UI and status glyphs BitArmy's theme uses (selection and
-  page marks, bars, spinner frames, battery and Wi-Fi, check and cross,
-  the disabled-key look) under R3i6nos Mono's names, each with a word
-  alternative so no state is shown by a picture alone.
-- [ ] [L] Legibility testing with people: low-vision readers and a
-  dyslexic reader at 1x and each integer scale on a Retina and a non-Retina
-  screen, on an iPhone and an iPad; fix what they find. Untested until done.
-- [ ] [L] Phase 2: complete Greek and Cyrillic, WGL4 and CP437 coverage by
-  code point, Latin Extended-B, IPA, Vietnamese, typographic punctuation,
-  currency and math; the Powerline and file-tree private-use glyphs.
-- [ ] [M] Symbols for Legacy Computing, sextants, octants (Unicode 16, the
-  best existing pixel source for portraits; confirm code points in the
-  coverage report) and the eighths, the remaining arrows and technical
-  symbols.
+- [ ] [S] Look at the approved metrics in the Font Browser and the specimen, then say
+  they are final or what to change (`docs/METRICS.md`). The metrics were approved for
+  visual inspection and the name `ANSIapps Mono` (the reserved font name) was confirmed,
+  both 2026-11-25; the descender stays 2 rows unless the look says otherwise.
+- [x] The build and the checks, before any glyph (2026-11-25, `docs/BUILD.md`): pixel
+  source, generator to TrueType, WOFF, WOFF2 (Node's brotli), BDF, PCF (BMP only),
+  PSF, the Rust table and JSON; coverage report, metrics linter, collision and seam
+  tests, confusables matrix (minimum 4 px), similarity scan tool, reproducible output
+  (a test), specimen page. 8 tests pass. Not yet: the WGL4 list, a run of the
+  similarity scan, the specimen opened in a browser (all below).
+- [ ] [S] Run the similarity scan (`node tools/similarity.mjs <other 8 x 16 .bdf>`) on
+  the Mac and record each flagged glyph's review in
+  `provenance/similarity-reviews.json`. Waits on the maintainer: the scan reads other
+  fonts, which Claude does not open.
+- [ ] [S] Add the WGL4 code point list (a fact, from Microsoft's published list) to
+  `data/` and its coverage line to the report.
+- [ ] [S] Open `fonts/specimen.html` in Safari, Chrome and Firefox and look at the
+  WOFF2 text blocks beside the canvas grid (the converter check says they should match).
+- [x] Font Browser skeleton, the Glyphs, Metrics, Formats and Tables pages, the report in
+  the device-report grammar, a headless `--report` and `scripts/build-font-browser.sh`
+  (2026-11-25, `docs/FONT-BROWSER.md`). The headless report was run in a sandbox:
+  CoreText read the TrueType, WOFF and WOFF2 and every glyph matched the source.
+- [ ] [S] Run the Font Browser window on the Mac (`scripts/build-font-browser.sh`, then
+  open the app): the pages, `L` and Command-R are untested, and the Seams picture page and
+  the Game glyphs page are placeholders (Seams are checked by `tools/check.mjs`).
+- [ ] [M] Font Browser pages that follow the glyphs: a person looks at Confusables, Text,
+  Scales and Colour (drawn, `SKIP` until looked at); the Seams picture page; Game glyphs
+  with the Plane 15 item; Portrait with the portrait items. Waits on the maintainer.
+- [ ] [M] Phase 1, drafted (`provenance/LOG.md`, every batch pending the maintainer's
+  approval): ASCII, Latin-1 (96 of 96), Latin Extended-A (115 of 128; `ĳ Ĳ ŀ Ŀ ŉ ſ` and the
+  accented tall letters `ď ĥ ĵ ĺ ľ ť` and `ģ` are not made), Box Drawing 128 of 128, Blocks
+  32 of 32, Braille 256 of 256 and 13 Geometric Shapes; the confusables were drawn first.
+  Left: the maintainer's approval of each batch, the missing Latin letters (side marks for
+  tall letters), the rest of the geometric shapes the UI uses, and fixes from looking.
+- [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
+  names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,
+  the two-cell wait frames, thin frames and the rest of the `code.*` and `sys.*` names.
+- [ ] [L] Legibility testing with people: low-vision readers and a dyslexic reader at 1x and each integer scale on a Retina and a non-Retina
+  screen, on an iPhone and an iPad; fix what they find. Untested until done. Waits on
+  people and on the maintainer's approval of Phase 1.
+- [ ] [L] Phase 2, started: CP437 by code point is complete (255 of 255, the pictures
+  and Greek and math letters it uses) and the Powerline separators U+E0B0-E0B7 are drawn.
+  Left: complete Greek and Cyrillic, WGL4, Latin Extended-B, IPA, Vietnamese,
+  typographic punctuation, currency and math, Powerline U+E0A0-E0A2, file-tree glyphs.
+- [ ] [M] Symbols for Legacy Computing: sextants (60 of 60) and one-eighth bars (12) are
+  drafted (bands of 5, 6 and 5 rows). Left: octants (Unicode 16; blocked on adding its
+  character names to `data/`, the generator uses Python's Unicode 13), the rest of the
+  eighths, the remaining arrows and technical symbols.
 - [ ] [L] Game glyphs for R36S Rogue in Plane 15, after Phase 1 and the
-  legacy set (unblocked: layout approved): the 325 single-cell glyph IDs
+  legacy set (unblocked: layout approved; waits on the maintainer's approval of Phase 1
+  so the rest is drawn in the approved style): the 325 single-cell glyph IDs
   (terrain, walls, landmarks, actors, items, effects, status marks), then
   the 24 square (16 x 16) and 16 large square (32 x 32) tiles as fragment
   glyphs under the seam test,
@@ -51,7 +64,7 @@ has the principles each item serves.
 - [ ] [M] Portrait gap analysis: an original true-colour corpus of 64 x 64
   portraits, the
   fitter (existing glyphs first) and the gain ranking of what is missing
-  (blocked on Phase 1 and the legacy set).
+  (blocked on Phase 1 approved and the legacy set including octants).
 - [ ] [XL] Portrait supplementary glyphs, about 420-610 in seven families
   (contours, tone, eyes and brows, nose and cheek, mouth and chin, hair and
   ears, accessories), drawn clean-room as layers and emitted as products,
@@ -59,14 +72,14 @@ has the principles each item serves.
   analysis and the Seams and edge-profile checks).
 - [ ] [M] Font Browser Portrait page: the corpus fitted with existing and
   supplementary glyphs colour-coded, the residual map and the Builder's
-  compatibility matrix, plus the Colour page (24-bit pairs, contrast, seams,
-  quantised views) with the Font Browser pages.
+  compatibility matrix (blocked on the portrait items; the Colour page is drawn).
 - [ ] [L] Phase 3: Hebrew and pre-composed combining marks.
 - [ ] [XL] Phase 4: double-width kana and Hangul; then Han as far as is
   sensible. Arabic and Indic scripts stay out of scope.
 - [ ] [M] Replace the interim font in BitArmy and drop it; update
   `docs/IOS-THEME.md`, the About credits and the licence check; close A-007's
-  font half.
+  font half (blocked on the maintainer approving Phase 1; the Rust table
+  `fonts/ansiapps_mono.rs` is ready to drop in).
 - [ ] [M] Adopt it as the default shipped font in every ansiapps app and
   every r3i6nos (r36s) app, replacing R3i6nos Mono's CC BY-SA 256 (decided
   2026-11-25; their generated tables are adaptations of the VGA font, which a

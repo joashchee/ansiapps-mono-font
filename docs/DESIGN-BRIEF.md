@@ -10,8 +10,9 @@ fonts of the 1980s could not.
 Users: BitArmy (iOS and iPadOS first, `~/Coding/bitarmy`), r3i6nos,
 MyAiTwin and the rest of the ansiapps family.
 
-**Status: a brief, not a design.** The metrics below are to be fixed in
-the first roadmap item and approved by the maintainer; nothing is drawn.
+**Status: a brief and a first draft.** The metrics are proposed in `docs/METRICS.md`
+(`src/metrics.json`), the build and checks exist (`docs/BUILD.md`), and a draft of
+Phase 1 is drawn. Nothing is approved: every batch in `provenance/LOG.md` is pending.
 
 Design principles, each with a check that fails the build, not a
 guideline:
