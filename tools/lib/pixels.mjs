@@ -51,7 +51,7 @@ export function parseGlyphs(text, source) {
       for (const t of h[2].split(/\s+/).filter(Boolean)) {
         if (t.startsWith('top=')) cur.top = +t.slice(4);
         else if (t === 'joiner') cur.joiner = true;
-        else if (t.startsWith('name=')) cur.name = t.slice(5).replace(/_/g, ' ');
+        else if (t.startsWith('name=')) cur.name = t.slice(5).includes('.') ? t.slice(5) : t.slice(5).replace(/_/g, ' ');
       }
       continue;
     }

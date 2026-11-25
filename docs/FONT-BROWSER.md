@@ -62,11 +62,48 @@ Tables with the build; Confusables, Seams, Text and Scales with Phase 1; Game
 glyphs with the Plane 15 item; Coverage, Provenance and Similarity as each
 check exists. A page whose data does not exist yet says so and is `SKIP`.
 
-## Keys and layout
+## Screen, theme and input (rewritten 2026-11-25)
 
-The Browser is an ordinary Mac window (it is not the 48 x 25 text-mode UI).
-Arrow keys move through glyphs, Page Up and Down move by block, 1 to 6 set
-the scale, `L` marks the page looked at, and Command-R writes the report.
+The Browser follows r3i6nos, so the Mac app and the R36S port are one design:
+
+- **Screen: the r3i6nos-ansiapps theme** (`~/Coding/r3i6nos/docs/R3I6NOS-ANSIAPPS-THEME.md`). A fixed
+  640 x 480 screen of 64 x 24 cells of 10 x 20 (each 8 x 16 glyph of ANSIapps Mono taken to
+  10 x 20 by the theme's nearest-neighbour rule), scaled by a whole number and centred in the
+  window. Row 0 top bar, rows 1-20 display view, 21 reply, 22 prompt, 23 status. Nothing scrolls:
+  a long page turns whole pages (`Page 2/3`). The 16 colour slots keep their roles, and the main
+  menu's **Colour theme** lists r3i6nos's 13 bundled themes (`tools/gen-browser-themes.mjs`
+  writes `tools/font-browser/Themes.swift` from the theme header, MIT). Text pages show
+  PASS, FAIL, INFO and SKIP by colour and by the word. A pixel-drawn page (the glyph grid with
+  its 8x detail and guide rows, Confusables, Text, Scales, Colour) paints into the display view.
+- **Input: `docs/r3i6nos-mapping.md`, keyboard column.** Pages are the panels: **Fn (T)** next,
+  **L1 + Fn (Q held, T)** first, **R1 + Fn (O held, T)** the previous one shown. **L1 + R1 (Q + O,
+  or backquote)** opens the main menu: About, Colour theme, Keymap, Device report, Rec demo (not
+  built), Quit. **L2 + R2 (E + U, or backslash)** and **Y (J)** open the contextual menu (scale,
+  mark looked, report). D-pad W A S D and the arrows move; **R1 held (O)** pages up and down and
+  goes home and end. On the glyph pages **A (L)** makes the scale bigger and **X (I)** smaller;
+  **Start (H)** marks a drawn page looked at (this replaces the old `L` key, which is A now). On
+  Colour, left and right pick the text colour and up and down the background. L3 and R3 answer
+  that the app has no virtual mouse or keyboard. **No key quits**: Quit is the main menu's, and the
+  app menu has no Command-Q. The Keymap item has the help pages and the test page; remapping is
+  not built. Command-R still writes the report.
+- `--shot <Page> <out.png> [menu|keymap|theme]` draws a page headlessly to a PNG, to check the
+  screen without a window.
+
+## The R36S port
+
+A port to the R36S (r3i6nos, 640 x 480, the pad) is planned (`ROADMAP.md`). The screen above is
+already its screen, so the port is the same pages in C on r3i6nos's theme (`r3i6nos_ansiapps.h`,
+`r3i6nos_input.h`, `r3i6nos_mainmenu.h`, `r3i6nos_keymap.h`) as a native app like the IO Checker:
+
+- It draws the font from `fonts/ansiapps-mono.json` or a compact table made by the build, not
+  from CoreText, so it is the **source** and **Rust-table** side of the format comparison; the
+  Mac's CoreText, WOFF2 and format checks stay on the Mac and reach the unit as the report file
+  `build/font-browser-report.txt`, which the port shows on its text pages.
+- The pad is the pad column of the mapping (A, B, X, Y, the D-pad, the right stick, R1 held,
+  Fn, L1 + R1, L2 + R2), and the same map as the keys above. Its own Device report and Rec demo
+  follow the app rules in r3i6nos's `CLAUDE.md`; the menu's Quit leaves it.
+- The window of the Mac app and the port show the same pages, so a finding is a finding on
+  either. Nothing of this is built or run on a unit.
 
 ## Status (2026-11-25)
 

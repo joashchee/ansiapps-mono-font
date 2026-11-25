@@ -30,8 +30,11 @@ has the principles each item serves.
   (2026-11-25, `docs/FONT-BROWSER.md`). The headless report was run in a sandbox:
   CoreText read the TrueType, WOFF and WOFF2 and every glyph matched the source.
 - [ ] [S] Run the Font Browser window on the Mac (`scripts/build-font-browser.sh`, then
-  open the app): the Glyphs page is confirmed on the Mac (2026-11-25: it scrolls with PgUp/PgDn and the wheel, and the preview no longer covers the first row); the other pages, `L` and Command-R are untested, and the Seams picture page and
-  the Game glyphs page are placeholders (Seams are checked by `tools/check.mjs`).
+  open the app): the window was rewritten 2026-11-25 to the r3i6nos theme and mapping and has not been run (its old Glyphs page had been confirmed): every page, the menus, the keys and Command-R are untested, and the Seams picture page is a placeholder and the Game glyphs page is the glyph grid over Plane 15 (Seams are checked by `tools/check.mjs`).
+- [ ] [L] R36S port of the Font Browser (`docs/FONT-BROWSER.md`, "The R36S port"): a native C
+  app on r3i6nos's theme, input map, main menu and Keymap showing the same pages from the font's
+  JSON and the Mac's report; needs a compact glyph table from the build and a unit to try it on.
+  Untested until run on a unit.
 - [ ] [M] Font Browser pages that follow the glyphs: a person looks at Confusables, Text,
   Scales and Colour (drawn, `SKIP` until looked at); the Seams picture page; Game glyphs
   with the Plane 15 item; Portrait with the portrait items. Waits on the maintainer.
@@ -47,17 +50,17 @@ has the principles each item serves.
   people and on the maintainer's approval of Phase 1.
 - [ ] [L] Phase 2, started: CP437 by code point is complete (255 of 255, the pictures
   and Greek and math letters it uses) and the Powerline separators U+E0B0-E0B7 are drawn.
-  Also drafted 2026-11-25 (pending approval): Cyrillic U+0400-045F and `Ґ ґ`, Greek tonos and
+  Also drafted 2026-11-25: Cyrillic U+0400-045F and `Ґ ґ`, Greek tonos and
   dialytika letters and the missing capitals and lower case, the Latin gaps (`ĳ Ĳ ŀ Ŀ ŉ ſ`, tall
   letters with marks, `ģ`), spacing modifiers, typographic punctuation, `€ ℅ ℓ № ™ ℮`, eighths,
   `fi fl`. WGL4 is 652 of 654 (missing `Ǻ ǻ`, which need three stacked marks). Left: Cyrillic
   beyond WGL4, Greek Extended, Latin Extended-B, IPA, Vietnamese, the rest of currency, math and
-  arrows, Powerline U+E0A0-E0A2, file-tree glyphs, and a look at the new letters (Љ Њ ℓ ſ ľ ť ℅ № ‰ are the roughest).
+  arrows (41 more drafted 2026-11-25: diagonal and double arrows, set and logic signs, rupee, ruble, won, Powerline U+E0A0-E0A2; approved 2026-11-25), file-tree glyphs, and a look at the new letters (Љ Њ ℓ ſ ľ ť ℅ № ‰ are the roughest).
 - [ ] [M] Symbols for Legacy Computing: sextants (60 of 60) and one-eighth bars (12) are
   drafted (bands of 5, 6 and 5 rows). Left: octants (Unicode 16; blocked on adding its
   character names to `data/`, the generator uses Python's Unicode 13), the rest of the
   eighths, the remaining arrows and technical symbols.
-- [ ] [L] Game glyphs for R36S Rogue in Plane 15, after Phase 1 and the
+- [ ] [L] Game glyphs for R36S Rogue in Plane 15 (started 2026-11-25: terrain block, 32 of 325, approved 2026-11-25; walls, exits, actors, items, effects, status marks and tiles left), after Phase 1 and the
   legacy set (unblocked: layout approved; waits on the maintainer's approval of Phase 1
   so the rest is drawn in the approved style): the 325 single-cell glyph IDs
   (terrain, walls, landmarks, actors, items, effects, status marks), then
