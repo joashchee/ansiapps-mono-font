@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- 2026-11-26: **the 519 missing code points drawn** (`tools/lib/missing.mjs`, `docs/MISSING-519.md`), pending approval: NUL, sub and superscripts, arrows, keyboard and media marks, control pictures, circled digits, geometric shapes, symbols and dingbats, Powerline U+E0A3 and U+E0B8-E0BF, the eighth blocks, musical symbols, and U+F000 + byte as copies of the font's own code page 437 glyphs. The font has 5,100 glyphs; the check passes (the raw code page 437 range and a few diagonal and hyphen pairs are declared aliases) and the 10 x 20 files carry them. Looked at as sheets, not on a device.
 - 2026-11-26: **10 x 20 TrueType, WOFF, WOFF2, PSF and Rust table** (`fonts/10x20/`), the same pixel-square outlines as the 8 x 16 font (1280 units to the em, 64 per pixel, advance 640, ascent 960, descent 320, family "ANSIapps Mono 10x20"); `buildSfnt` and the reader take a cell size, and the 8 x 16 files are byte for byte unchanged. 3 new tests read every glyph back from each file. Untested in a real engine (browser, FreeType, the Linux console).
 - 2026-11-25: **10 x 20 size for r3i6nos's theme** (`fonts/10x20/`, `docs/SIZE-10X20.md`), pending approval: every glyph carried from 8 x 16 by code (text by inserting lines so 1 pixel strokes stay 1 pixel, tiling glyphs by repeating lines so halves, box lines and seams stay exact); `ansiapps_mono10x20.h` is a drop-in for r3i6nos's `r3i6nos_mono10x20.h`, plus BDF and JSON; 5 tests. Untested in the theme or on a unit.
 

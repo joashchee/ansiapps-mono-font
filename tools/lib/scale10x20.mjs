@@ -26,7 +26,7 @@ export function expand(copies) { const m = []; copies.forEach((n, i) => { for (l
 /** Glyphs that must meet their neighbour cell (use GRID); all the rest use TEXT. */
 export function isGridCp(cp) {
   return (cp >= 0x2300 && cp <= 0x23FF) || (cp >= 0x2500 && cp <= 0x25FF) || (cp >= 0x2800 && cp <= 0x28FF)
-    || (cp >= 0xE0A0 && cp <= 0xE0D7) || (cp >= 0x1CC00 && cp <= 0x1CEBF) || (cp >= 0x1FB00 && cp <= 0x1FBFF) || cp >= 0xF0000;
+    || (cp >= 0xE0A0 && cp <= 0xE0D7) || (cp >= 0x1CC00 && cp <= 0x1CEBF) || (cp >= 0x1FB00 && cp <= 0x1FBFF) || (cp >= 0xF0B0 && cp <= 0xF0DF) || cp >= 0xF0000;
 }
 
 /** Insert a line after each listed line of a boolean grid g[y][x] (axis 'x': a column; 'y': a row). */

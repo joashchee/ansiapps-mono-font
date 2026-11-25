@@ -5,6 +5,7 @@ import { composeAccents, tickLetters, spacingMarks, DIALYTIKA_TONOS, rowStr } fr
 import { uiGlyphs } from './ui.mjs';
 import { registryUsedGlyphs } from './registryused.mjs';
 import { registryRestGlyphs } from './registryrest.mjs';
+import { missingGlyphs, rawCp437Glyphs } from './missing.mjs';
 import { eyeParts, tileParts, allNosemouthParts, chinParts, jawParts, cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts } from './portraitparts.mjs';
 
 // Letters that look the same in Latin, Cyrillic and Greek: [copy, source]. Both ends are
@@ -44,6 +45,7 @@ export function buildGlyphSet() {
   for (const g of uiGlyphs()) add(g);
   for (const g of registryUsedGlyphs()) add(g);
   for (const g of registryRestGlyphs(byCp)) add(g);
+  for (const g of missingGlyphs(byCp)) add(g);
   const eyes = eyeParts(); for (const g of eyes.glyphs) add(g);
   for (const g of tileParts()) add(g);
   for (const g of allNosemouthParts()) add(g);
@@ -111,6 +113,7 @@ export function buildGlyphSet() {
   overlay(0x472, 0x4E8, []); overlay(0x473, 0x4E9, []);        // Ѳ ѳ
   overlay(0x4B0, 0x4AE, [[8, 2], [8, 3], [8, 4]]);             // Ұ
   overlay(0x4B1, 0x4AF, [[9, 2], [9, 3], [9, 4]]);             // ұ
+  for (const g of rawCp437Glyphs(byCp)) if (!byCp.has(g.cp)) add(g);
   const stillMissing = missing.filter(([cp]) => !byCp.has(cp));
   const notdef = makeGlyph(-1, (() => { const r = emptyRows(); for (let y = 3; y <= 12; y++) r[y] = (y === 3 || y === 12) ? 0b11111100 : 0b10000100; return r; })(), { name: '.notdef', source: 'build:notdef' });
   const list = [...byCp.values()].sort((a, b) => a.cp - b.cp);

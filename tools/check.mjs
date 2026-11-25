@@ -17,7 +17,7 @@ export const CONFUSABLE_MIN = 4; // pixels of difference, in the 8 x 16 source; 
 
 export { CONFUSABLES };
 // documented identical pairs (a glyph deliberately drawn the same)
-const ALIASES = [[0x20, 0xA0], [0x2D, 0xAD], [0xD0, 0x110], [0x2502, 0x1FB72], [0xAF, 0x2C9], [0xB4, 0x384]];
+const ALIASES = [[0x20, 0xA0], [0x2D, 0xAD], [0xD0, 0x110], [0x2502, 0x1FB72], [0xAF, 0x2C9], [0xB4, 0x384], [0x2D, 0x2010], [0x2D, 0x2011], [0x2571, 0xE0BB], [0x2571, 0xE0BD], [0x2572, 0xE0B9], [0x2572, 0xE0BF], [0x1FB84, 0xF0A05], [0x1FB84, 0xF0A1D]];
 
 export function runChecks() {
   const R = []; // {section, status, text}
@@ -65,7 +65,7 @@ export function runChecks() {
 
   sec('collisions');
   const seen = new Map(); const dups = []; const regAlias = []; const fragAlias = [];
-  for (const g of real) { if (!inkCount(g)) continue; const k = Buffer.from(g.rows).toString('hex'); if (seen.has(k)) { const a = seen.get(k); if (a.cp >= 0x10F000 || g.cp >= 0x10F000) { regAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } const mirrorPair = (x, y) => isPart(x) && isPart(y) && x.name.replace(/\.[LR]$/, '') === y.name.replace(/\.[LR]$/, '') && x.name.slice(-2) !== y.name.slice(-2); if (mirrorPair(a, g)) continue; /* a symmetric part and its mirror are the same picture */ const frag = c => c >= 0xF0928 && c <= 0xF09FF; if (frag(a.cp) || frag(g.cp)) { fragAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } /* a tile fragment may equal another piece: identical pieces are expected */ if (!(a.source.startsWith('compose') && g.source.startsWith('compose')) && !(HOMOGLYPH_CPS.has(a.cp) && HOMOGLYPH_CPS.has(g.cp)) && !ALIASES.some(([x, y]) => x === a.cp && y === g.cp)) dups.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); } else seen.set(k, g); }
+  for (const g of real) { if (!inkCount(g)) continue; const k = Buffer.from(g.rows).toString('hex'); if (seen.has(k)) { const a = seen.get(k); if (a.cp >= 0x10F000 || g.cp >= 0x10F000) { regAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } const mirrorPair = (x, y) => isPart(x) && isPart(y) && x.name.replace(/\.[LR]$/, '') === y.name.replace(/\.[LR]$/, '') && x.name.slice(-2) !== y.name.slice(-2); if (mirrorPair(a, g)) continue; /* a symmetric part and its mirror are the same picture */ const frag = c => c >= 0xF0928 && c <= 0xF09FF; if ((g.cp >= 0xF000 && g.cp <= 0xF0FF) || (a.cp >= 0xF000 && a.cp <= 0xF0FF)) continue; /* U+F000 + byte: the raw code page 437 addressing is a copy of the picture on purpose */ if (frag(a.cp) || frag(g.cp)) { fragAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } /* a tile fragment may equal another piece: identical pieces are expected */ if (!(a.source.startsWith('compose') && g.source.startsWith('compose')) && !(HOMOGLYPH_CPS.has(a.cp) && HOMOGLYPH_CPS.has(g.cp)) && !ALIASES.some(([x, y]) => x === a.cp && y === g.cp)) dups.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); } else seen.set(k, g); }
   line(dups.length ? 'FAIL' : 'PASS', dups.length ? `duplicate bitmaps: ${dups.join(' ')}` : 'no two glyphs share a bitmap (documented aliases aside)');
   if (regAlias.length) line('INFO', `registry names that share one picture with another name (allowed: the registry names a role, not a shape): ${regAlias.join(' ')}`);
   if (fragAlias.length) line("INFO", `tile fragments that equal another glyph or fragment (allowed: a piece of a picture): ${fragAlias.length} pairs`);

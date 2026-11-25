@@ -4178,80 +4178,8 @@
    }
   },
   {
-   "name": "portrait.cheek.w2_a.L",
-   "codePoint": 986496,
-   "family": "cheek",
-   "kind": "cheek.L.a",
-   "edges": {
-    "top": "paper_to_ink@2",
-    "right": "ink",
-    "bottom": "paper_to_ink@2",
-    "left": "paper"
-   },
-   "joiner": true,
-   "joins": {
-    "bottom": {
-     "cheek.L.a": [
-      "portrait.cheek.t2_4_a.L",
-      "portrait.cheek.t3_5_a.L",
-      "portrait.cheek.w2_a.L",
-      "portrait.cheek.w3_a.L",
-      "portrait.cheek.w4_a.L"
-     ]
-    }
-   }
-  },
-  {
-   "name": "portrait.cheek.w3_a.L",
-   "codePoint": 986497,
-   "family": "cheek",
-   "kind": "cheek.L.a",
-   "edges": {
-    "top": "paper_to_ink@3",
-    "right": "ink",
-    "bottom": "paper_to_ink@3",
-    "left": "paper"
-   },
-   "joiner": true,
-   "joins": {
-    "bottom": {
-     "cheek.L.a": [
-      "portrait.cheek.t2_4_a.L",
-      "portrait.cheek.t3_5_a.L",
-      "portrait.cheek.w2_a.L",
-      "portrait.cheek.w3_a.L",
-      "portrait.cheek.w4_a.L",
-      "portrait.cheek.w5_a.L"
-     ]
-    }
-   }
-  },
-  {
-   "name": "portrait.cheek.w5_a.L",
-   "codePoint": 986498,
-   "family": "cheek",
-   "kind": "cheek.L.a",
-   "edges": {
-    "top": "paper_to_ink@5",
-    "right": "ink",
-    "bottom": "paper_to_ink@5",
-    "left": "paper"
-   },
-   "joiner": true,
-   "joins": {
-    "bottom": {
-     "cheek.L.a": [
-      "portrait.cheek.t3_5_a.L",
-      "portrait.cheek.w3_a.L",
-      "portrait.cheek.w4_a.L",
-      "portrait.cheek.w5_a.L"
-     ]
-    }
-   }
-  },
-  {
    "name": "portrait.cheek.t2_4_a.L",
-   "codePoint": 986499,
+   "codePoint": 986496,
    "family": "cheek",
    "kind": "cheek.L.a",
    "edges": {
@@ -4276,7 +4204,7 @@
   },
   {
    "name": "portrait.cheek.t3_5_a.L",
-   "codePoint": 986500,
+   "codePoint": 986497,
    "family": "cheek",
    "kind": "cheek.L.a",
    "edges": {
@@ -4299,7 +4227,7 @@
   },
   {
    "name": "portrait.cheek.blush_b.L",
-   "codePoint": 986501,
+   "codePoint": 986498,
    "family": "cheek",
    "kind": "cheek.L.b",
    "edges": {
@@ -4312,7 +4240,7 @@
   },
   {
    "name": "portrait.cheek.dimple_b.L",
-   "codePoint": 986502,
+   "codePoint": 986499,
    "family": "cheek",
    "kind": "cheek.L.b",
    "edges": {
@@ -4325,7 +4253,7 @@
   },
   {
    "name": "portrait.cheek.freckles_b.L",
-   "codePoint": 986503,
+   "codePoint": 986500,
    "family": "cheek",
    "kind": "cheek.L.b",
    "edges": {
@@ -4338,7 +4266,7 @@
   },
   {
    "name": "portrait.cheek.wrinkle_b.L",
-   "codePoint": 986504,
+   "codePoint": 986501,
    "family": "cheek",
    "kind": "cheek.L.b",
    "edges": {
@@ -4351,7 +4279,7 @@
   },
   {
    "name": "portrait.cheek.scar_b.L",
-   "codePoint": 986505,
+   "codePoint": 986502,
    "family": "cheek",
    "kind": "cheek.L.b",
    "edges": {
@@ -4364,7 +4292,7 @@
   },
   {
    "name": "portrait.cheek.cheekbone_b.L",
-   "codePoint": 986506,
+   "codePoint": 986503,
    "family": "cheek",
    "kind": "cheek.L.b",
    "edges": {
@@ -4377,7 +4305,7 @@
   },
   {
    "name": "portrait.cheek.stubble_b.L",
-   "codePoint": 986507,
+   "codePoint": 986504,
    "family": "cheek",
    "kind": "cheek.L.b",
    "edges": {
@@ -4390,7 +4318,7 @@
   },
   {
    "name": "portrait.cheek.t2_4_a.R",
-   "codePoint": 986508,
+   "codePoint": 986505,
    "family": "cheek",
    "kind": "cheek.R.a",
    "edges": {
@@ -4415,7 +4343,7 @@
   },
   {
    "name": "portrait.cheek.t3_5_a.R",
-   "codePoint": 986509,
+   "codePoint": 986506,
    "family": "cheek",
    "kind": "cheek.R.a",
    "edges": {
@@ -4438,7 +4366,7 @@
   },
   {
    "name": "portrait.cheek.blush_b.R",
-   "codePoint": 986510,
+   "codePoint": 986507,
    "family": "cheek",
    "kind": "cheek.R.b",
    "edges": {
@@ -4451,7 +4379,7 @@
   },
   {
    "name": "portrait.cheek.dimple_b.R",
-   "codePoint": 986511,
+   "codePoint": 986508,
    "family": "cheek",
    "kind": "cheek.R.b",
    "edges": {
@@ -4464,7 +4392,7 @@
   },
   {
    "name": "portrait.cheek.freckles_b.R",
-   "codePoint": 986512,
+   "codePoint": 986509,
    "family": "cheek",
    "kind": "cheek.R.b",
    "edges": {
@@ -4477,7 +4405,7 @@
   },
   {
    "name": "portrait.cheek.wrinkle_b.R",
-   "codePoint": 986513,
+   "codePoint": 986510,
    "family": "cheek",
    "kind": "cheek.R.b",
    "edges": {
@@ -4490,7 +4418,7 @@
   },
   {
    "name": "portrait.cheek.scar_b.R",
-   "codePoint": 986514,
+   "codePoint": 986511,
    "family": "cheek",
    "kind": "cheek.R.b",
    "edges": {
@@ -4503,7 +4431,7 @@
   },
   {
    "name": "portrait.cheek.cheekbone_b.R",
-   "codePoint": 986515,
+   "codePoint": 986512,
    "family": "cheek",
    "kind": "cheek.R.b",
    "edges": {
@@ -4516,7 +4444,7 @@
   },
   {
    "name": "portrait.cheek.stubble_b.R",
-   "codePoint": 986516,
+   "codePoint": 986513,
    "family": "cheek",
    "kind": "cheek.R.b",
    "edges": {
@@ -13860,6 +13788,57 @@
    "joiner": false
   },
   {
+   "name": "portrait.cheek.w2_a.L",
+   "codePoint": 129930,
+   "alias": true,
+   "family": "cheek",
+   "kind": "cheek.L.a",
+   "edges": {
+    "top": "paper_to_ink@2",
+    "right": "ink",
+    "bottom": "paper_to_ink@2",
+    "left": "paper"
+   },
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L"
+     ]
+    }
+   }
+  },
+  {
+   "name": "portrait.cheek.w3_a.L",
+   "codePoint": 129929,
+   "alias": true,
+   "family": "cheek",
+   "kind": "cheek.L.a",
+   "edges": {
+    "top": "paper_to_ink@3",
+    "right": "ink",
+    "bottom": "paper_to_ink@3",
+    "left": "paper"
+   },
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t2_4_a.L",
+      "portrait.cheek.t3_5_a.L",
+      "portrait.cheek.w2_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w5_a.L"
+     ]
+    }
+   }
+  },
+  {
    "name": "portrait.cheek.w4_a.L",
    "codePoint": 9616,
    "alias": true,
@@ -13878,6 +13857,30 @@
       "portrait.cheek.t2_4_a.L",
       "portrait.cheek.t3_5_a.L",
       "portrait.cheek.w2_a.L",
+      "portrait.cheek.w3_a.L",
+      "portrait.cheek.w4_a.L",
+      "portrait.cheek.w5_a.L"
+     ]
+    }
+   }
+  },
+  {
+   "name": "portrait.cheek.w5_a.L",
+   "codePoint": 129928,
+   "alias": true,
+   "family": "cheek",
+   "kind": "cheek.L.a",
+   "edges": {
+    "top": "paper_to_ink@5",
+    "right": "ink",
+    "bottom": "paper_to_ink@5",
+    "left": "paper"
+   },
+   "joiner": true,
+   "joins": {
+    "bottom": {
+     "cheek.L.a": [
+      "portrait.cheek.t3_5_a.L",
       "portrait.cheek.w3_a.L",
       "portrait.cheek.w4_a.L",
       "portrait.cheek.w5_a.L"
@@ -14376,7 +14379,7 @@
   },
   {
    "name": "portrait.hairside.long_b.L",
-   "codePoint": 986496,
+   "codePoint": 129930,
    "alias": true,
    "family": "hairside",
    "kind": "hairside.L.b",
@@ -14414,7 +14417,7 @@
   },
   {
    "name": "portrait.hairside.straight_b.L",
-   "codePoint": 986497,
+   "codePoint": 129929,
    "alias": true,
    "family": "hairside",
    "kind": "hairside.L.b",
