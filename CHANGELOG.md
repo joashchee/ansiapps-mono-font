@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-11-25: Plane 15 walls and barriers block U+F0100-F011D drafted (30 of the 325 IDs, `src/glyphs/game-walls.glyphs`), pending approval. 1282 glyphs, 0 FAIL.
+
 - 2026-11-25: fixed a crash in the new Font Browser (found on the Mac: pressing T to open the Text page trapped in `Canvas.rect`, which built a reversed range when a glyph was wholly past the right edge of the 640-pixel screen). `rect` now clips. All 14 pages and the main menu, Keymap and theme dialogs were then drawn headlessly with `--shot` without a trap; the Text page's long lines are cut at the screen edge by design.
 
 - 2026-11-25: the Font Browser now follows r3i6nos: the r3i6nos-ansiapps theme (a 640 x 480 screen of 64 x 24 cells of 10 x 20, the 13 bundled colour themes, top bar, reply, prompt and status rows, list dialogs) and its input map (keyboard column: W A S D and arrows, I J K L, T for the next panel with Q and O held for first and previous, Q + O or backquote for the main menu, E + U or backslash for the contextual menu, O held to page; no key quits; Quit is in the main menu). Pages are panels; the main menu has About, Colour theme, Keymap (help and test), Device report, Rec demo (not built) and Quit. The Game glyphs page now shows the Plane 15 glyphs. `L` (mark looked) is now Start (H). Compiles with swiftc, `--report` gives 0 FAIL, and `--shot` draws pages headlessly (looked at: Glyphs and the menu, fine). The window itself is untested; the R36S port is a roadmap item.
