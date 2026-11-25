@@ -11,7 +11,7 @@ import { toBdf, toPsf2, toPcf, toRust, toJson } from './lib/bitmapfmt.mjs';
 import { sidecar, isPart } from './lib/portrait.mjs';
 
 export function buildAll() {
-  const { glyphs, missing } = buildGlyphSet();
+  const { glyphs, missing, aliases } = buildGlyphSet();
   const ttf = buildSfnt(glyphs);
   const files = {
     'AnsiappsMono-Regular.ttf': ttf,
@@ -22,10 +22,10 @@ export function buildAll() {
     'AnsiappsMono-Regular.psf': toPsf2(glyphs),
     'ansiapps_mono.rs': toRust(glyphs),
     'ansiapps-mono.json': toJson(glyphs, g => g.name),
-    'portrait-glyphs.json': Buffer.from(JSON.stringify(sidecar(glyphs.filter(g => g.cp >= 0 && isPart(g))), null, 1) + '\n'),
+    'portrait-glyphs.json': Buffer.from(JSON.stringify(sidecar([...glyphs.filter(g => g.cp >= 0 && isPart(g)), ...aliases]), null, 1) + '\n'),
     'specimen.html': Buffer.from(specimenHtml()),
   };
-  return { files, glyphs, missing };
+  return { files, glyphs, missing, aliases };
 }
 
 if (import.meta.url === 'file://' + process.argv[1]) {

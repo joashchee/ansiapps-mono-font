@@ -115,9 +115,8 @@ has the principles each item serves.
 - [x] Jaw contours approved by the maintainer (2026-11-25): 12 forms, 48 glyphs, U+F0A00-F0A2F. His caveat: a jaw broader than the cheeks above looks
   awkward. Done: the taper rule (a jaw may not be broader than the part above it), tested on synthetic parts (`docs/PORTRAIT-PARTS.md`,
   "Face width"); it applies once the cheeks are parts.
-- [ ] [M] The cheek family, two tiers: the outer cell is the face's edge (a silhouette, at columns 2, 4 and 5 so every jaw has a cheek it may sit under) and the inner cell
-  carries cheek marks (blush, dimple, freckles, wrinkle, scar, cheekbone). Needs the per-tier colour model, already in the checks.
-- [ ] [M] Next families, a batch each and each approved before the next: sides and neck, then hair (rows 0 and 1 for the low-eyes layout too)
+- [x] Cheeks approved by the maintainer (2026-11-25): 6 outer face edges and 7 inner cheek marks, 26 named parts, 21 new glyphs, U+F0D80-F0D94; five edges are aliases of block elements.
+- [ ] [M] Next families, a batch each and each approved before the next: sides and neck (ears attach to the cheek edge: cheek edges with an attachment strip), then hair (rows 0 and 1 for the low-eyes layout too)
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
   approved them as the targets. The gap between left and right is what the supplementary glyphs and the

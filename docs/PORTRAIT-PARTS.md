@@ -42,11 +42,11 @@ jaw, jaw, neck). A part is one cell glyph with a foreground and background colou
 | Nose and mouth (the high-mouth layout, adopted 2026-11-25) | **4 noses (small, wide, pointed, upturned) x 7 mouths (neutral, smile, grin, frown, open, smirk, tusks) = 28 products**, composed from the approved nose and mouth tiles: **drawn 2026-11-25** (built, `portrait.nosemouth.<nose>_<mouth>.L/.R`) | **56** | U+F0E40-F0E77. The long nose was dropped: cut to the eight rows the cell allows it is the small nose. The standard layout keeps the separate nose and mouth rows |
 | Chin (row 3 of the high-mouth layout) | **7 chin lines (round, square, pointed, cleft, double, soft, jagged)**, a line on skin: ink a **soft skin shade**, lighter than the dark line colour of the eyes and the mouth, so the line does not read as a second mouth; two colours; **drawn 2026-11-25** (`src/portrait/chin.tiles`, `portrait.chin.<chin>.L/.R`). The collar and neck lines first drawn were removed at the maintainer's request (they distracted) | **14** | U+F0E80-F0E8D. Rows 3-10. The face's outline and the backdrop are the jaw parts' business; a collar, if wanted, is the neck cells' |
 | Mouth | 14 forms (neutral, smile, grin, frown, open, smirk, small, teeth, tongue, pout, bite, fangs, tusks, surprised), two cells each, **drawn 2026-11-25** (`src/portrait/mouth.tiles`); a beard-covered mouth belongs with the accessories | 28 | a 16 x 16 tile; U+F0E00-F0E1B. Ink is the lip, paper the skin; teeth and tongue are outline and ticks, since a third colour cannot share the cell |
-| Cheeks | 10 (plain, shaded, blush, dimple, freckles, wrinkle, scar, cheekbone, jowl, beard edge), each in a left and a right variant | 20 | tone is mostly colour |
+| Cheeks (two tiers, rows 1 and 2) | **6 outer face-edge cells** (`w2` `w3` `w4` `w5`, the straight edges at columns 2 to 5, and tapers `t2_4` and `t3_5`; a silhouette, skin on the backdrop) and **7 inner cheek marks** (blush, dimple, freckles, wrinkle, scar, cheekbone, stubble; a line on skin in a soft skin shade), the left side drawn and the right its mirror, **drawn 2026-11-25** (`src/portrait/cheeks.cells`, `portrait.cheek.<id>_a/_b.L/.R`) | **26 named parts, 21 new glyphs** | U+F0D80-F0D94. Five of the straight edges are exactly the existing block-element glyphs (the right half block and the left three-quarters, five-eighths, half and three-eighths blocks), so they are **aliases**: named parts in the sidecar that point at the existing glyph, adding none. Ears are the sides family's
 | Jaw (row 3, either side of the chin) | **12 contours drawn 2026-11-25** (round, oval, square, narrow, heart, long, wide, double, jowls, bearded, orc, elf): each a 16 x 16 tile of two cells, an outer half `_a` (column 1 or 6) and an inner half `_b` (column 2 or 5), the left side drawn and the right its mirror; skin on the backdrop (`src/portrait/jaw.tiles`, `portrait.jaw.<form>_a/_b.L/.R`) | **48** | U+F0A00-F0A2F. The contour is the face's lower outline sloping in from the side to the neck, whose sides are the chin tile's edges
 | Hair (row 0) | 14 styles x the top cells they need (short, fringe, long, curly, bun, mohawk, bald, hat, cap, hood, helm, afro, side-swept, braid), each a row of eight cells | about 60 | pieces repeat across styles: a dome is the same cell in several styles |
 | Sides, neck | 6 ear forms (small, big, pointed, none, hat-covered, earring) x 2 sides, 4 neck and collar forms | 16 | |
-| **Total (proposal)** | | **about 345 with the nose-and-mouth, chin and jaw families** | **under the plan's 420 to 610; the eyes count 80 because the right eye is a glyph of its own (the earlier 215 counted the 40 products once)** |
+| **Total (proposal)** | | **about 360 with the nose-and-mouth, chin, jaw and cheek families** | **under the plan's 420 to 610; the eyes count 80 because the right eye is a glyph of its own (the earlier 215 counted the 40 products once)** |
 
 Layers become products: a brow band and an eye shape are drawn as separate layers and the build emits
 every combination, so 13 pieces of drawing make 40 glyphs, as the plan describes. Drawing effort is the
@@ -115,6 +115,13 @@ edges, by form, as the column where the skin starts in the outer cell (a smaller
 round, square, double, jowls 4; oval, long 5; narrow 6; elf 7. A jaw joins a cheek whose edge is at the same column or up to two columns
 before it, so **cheek outer widths at columns 2, 4 and 5 (three widths) cover all twelve jaws**, and the broader jaws (wide, heart, orc,
 bearded) need the broadest cheek. A narrower cheek over a broader jaw is exactly the pairing that is rejected.
+
+## Aliases (added with the cheeks, 2026-11-25)
+
+A part that is the same picture as an existing glyph is not drawn again. `portrait:cheeks` returns it as an **alias**: a named part (`portrait.cheek.w4_a.L`)
+with the existing glyph's code point, listed in the sidecar `fonts/portrait-glyphs.json` with `"alias": true` and in the edge checks like any
+part, adding no glyph to the font. The duplicate-bitmap check is what found them (a straight face edge is a block element), and it stays
+strict for everything else.
 
 ## Colour models and sloped contours (added with the jaw, 2026-11-25)
 

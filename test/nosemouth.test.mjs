@@ -22,7 +22,7 @@ test('the two halves of a composite meet at the seam, the nose keeps its top row
 });
 
 test('every nose-and-mouth part passes the edge checks against the bridges in the real font', () => {
-  const { glyphs } = buildGlyphSet(), a = analyse(glyphs.filter(g => g.cp >= 0 && isPart(g)));
+  const { glyphs, aliases } = buildGlyphSet(), a = analyse([...glyphs.filter(g => g.cp >= 0 && isPart(g)), ...aliases]);
   assert.deepEqual(a.errors, []); assert.deepEqual(a.holes, []); assert.deepEqual(a.kinkedOnly, []); assert.deepEqual(a.mirrorErrors, []);
   assert.ok(a.matrix.some(m => m.a === 'bridge.L' && m.b === 'nosemouth.L' && m.compatible > 0));
 });

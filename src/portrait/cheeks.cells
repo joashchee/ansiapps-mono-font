@@ -1,0 +1,161 @@
+# Cheeks (docs/PORTRAIT-PARTS.md): two tiers per side. Single 8 x 16 cells; the left side is drawn, the right is its mirror.
+# Outer cell (_a, column 1 or 6, rows 1 and 2): the face's edge, a silhouette (skin on the backdrop), as a column of skin from an edge
+# column to the cell's right edge. Straight forms at columns 2, 3, 4 and 5 and gradual tapers (2 to 4, 3 to 5), so every jaw has a cheek it
+# may sit under (a jaw may not be broader than the part above it). Inner cell (_b, column 2, row 2, beside the nose and mouth): cheek marks,
+# a line on skin in a soft skin shade; ink stays in columns 1-6 and rows 1-14, so the edges are flat. Ears are the sides family's, not here.
+# Format: `cell cheek <id> top=<row>` then 8-column rows; a blank line ends a cell.
+
+cell cheek w2_a top=0
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+..######
+
+cell cheek w3_a top=0
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+
+cell cheek w4_a top=0
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+....####
+
+cell cheek w5_a top=0
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+.....###
+
+cell cheek t2_4_a top=0
+..######
+..######
+..######
+..######
+..######
+...#####
+...#####
+...#####
+...#####
+...#####
+...#####
+....####
+....####
+....####
+....####
+....####
+
+cell cheek t3_5_a top=0
+...#####
+...#####
+...#####
+...#####
+...#####
+....####
+....####
+....####
+....####
+....####
+....####
+.....###
+.....###
+.....###
+.....###
+.....###
+
+cell cheek blush_b top=4
+..#.#...
+...#.#..
+..#.#...
+
+cell cheek dimple_b top=5
+...#....
+..#.....
+..#.....
+...#....
+
+cell cheek freckles_b top=4
+.#...#..
+........
+...#..#.
+........
+.#...#..
+..#.....
+
+cell cheek wrinkle_b top=4
+..#.....
+..#.....
+...#....
+...#....
+....#...
+....#...
+.....#..
+
+cell cheek scar_b top=3
+.#......
+..#.....
+...#....
+....#...
+.....#..
+......#.
+
+cell cheek cheekbone_b top=5
+.###....
+...###..
+.....##.
+
+cell cheek stubble_b top=8
+.#.#.#..
+..#.#.#.
+.#.#.#..
+..#.#.#.

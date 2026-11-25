@@ -105,3 +105,35 @@ export function jawParts(base = 0xF0A00) {
   left.forEach((p, i) => { const m = mirror(p.rows); out.push(makeGlyph(base + left.length + i, m, { name: `portrait.jaw.${p.id}.R`, source: 'portrait:jaw', joiner: border(m) })); });
   return out;
 }
+
+// ---- the cheeks: single 8 x 16 cells, the outer face edge (_a) and the inner cheek marks (_b); the left side drawn, the right its mirror ----
+export function parseCells(text, file = '?') {
+  const cells = []; let cur = null; const flush = () => { if (cur) { cells.push(cur); cur = null; } };
+  for (const raw of text.split('\n')) {
+    const l = raw.trimEnd(); if (l.startsWith('#')) continue;
+    const m = /^cell\s+([a-z]+)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
+    if (m) { flush(); cur = { family: m[1], id: m[2], top: +m[3], rows: [] }; continue; }
+    if (l === '') { flush(); continue; }
+    if (!cur) throw new Error(`${file}: row outside a cell: "${l}"`);
+    if (!/^[#.]{8}$/.test(l)) throw new Error(`${file}: cell ${cur.id}: row "${l}" is not 8 columns of # and .`);
+    cur.rows.push(l);
+  }
+  flush(); for (const c of cells) if (c.top + c.rows.length > 16) throw new Error(`${file}: cell ${c.id} runs below row 15`);
+  return cells;
+}
+/**
+ * The cheek parts. A cell that is the same picture as an existing glyph (the straight face edges are the block elements) is not drawn again:
+ * it is returned as an alias, a named part that points at the existing glyph's code point. { glyphs, aliases }.
+ */
+export function cheekParts(existing = [], base = 0xF0D80) {
+  const cells = parseCells(fs.readFileSync(path.join(ROOT, 'src', 'portrait', 'cheeks.cells'), 'utf8'), 'src/portrait/cheeks.cells').filter(c => c.family === 'cheek');
+  const toRows = c => { const r = emptyRows(); c.rows.forEach((s, i) => { let v = 0; for (let k = 0; k < 8; k++) if (s[k] === '#') v |= 0x80 >> k; r[c.top + i] = v; }); return r; };
+  const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01)), glyphs = [], aliases = [];
+  const same = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]), find = rows => existing.find(g => g.cp < 0xE000 && !isPartName(g.name) && same(g.rows, rows));
+  let n = 0;
+  const add = (name, rows) => { const e = find(rows); if (e) aliases.push({ name, cp: e.cp, rows, joiner: border(rows), alias: true }); else glyphs.push(makeGlyph(base + n++, rows, { name, source: 'portrait:cheeks', joiner: border(rows) })); };
+  for (const c of cells) add(`portrait.cheek.${c.id}.L`, toRows(c));
+  for (const c of cells) add(`portrait.cheek.${c.id}.R`, mirror(toRows(c)));
+  return { glyphs, aliases };
+}
+const isPartName = name => typeof name === 'string' && name.startsWith('portrait.');

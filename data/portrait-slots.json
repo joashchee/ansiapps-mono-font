@@ -14,22 +14,22 @@
       ],
       [
         "side.L",
-        "cheek.L",
+        "cheek.L.a",
         "eye.L",
         "bridge.L",
         "bridge.R",
         "eye.R",
-        "cheek.R",
+        "cheek.R.a",
         "side.R"
       ],
       [
         "side.L",
-        "cheek.L",
-        "cheek.L",
+        "cheek.L.a",
+        "cheek.L.b",
         "nosemouth.L",
         "nosemouth.R",
-        "cheek.R",
-        "cheek.R",
+        "cheek.R.b",
+        "cheek.R.a",
         "side.R"
       ],
       [
@@ -56,22 +56,22 @@
       ],
       [
         "side.L",
-        "cheek.L",
+        "cheek.L.a",
         "eye.L",
         "bridge.L",
         "bridge.R",
         "eye.R",
-        "cheek.R",
+        "cheek.R.a",
         "side.R"
       ],
       [
         "side.L",
-        "cheek.L",
-        "cheek.L",
+        "cheek.L.a",
+        "cheek.L.b",
         "nose.L",
         "nose.R",
-        "cheek.R",
-        "cheek.R",
+        "cheek.R.b",
+        "cheek.R.a",
         "side.R"
       ],
       [
@@ -127,10 +127,25 @@
       "sided": true,
       "mirrored": true,
       "colour": {
-        "ink": "skin shade",
-        "paper": "skin"
+        "a": {
+          "ink": "skin",
+          "paper": "backdrop"
+        },
+        "b": {
+          "ink": "skin shade (soft)",
+          "paper": "skin"
+        }
       },
-      "model": "line"
+      "model": "line",
+      "tiers": [
+        "a",
+        "b"
+      ],
+      "tierModel": {
+        "a": "silhouette",
+        "b": "line"
+      },
+      "edgeStep": 2
     },
     "jaw": {
       "sided": true,

@@ -23,7 +23,7 @@ export function runChecks() {
   const R = []; // {section, status, text}
   const sec = n => { R.push({ sec: n }); };
   const line = (s, t) => R.push({ s, t });
-  const { files, glyphs, missing } = buildAll();
+  const { files, glyphs, missing, aliases } = buildAll();
   const real = glyphs.filter(g => g.cp >= 0);
   const byCp = new Map(real.map(g => [g.cp, g]));
   const gOf = ch => byCp.get(ch.codePointAt(0));
@@ -152,7 +152,7 @@ export function runChecks() {
   line('SKIP', 'WOFF2 tables are the same payload as the TrueType (see the build test); real WOFF2 consumers untested');
 
   sec('portrait parts');
-  { const parts = real.filter(isPart), a = analyseParts(parts), nm = (arr, n = 6) => arr.slice(0, n).join('; ') + (arr.length > n ? `; and ${arr.length - n} more` : '');
+  { const parts = [...real.filter(isPart), ...aliases], a = analyseParts(parts), nm = (arr, n = 6) => arr.slice(0, n).join('; ') + (arr.length > n ? `; and ${arr.length - n} more` : '');
     if (!parts.length) line('SKIP', 'no portrait parts are drawn yet (docs/PORTRAIT-PARTS.md): the edge-profile checks below pass on none; test/portrait-edges.test.mjs runs them on synthetic parts');
     else {
       line(a.errors.length ? 'FAIL' : 'PASS', a.errors.length ? `parts with a bad name: ${nm(a.errors)}` : `${parts.length} parts, every name is portrait.<family>.<id>[.L|.R] for a known family`);
