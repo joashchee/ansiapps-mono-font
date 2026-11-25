@@ -44,9 +44,9 @@ jaw, jaw, neck). A part is one cell glyph with a foreground and background colou
 | Mouth | 14 forms (neutral, smile, grin, frown, open, smirk, small, teeth, tongue, pout, bite, fangs, tusks, surprised), two cells each, **drawn 2026-11-25** (`src/portrait/mouth.tiles`); a beard-covered mouth belongs with the accessories | 28 | a 16 x 16 tile; U+F0E00-F0E1B. Ink is the lip, paper the skin; teeth and tongue are outline and ticks, since a third colour cannot share the cell |
 | Cheeks (two tiers, rows 1 and 2) | **6 outer face-edge cells** (`w2` `w3` `w4` `w5`, the straight edges at columns 2 to 5, and tapers `t2_4` and `t3_5`; a silhouette, skin on the backdrop) and **7 inner cheek marks** (blush, dimple, freckles, wrinkle, scar, cheekbone, stubble; a line on skin in a soft skin shade), the left side drawn and the right its mirror, **drawn 2026-11-25** (`src/portrait/cheeks.cells`, `portrait.cheek.<id>_a/_b.L/.R`) | **26 named parts, 21 new glyphs** | U+F0D80-F0D94. Five of the straight edges are exactly the existing block-element glyphs (the right half block and the left three-quarters, five-eighths, half and three-eighths blocks), so they are **aliases**: named parts in the sidecar that point at the existing glyph, adding none. Ears are the sides family's
 | Jaw (row 3, either side of the chin) | **12 contours drawn 2026-11-25** (round, oval, square, narrow, heart, long, wide, double, jowls, bearded, orc, elf): each a 16 x 16 tile of two cells, an outer half `_a` (column 1 or 6) and an inner half `_b` (column 2 or 5), the left side drawn and the right its mirror; skin on the backdrop (`src/portrait/jaw.tiles`, `portrait.jaw.<form>_a/_b.L/.R`) | **48** | U+F0A00-F0A2F. The contour is the face's lower outline sloping in from the side to the neck, whose sides are the chin tile's edges
-| Hair (row 0) | 14 styles x the top cells they need (short, fringe, long, curly, bun, mohawk, bald, hat, cap, hood, helm, afro, side-swept, braid), each a row of eight cells | about 60 | pieces repeat across styles: a dome is the same cell in several styles |
-| Sides, neck | 6 ear forms (small, big, pointed, none, hat-covered, earring) x 2 sides, 4 neck and collar forms | 16 | |
-| **Total (proposal)** | | **about 360 with the nose-and-mouth, chin, jaw and cheek families** | **under the plan's 420 to 610; the eyes count 80 because the right eye is a glyph of its own (the earlier 215 counted the 40 products once)** |
+| Hair and headgear (row 0, the top of the head) | **8 styles drawn 2026-11-25**: `dome`, `round` (a wide mass), `flat`, `tall` (a crest), `bun`, `bald` (a skin dome: ink is the skin), `hat` (a brimmed cap) and `helm`; each four cells, columns 0 to 3 (`_a` to `_d`), the right half its mirror (`src/portrait/hair.cells`, `portrait.hair.<style>_<a-d>.L/.R`, U+F0F40). Ink is the hair, hat or helm colour, paper the backdrop. A blank cell is not a part, an all-ink cell is the full block, and a cell equal to another style's is an alias of it | **about 46 new glyphs** (54 named parts) | A style is four cells chosen together: their edges join (12 to 41 of 64 pairs per seam), so mixing a dome's centre with a flat top's side is possible where the contours meet. The headgear for the low-eyes layout (rows 0 and 1) is not drawn. Hair hanging beside the face was tried and not pursued |
+| Sides (columns 0 and 7, rows 1 to 3): hair styles, not ears (maintainer, 2026-11-25) | **7 hanging-hair forms** (bob, long, wave, straight, curly, puff, flip): `portrait.hairside.<form>_a/_b.L/.R` for rows 1 and 2 and `portrait.hairend.<form>.L/.R` for the bottom corner (`src/portrait/hairside.cells`, U+F1000); the cheek (and, for hair that passes the jaw, the jaw) cells beside them take the hair colour. **Ears were dropped** except the elf's `pointed` ear (and its 12 cheek edges with an ear attachment): an ear's root is as long as the gap to the face edge, so every ear juts out that many pixels more than it is drawn, and the maintainer found them still sticking out. A face with no hanging hair has no ears | **about 42 hair-side glyphs, 4 pointed-ear glyphs, 24 cheek-ear glyphs** | Hair beside the face was approved ("much better with more hair styling") |
+| **Total (proposal)** | | **about 440 with the nose-and-mouth, chin, jaw, cheek, side and hair families** | **under the plan's 420 to 610; the eyes count 80 because the right eye is a glyph of its own (the earlier 215 counted the 40 products once)** |
 
 Layers become products: a brow band and an eye shape are drawn as separate layers and the build emits
 every combination, so 13 pieces of drawing make 40 glyphs, as the plan describes. Drawing effort is the
@@ -115,6 +115,52 @@ edges, by form, as the column where the skin starts in the outer cell (a smaller
 round, square, double, jowls 4; oval, long 5; narrow 6; elf 7. A jaw joins a cheek whose edge is at the same column or up to two columns
 before it, so **cheek outer widths at columns 2, 4 and 5 (three widths) cover all twelve jaws**, and the broader jaws (wide, heart, orc,
 bearded) need the broadest cheek. A narrower cheek over a broader jaw is exactly the pairing that is rejected.
+
+## Colour rules (2026-11-25)
+
+**Hair must not be too close to the skin tone** (maintainer): hair that is close to the skin stops reading as hair and the head looks very fat, strange, or like a monster.
+`data/portrait-slots.json` has `colourRules.hairVsSkin.minDeltaE` (20, CIE Lab delta E 1976 between the hair and the skin of the same portrait), `tools/lib/portraitcolour.mjs` measures it
+(`deltaE`, `hairOk`) and can move a hair colour toward black or white until it passes (`fixHair`), and the sidecar carries the rule for the maker. The measured palettes: black, brown, red, blue, green
+and grey pass on most skin tones; white on very pale skin (delta E 17 and 13), brown on the darkest (8) and tan on tan (1 to 18) fail. The context sheets apply it (two portraits whose sampled hair was skin
+now get dark brown). `test/portrait-colour.test.mjs` covers it. The same rule would apply to a hat or helm colour against the skin, and to any part whose colour is meant to stand apart from the skin.
+
+## Hair beside the face, built (2026-11-25, after the maintainer's remarks)
+
+After the hair tops the maintainer noted that the portraits were getting masculine and that, with no hair falling down, the ears stick out horizontally; the earlier
+hair extension test was "weird" because it was blocks. Done: `src/portrait/hairside.cells` draws **hanging hair with outlines**: three forms (`bob`, `long`, `wave`), each a cell for row 1
+(`portrait.hairside.<form>_a.L/.R`), one for row 2 (`_b`) and an end in the bottom corner (`portrait.hairend.<form>.L/.R`), U+F1000. The outer contour bulges near the ears and tucks
+in below; the hair runs to the cell's right edge where it meets the face. The cheek edge cells beside it take the hair colour as their paper (and the jaw cells too, for hair that
+passes the jaw: long and wave), so the hair meets the face with no gap; that colour rule is recorded in the slots (`fills`). A grid cell may now hold more than one kind (an ear
+or a hanging hair piece: `["side.L.a", "hairside.L.a"]`). **A close-set ear** (`close`) was added for faces with no hair over the ears. **The overhang limit was raised to 12 pixels**
+("hair can be wider than the top of the brow"). In `portrait/builder-in-context.png` the bob, long and wave faces now read very differently from the short-haired ones.
+
+What would still make the set less masculine, not yet drawn: **fuller and bow-shaped lips** among the mouths, **more lash and brow forms** (the lashed and flicked eyes exist), a **fringe**
+(hair in row 1 over the brow, which wants the low-eyes layout), a **ponytail or hair tied up** at the side, and **earrings** (a third colour: an accessories part).
+
+## Hair over the face: the overhang rule (added with the hair top, 2026-11-25)
+
+Hair is drawn over the face, so it has the same awkwardness as the jaw the other way: hair narrower than the face under it leaves the face sticking
+out. `data/portrait-slots.json` gives the hair family an `overhang` (over the cheeks and sides, at most 12 pixels since the maintainer's note that hair can be wider than the brow): the first ink column of the hair's bottom edge
+must be at or before the cheek edge's, by at most 5 (a sideburn or a bouffant); no ink at the bottom edge puts no constraint. It is read from the right on the right
+side, tested on synthetic parts, and every hair part must have at least one cheek edge it may sit over. A face wider than the hair above it is what is rejected.
+
+## Hair beside the face: tested (2026-11-25)
+
+`tools/portrait/hair-extension-test.mjs` (`portrait/hair-extension-test.png`) tests whether hair can hang beside the face with the parts that exist.
+It can. A cell's colours are free, so (1) the **paper colour of the cheek and jaw edge cells** is set to the hair colour, which turns the backdrop
+beside the face into hair with no new glyph, and (2) the **side cells** (columns 0 and 7) are filled with hair (a full block in the hair colour). Four
+lengths were tried on faces assembled from parts: none, to the chin line (rows 1 and 2), to the shoulders (row 3 too, ending square) and to the shoulders
+tapering. Faces framed by hair (red, black, brown) read well. What hair would still need as parts: the **ends** in the bottom corner cells (a taper, a flick, a curl;
+the neck kind in the grids is where they go, silhouette hair on the backdrop, replacing the dropped shoulder wedges) and the **top** (rows 0 and 1: the cap, fringe, hats and
+helms), not the sides. The row 3 cells beside the jaw show nothing but the backdrop and hair, so a hair end is one silhouette part per side.
+
+## Parts are checked at each position (added with the ears, 2026-11-25)
+
+A kind can occupy more than one cell with different neighbours: the cheek edge is in rows 1 and 2, beside the upper and the lower ear. The check
+therefore tries each part at each grid position where it can sit (its kind matches; an id with `_eu_` sits only at the top of a run of its kind,
+`_el_` only below one) and requires, at that position, a partner for every edge that is not flat and meets the same colour model. A part passes if it
+works at one position. A plain cheek edge cannot sit beside an ear and an ear-attachment edge cannot sit beside no ear: a test covers both.
+`#` comments in the cell and tile files are `# ` (with a space): a row of all ink starts with `#` too, which the first version of the parser skipped.
 
 ## Aliases (added with the cheeks, 2026-11-25)
 

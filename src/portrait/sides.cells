@@ -1,0 +1,31 @@
+# Sides (docs/PORTRAIT-PARTS.md): ears, the cells in columns 0 and 7 of rows 1 and 2. Single 8 x 16 cells; the left side is drawn, the right its mirror.
+# Ears (family side, silhouette: skin on the backdrop) come in two tiers because an ear straddles the boundary between rows 1 and 2:
+# `_a` is the cell in row 1 (the ear's top, its attach rows 11-15) and `_b` the cell in row 2 (its lower part, attach rows 0-3). Every ear
+# has ink on its right edge (column 7) on exactly those rows, which meets a cheek edge with an ear attachment (cheek-ears.cells); the bottom
+# of the _a cell equals the top of the _b cell, so an ear's two halves join. No ear is the empty cell. Ink stays off column 0.
+# Redrawn 2026-11-25 at the maintainer's look ("awkward when they extend out like mushrooms"): the first small and big ears were fat
+# blobs of one width. Now each ear is an outline that curves out and back in: `simple` is one curve (the helix), `small` and `big` add a
+# second curve for the lobe, which narrows then swells and tapers; `pointed` (kept, "ok") is the elf's; `close` lies tight to the head (added after "the ears are sticking out horizontally" when no hair covers them). The shoulder wedges were dropped.
+# Format: `cell side <id> top=<row>` then 8-column rows; a blank line ends a cell.
+
+# Dropped 2026-11-25 (the maintainer: the ears still stick out too much, and the sides are better spent on hair styles): `simple`, `small`, `big` and `close`. An ear's root
+# is as long as the gap to the face edge, so any ear on a face of edge column c juts out c pixels more than it is drawn. Only the elf's `pointed` ear ("ok") stays.
+
+cell side pointed_a top=7
+.#......
+.##.....
+..##....
+..###...
+...#####
+...#####
+....####
+....####
+.....###
+
+
+cell side pointed_b top=0
+.....###
+.....###
+......##
+.......#
+

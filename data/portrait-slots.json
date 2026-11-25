@@ -3,86 +3,122 @@
   "layouts": {
     "high": [
       [
-        "hair",
-        "hair",
-        "hair",
-        "hair",
-        "hair",
-        "hair",
-        "hair",
-        "hair"
+        "hair.L.a",
+        "hair.L.b",
+        "hair.L.c",
+        "hair.L.d",
+        "hair.R.d",
+        "hair.R.c",
+        "hair.R.b",
+        "hair.R.a"
       ],
       [
-        "side.L",
+        [
+          "side.L.a",
+          "hairside.L.a"
+        ],
         "cheek.L.a",
         "eye.L",
         "bridge.L",
         "bridge.R",
         "eye.R",
         "cheek.R.a",
-        "side.R"
+        [
+          "side.R.a",
+          "hairside.R.a"
+        ]
       ],
       [
-        "side.L",
+        [
+          "side.L.b",
+          "hairside.L.b"
+        ],
         "cheek.L.a",
         "cheek.L.b",
         "nosemouth.L",
         "nosemouth.R",
         "cheek.R.b",
         "cheek.R.a",
-        "side.R"
+        [
+          "side.R.b",
+          "hairside.R.b"
+        ]
       ],
       [
-        "neck.L",
+        [
+          "neck.L",
+          "hairend.L"
+        ],
         "jaw.L.a",
         "jaw.L.b",
         "chin.L",
         "chin.R",
         "jaw.R.b",
         "jaw.R.a",
-        "neck.R"
+        [
+          "neck.R",
+          "hairend.R"
+        ]
       ]
     ],
     "standard": [
       [
-        "hair",
-        "hair",
-        "hair",
-        "hair",
-        "hair",
-        "hair",
-        "hair",
-        "hair"
+        "hair.L.a",
+        "hair.L.b",
+        "hair.L.c",
+        "hair.L.d",
+        "hair.R.d",
+        "hair.R.c",
+        "hair.R.b",
+        "hair.R.a"
       ],
       [
-        "side.L",
+        [
+          "side.L.a",
+          "hairside.L.a"
+        ],
         "cheek.L.a",
         "eye.L",
         "bridge.L",
         "bridge.R",
         "eye.R",
         "cheek.R.a",
-        "side.R"
+        [
+          "side.R.a",
+          "hairside.R.a"
+        ]
       ],
       [
-        "side.L",
+        [
+          "side.L.b",
+          "hairside.L.b"
+        ],
         "cheek.L.a",
         "cheek.L.b",
         "nose.L",
         "nose.R",
         "cheek.R.b",
         "cheek.R.a",
-        "side.R"
+        [
+          "side.R.b",
+          "hairside.R.b"
+        ]
       ],
       [
-        "neck.L",
+        [
+          "neck.L",
+          "hairend.L"
+        ],
         "jaw.L.a",
         "jaw.L.b",
         "mouth.L",
         "mouth.R",
         "jaw.R.b",
         "jaw.R.a",
-        "neck.R"
+        [
+          "neck.R",
+          "hairend.R"
+        ]
       ]
     ]
   },
@@ -163,28 +199,46 @@
       "taper": true
     },
     "hair": {
-      "sided": false,
-      "mirrored": false,
+      "sided": true,
+      "mirrored": true,
       "colour": {
-        "ink": "hair",
-        "paper": "backdrop or skin"
+        "ink": "hair, hat or (bald) skin",
+        "paper": "backdrop"
       },
-      "model": "hair"
+      "model": "hair",
+      "tiers": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "edgeStep": 2,
+      "overhang": {
+        "over": [
+          "cheek",
+          "side"
+        ],
+        "max": 12
+      }
     },
     "side": {
       "sided": true,
       "mirrored": true,
       "colour": {
-        "ink": "skin",
+        "ink": "skin (an ear)",
         "paper": "backdrop"
       },
-      "model": "silhouette"
+      "model": "silhouette",
+      "tiers": [
+        "a",
+        "b"
+      ]
     },
     "neck": {
       "sided": true,
       "mirrored": true,
       "colour": {
-        "ink": "skin shade",
+        "ink": "cloth (a shoulder)",
         "paper": "backdrop"
       },
       "model": "silhouette"
@@ -206,6 +260,45 @@
         "paper": "skin"
       },
       "model": "line"
+    },
+    "hairside": {
+      "sided": true,
+      "mirrored": true,
+      "tiers": [
+        "a",
+        "b"
+      ],
+      "model": "hair",
+      "edgeStep": 2,
+      "colour": {
+        "ink": "hair",
+        "paper": "backdrop"
+      },
+      "fills": [
+        "cheek",
+        "jaw"
+      ],
+      "note": "Hair falling beside the face, in the side cells of rows 1 and 2. The cheek edge cells beside it take the hair colour as their paper (and, for hair that passes the jaw, the jaw cells too), so the hair meets the face with no gap. jawFill lists the forms that pass the jaw, whose jaw cells also take the hair colour.",
+      "jawFill": {
+        "bob": false,
+        "flip": false,
+        "long": true,
+        "wave": true,
+        "straight": true,
+        "curly": true,
+        "puff": true
+      }
+    },
+    "hairend": {
+      "sided": true,
+      "mirrored": true,
+      "model": "hair",
+      "edgeStep": 2,
+      "colour": {
+        "ink": "hair",
+        "paper": "backdrop"
+      },
+      "note": "The ends of hanging hair, in the bottom corner cell (row 3)."
     }
   },
   "kink": {
@@ -216,5 +309,12 @@
   "_tiers": "A family with tiers has two positions in a row: jaw parts end in _a (the outer cell, column 1 or 6) or _b (the inner cell, column 2 or 5, next to the chin tile), and the kind is jaw.<side>.<tier>, so an inner half is never asked to sit beside the neck.",
   "_edgeStep": "edgeStep: how many pixels a contour's position may differ between two touching edges, for families whose contours are sloped silhouettes (jaw). Zero (the default) is the exact rule used for the line families: equal patterns pixel for pixel. The kink test still rejects a join whose slope changes by more than 'kink'.",
   "_taper": "taper: a family whose outline may narrow going down but never widen. Where a taper part sits under a part of the same colour model, the face edge at the top of the lower part must start at or inside the edge at the bottom of the upper one, by at most edgeStep pixels. A jaw broader than the cheeks above it is rejected (maintainer, 2026-11-25: 'some combinations may be awkward when the jaw is broader than the cheeks area above').",
-  "_tierModel": "A family may give its tiers different colour models with tierModel, for example the cheeks: an outer cell that is the face's edge (silhouette) and an inner cell of cheek marks (line). The jaw above all uses silhouette for both tiers."
+  "_tierModel": "A family may give its tiers different colour models with tierModel, for example the cheeks: an outer cell that is the face's edge (silhouette) and an inner cell of cheek marks (line). The jaw above all uses silhouette for both tiers.",
+  "_overhang": "overhang: a family drawn over others (hair over the cheeks and sides). Its bottom edge must not start inside the face edge of the part below: hair's first ink column, counted from the cell's left edge, is at most the cheek edge's, and at most 'max' columns before it (a sideburn or a bouffant). A hair no wider than the face under it, with the face sticking out, is rejected, the same awkwardness as a jaw broader than the cheeks.",
+  "colourRules": {
+    "hairVsSkin": {
+      "minDeltaE": 20,
+      "note": "The hair colour must differ from the skin tone of the same portrait by at least this CIE Lab delta E (1976). Hair too close to the skin stops reading as hair and the head reads as very fat, strange, or a monster (maintainer, 2026-11-25). tools/lib/portraitcolour.mjs measures it and can move a hair colour toward black or white until it passes. Measured: black, brown, red, blue, green and grey pass on most skin tones; white on very pale skin (17, 13), brown on the darkest (8) and tan on tan (1-18) fail."
+    }
+  }
 }

@@ -60,7 +60,7 @@ test('parts: names, joiners, partners, holes, kinks and mirrors', () => {
 test('the real grid has the expected neighbours and the sidecar lists every part', () => {
   const real = slots(), adj = adjacencies(real);
   assert.ok(adj.some(p => p.a === 'bridge.L' && p.b === 'bridge.R' && p.dir === 'h') && adj.some(p => p.a === 'nose.R' && p.b === 'mouth.L') === false);
-  assert.ok(adj.some(p => p.a === 'nose.L' && p.b === 'mouth.L' && p.dir === 'v') && adj.some(p => p.a === 'hair' && p.b === 'side.L' && p.dir === 'v'));
+  assert.ok(adj.some(p => p.a === 'nose.L' && p.b === 'mouth.L' && p.dir === 'v') && adj.some(p => p.a === 'hair.L.a' && p.b === 'side.L.a' && p.dir === 'v') && adj.some(p => p.a === 'hair.L.b' && p.b === 'cheek.L.a' && p.dir === 'v') && adj.some(p => p.a === 'side.L.a' && p.b === 'side.L.b' && p.dir === 'v'));
   assert.ok(adj.some(p => p.a === 'bridge.L' && p.b === 'nosemouth.L' && p.dir === 'v') && adj.some(p => p.a === 'nosemouth.L' && p.b === 'chin.L' && p.dir === 'v') && adj.some(p => p.a === 'nosemouth.L' && p.b === 'nosemouth.R' && p.dir === 'h'), 'the high layout is in the adjacency');
   const sc = sidecar([part('portrait.eye.a.L', cell((x, y) => y >= x + 4))], real);
   assert.equal(sc.parts.length, 1); assert.equal(sc.parts[0].kind, 'eye.L'); assert.equal(sc.parts[0].edges.right, 'paper_to_ink@11'); assert.equal(sc.layouts.standard.length, 4); assert.equal(sc.layouts.high.length, 4);
@@ -92,4 +92,34 @@ test('a jaw no broader than the cheeks above it joins; a broader one does not', 
   const skinTo = c => cell(x => x < c);
   const R = n => analyse([part('portrait.cheek.x_a.R', skinTo(4)), part(`portrait.jaw.y_a.R`, skinTo(n))], { ...T, grid: [['cheek.R.a'], ['jaw.R.a']] }).holes;
   assert.deepEqual(R(4), []); assert.deepEqual(R(3), []); assert.ok(R(5).length > 0, 'a right jaw broader than the cheek is rejected');
+});
+
+test('an ear is placed as a pair: the upper cheek cell only at the top of a run, the lower below it', () => {
+  const T = { grid: [['side.L.a', 'cheek.L.a'], ['side.L.b', 'cheek.L.a']], families: { side: { sided: true, tiers: ['a', 'b'], model: 'silhouette' }, cheek: { sided: true, tiers: ['a'], model: 'silhouette', edgeStep: 2 } }, kink: { maxSlopeChange: 9 } };
+  const col = (n, fn) => Uint8Array.from({ length: 16 }, (_, y) => fn(y));
+  const sideA = col(0, y => (y >= 11 ? 0x03 : 0)), sideB = col(0, y => (y <= 3 ? 0x03 : 0));         // ink on the right edge on the attach rows
+  const upper = col(0, y => (y >= 11 ? 0xFF : 0x0F)), lower = col(0, y => (y <= 3 ? 0xFF : 0x0F)), plain = col(0, () => 0x0F);
+  const ok = analyse([part('portrait.side.e_a.L', sideA), part('portrait.side.e_b.L', sideB), part('portrait.cheek.x_eu_a.L', upper), part('portrait.cheek.x_el_a.L', lower)], T);
+  assert.deepEqual(ok.holes, []);
+  // a plain cheek edge cannot take an ear: its left edge is flat, the ear's right edge is not
+  const bad = analyse([part('portrait.side.e_a.L', sideA), part('portrait.side.e_b.L', sideB), part('portrait.cheek.p_a.L', plain)], T);
+  assert.ok(bad.holes.length > 0);
+});
+
+test('hair may not be narrower than the face under it, and may overhang it by a few pixels', async () => {
+  const { overhangOk } = await import('../tools/lib/portrait.mjs');
+  const bits = c => [0, 1, 2, 3, 4, 5, 6, 7].map(i => (i >= c ? 1 : 0));    // ink from column c to the right edge
+  assert.equal(overhangOk(bits(2), bits(2), 5), true);        // as wide as the face
+  assert.equal(overhangOk(bits(1), bits(4), 5), true);        // three pixels of overhang: a sideburn
+  assert.equal(overhangOk(bits(0), bits(5), 5), true);        // five: the most
+  assert.equal(overhangOk(bits(0), bits(6), 5), false);       // six: a bouffant wider than the rule allows
+  assert.equal(overhangOk(bits(4), bits(2), 5), false);       // hair narrower than the face: the face sticks out
+  assert.equal(overhangOk([0, 0, 0, 0, 0, 0, 0, 0], bits(3), 5), true);   // no hair at the edge: no constraint
+  // the right side is read from the right
+  const rbits = c => [0, 1, 2, 3, 4, 5, 6, 7].map(i => (i < 8 - c ? 1 : 0));
+  assert.equal(overhangOk(rbits(1), rbits(4), 5, true), true); assert.equal(overhangOk(rbits(4), rbits(2), 5, true), false);
+  // in the analysis: a hair part above a cheek edge
+  const T = { grid: [['hair.L.a'], ['cheek.L.a']], families: { hair: { sided: true, tiers: ['a'], model: 'hair', overhang: { over: ['cheek'], max: 5 } }, cheek: { sided: true, tiers: ['a'], model: 'silhouette' } }, kink: { maxSlopeChange: 9 } };
+  const holes = c => analyse([part('portrait.hair.h_a.L', cell(x => x >= c)), part('portrait.cheek.k_a.L', cell(x => x >= 3))], T).holes;
+  assert.deepEqual(holes(1), []); assert.ok(holes(5).length > 0);
 });

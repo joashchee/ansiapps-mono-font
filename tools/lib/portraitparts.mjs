@@ -9,7 +9,7 @@ export function parseLayers(text, file = '?') {
   const layers = []; let cur = null;
   const flush = () => { if (cur) { layers.push(cur); cur = null; } };
   for (const raw of text.split('\n')) {
-    const l = raw.trimEnd(); if (l.startsWith('#')) continue;
+    const l = raw.trimEnd(); if (l.startsWith('# ') || l === '#') continue;   // a comment is `# ...`: a row of all ink starts with # too
     const m = /^layer\s+(eye|brow)\s+([a-z0-9]+)\s+top=(\d+)$/.exec(l);
     if (m) { flush(); cur = { kind: m[1], name: m[2], top: +m[3], rows: [] }; continue; }
     if (l === '') { flush(); continue; }
@@ -35,7 +35,7 @@ export function eyeParts(base = 0xF0C00) {
 export function parseTiles(text, file = '?') {
   const tiles = []; let cur = null; const flush = () => { if (cur) { tiles.push(cur); cur = null; } };
   for (const raw of text.split('\n')) {
-    const l = raw.trimEnd(); if (l.startsWith('#')) continue;
+    const l = raw.trimEnd(); if (l.startsWith('# ') || l === '#') continue;   // a comment is `# ...`: a row of all ink starts with # too
     const m = /^tile\s+(nose|bridge|mouth|chin|collar|jaw)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
     if (m) { flush(); cur = { family: m[1], id: m[2], top: +m[3], rows: [] }; continue; }
     if (l === '') { flush(); continue; }
@@ -110,7 +110,7 @@ export function jawParts(base = 0xF0A00) {
 export function parseCells(text, file = '?') {
   const cells = []; let cur = null; const flush = () => { if (cur) { cells.push(cur); cur = null; } };
   for (const raw of text.split('\n')) {
-    const l = raw.trimEnd(); if (l.startsWith('#')) continue;
+    const l = raw.trimEnd(); if (l.startsWith('# ') || l === '#') continue;   // a comment is `# ...`: a row of all ink starts with # too
     const m = /^cell\s+([a-z]+)\s+([a-z0-9_]+)\s+top=(\d+)$/.exec(l);
     if (m) { flush(); cur = { family: m[1], id: m[2], top: +m[3], rows: [] }; continue; }
     if (l === '') { flush(); continue; }
@@ -122,18 +122,23 @@ export function parseCells(text, file = '?') {
   return cells;
 }
 /**
- * The cheek parts. A cell that is the same picture as an existing glyph (the straight face edges are the block elements) is not drawn again:
- * it is returned as an alias, a named part that points at the existing glyph's code point. { glyphs, aliases }.
+ * Single-cell parts from a cells file: the left side drawn, the right its mirror, named portrait.<family>.<id>.L/.R. A cell that is the same picture
+ * as an existing glyph is not drawn again: it is returned as an alias, a named part that points at the existing glyph's code point. { glyphs, aliases }.
  */
-export function cheekParts(existing = [], base = 0xF0D80) {
-  const cells = parseCells(fs.readFileSync(path.join(ROOT, 'src', 'portrait', 'cheeks.cells'), 'utf8'), 'src/portrait/cheeks.cells').filter(c => c.family === 'cheek');
+export function cellParts(file, family, base, existing = []) {
+  const cells = parseCells(fs.readFileSync(path.join(ROOT, 'src', 'portrait', file), 'utf8'), 'src/portrait/' + file).filter(c => (Array.isArray(family) ? family : [family]).includes(c.family));
   const toRows = c => { const r = emptyRows(); c.rows.forEach((s, i) => { let v = 0; for (let k = 0; k < 8; k++) if (s[k] === '#') v |= 0x80 >> k; r[c.top + i] = v; }); return r; };
   const border = rows => rows[0] !== 0 || rows[15] !== 0 || rows.some(v => (v & 0x80) || (v & 0x01)), glyphs = [], aliases = [];
-  const same = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]), find = rows => existing.find(g => g.cp < 0xE000 && !isPartName(g.name) && same(g.rows, rows));
+  const same = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]), find = rows => existing.find(g => g.cp >= 0 && !(g.cp >= 0xE000 && g.cp < 0xF900) && (g.cp < 0xF0000 || isPartName(g.name)) && same(g.rows, rows));   // any glyph but the other private-use ones: the legacy blocks and an earlier portrait part included
   let n = 0;
-  const add = (name, rows) => { const e = find(rows); if (e) aliases.push({ name, cp: e.cp, rows, joiner: border(rows), alias: true }); else glyphs.push(makeGlyph(base + n++, rows, { name, source: 'portrait:cheeks', joiner: border(rows) })); };
-  for (const c of cells) add(`portrait.cheek.${c.id}.L`, toRows(c));
-  for (const c of cells) add(`portrait.cheek.${c.id}.R`, mirror(toRows(c)));
+  const add = (c, side, rows) => { const name = `portrait.${c.family}.${c.id}.${side}`, e = find(rows) || glyphs.find(g => same(g.rows, rows) && !(side === 'R' && g.name === name.replace(/\.R$/, '.L'))); if (e) aliases.push({ name, cp: e.cp, rows, joiner: border(rows), alias: true }); else glyphs.push(makeGlyph(base + n++, rows, { name, source: 'portrait:' + file.replace('.cells', ''), joiner: border(rows) })); };
+  for (const c of cells) add(c, 'L', toRows(c));
+  for (const c of cells) add(c, 'R', mirror(toRows(c)));
   return { glyphs, aliases };
 }
+export const cheekParts = (existing = []) => cellParts('cheeks.cells', 'cheek', 0xF0D80, existing);
+export const cheekEarParts = (existing = []) => cellParts('cheek-ears.cells', 'cheek', 0xF0DA0, existing);
+export const sideParts = (existing = []) => cellParts('sides.cells', ['side', 'neck'], 0xF0F00, existing);
 const isPartName = name => typeof name === 'string' && name.startsWith('portrait.');
+export const hairParts = (existing = []) => cellParts('hair.cells', 'hair', 0xF0F40, existing);
+export const hairSideParts = (existing = []) => cellParts('hairside.cells', ['hairside', 'hairend'], 0xF1000, existing);

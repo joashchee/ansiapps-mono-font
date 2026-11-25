@@ -116,7 +116,13 @@ has the principles each item serves.
   awkward. Done: the taper rule (a jaw may not be broader than the part above it), tested on synthetic parts (`docs/PORTRAIT-PARTS.md`,
   "Face width"); it applies once the cheeks are parts.
 - [x] Cheeks approved by the maintainer (2026-11-25): 6 outer face edges and 7 inner cheek marks, 26 named parts, 21 new glyphs, U+F0D80-F0D94; five edges are aliases of block elements.
-- [ ] [M] Next families, a batch each and each approved before the next: sides and neck (ears attach to the cheek edge: cheek edges with an attachment strip), then hair (rows 0 and 1 for the low-eyes layout too)
+- [x] Sides approved "for now" by the maintainer (2026-11-25): four ears (simple, small and big as curves with a lobe, pointed kept), shoulder wedges dropped; 16 side glyphs, 12 cheek edges with an ear attachment.
+- [x] Hair extension tested (2026-11-25, `portrait/hair-extension-test.png`): it works with the parts that exist, but the maintainer found it "weird", so hair hanging beside the face is not pursued.
+- [x] Hair tops looked at by the maintainer (2026-11-25): "looks ok"; hair may be wider than the brow (overhang limit raised to 12). 8 styles, 54 named parts, about 46 new glyphs.
+- [x] Hair beside the face approved (2026-11-25, "generally much better with more hair styling"); ears dropped except the elf's pointed ear, the sides given to hair styles instead.
+- [x] Seven hanging-hair forms and the hair colour rule approved by the maintainer (2026-11-25): bob, long, wave, straight, curly, puff, flip; hair must differ from the skin by a Lab delta E of 20.
+- [ ] [M] More feminine and varied options: fuller and bow-shaped lips, more lash and brow forms, a ponytail or hair tied up at the side, earrings (a third colour: accessories parts); a fringe wants the low-eyes layout.
+- [ ] [M] More headgear and the low-eyes layout's rows 0 and 1 (tall hats, helms, an afro, hair that reaches row 1), after the hair tops are approved.
 - [x] The maintainer looked at `portrait/visual-check.png` (2026-11-25): the hand-drawn and generated
   portraits (left) are far better than the same portraits drawn with the existing glyphs (right), and
   approved them as the targets. The gap between left and right is what the supplementary glyphs and the

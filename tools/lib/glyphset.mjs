@@ -3,7 +3,7 @@ import { loadSourceGlyphs, makeGlyph, emptyRows, unicodeNames } from './pixels.m
 import { blockGlyphs, brailleGlyphs, boxGlyphs, shapeGlyphs, powerlineGlyphs, legacyGlyphs, octantGlyphs } from './geom.mjs';
 import { composeAccents, tickLetters, spacingMarks, DIALYTIKA_TONOS, rowStr } from './compose.mjs';
 import { uiGlyphs } from './ui.mjs';
-import { eyeParts, tileParts, nosemouthParts, chinParts, jawParts, cheekParts } from './portraitparts.mjs';
+import { eyeParts, tileParts, nosemouthParts, chinParts, jawParts, cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts } from './portraitparts.mjs';
 
 // Letters that look the same in Latin, Cyrillic and Greek: [copy, source]. Both ends are
 // allowed to share a bitmap (tools/check.mjs reads HOMOGLYPH_CPS).
@@ -45,8 +45,8 @@ export function buildGlyphSet() {
   for (const g of nosemouthParts()) add(g);
   for (const g of chinParts()) add(g);
   for (const g of jawParts()) add(g);
-  const cheeks = cheekParts([...byCp.values()]); for (const g of cheeks.glyphs) add(g);
-  const aliases = cheeks.aliases;
+  const aliases = [];
+  for (const set of [cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts]) { const r = set([...byCp.values()]); for (const g of r.glyphs) add(g); aliases.push(...r.aliases); }
   for (const [cp, src] of HOMOGLYPHS) if (!byCp.has(cp) && byCp.get(src)) add(makeGlyph(cp, byCp.get(src).rows, { source: 'build:homoglyph', name: cp === 0xF001 ? 'WGL4 FI LIGATURE' : cp === 0xF002 ? 'WGL4 FL LIGATURE' : undefined }));
   // dotless j, and letters that do not fit a composition (drawn here from the brief)
   { const j = byCp.get(0x6A); if (j && !byCp.has(0x237)) { const r = Array.from(j.rows); for (let y = 0; y < 5; y++) r[y] = 0; add(makeGlyph(0x237, r, { source: 'compose:dotless' })); } }
