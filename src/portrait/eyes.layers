@@ -105,3 +105,57 @@ layer eye sparkle top=6
 .######.
 ..####..
 ..#.##..
+
+# More lashes and brows (2026-11-25, the maintainer asked for more lash and brow forms). Lashes sit in row 6 (above the lid) and row 11 (below the eye), so row 5 stays blank
+# between a brow and any lash. Eyes: `lashlong` long upper lashes on a round eye, `lashbottom` lashes below, `flutter` upper lashes with an outer wing lash, `dolly` a doe eye with
+# lashes above and below. Brows: `soft` a thin arch with a tapered tail, `bushy` a thick irregular brow, `sad` the inner end raised, `short` a short brow, `none` no brow at all.
+layer eye lashlong top=6
+.#.#.#..
+.######.
+..####..
+..#.##..
+..####..
+
+layer eye lashbottom top=6
+........
+.######.
+..####..
+..#.##..
+..####..
+.#.##.#.
+
+layer eye flutter top=6
+.##.#.#.
+..#####.
+...##...
+...##...
+
+layer eye dolly top=6
+.#.##.#.
+.######.
+..####..
+..#.##..
+..####..
+.#.##.#.
+
+layer brow soft top=2
+....##..
+..##..#.
+.#......
+
+layer brow bushy top=2
+.#.##.#.
+.######.
+..####..
+
+layer brow sad top=2
+.....##.
+...##...
+.##.....
+
+layer brow short top=2
+........
+..####..
+
+layer brow none top=2
+........

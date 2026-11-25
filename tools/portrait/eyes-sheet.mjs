@@ -11,8 +11,8 @@ import { SIZE } from './corpus.mjs';
 import { pngRGB } from '../lib/png.mjs';
 import { ROOT } from '../lib/pixels.mjs';
 
-const { glyphs } = buildGlyphSet(); const part = n => glyphs.find(g => g.name === n);
-const eyes = ['round', 'almond', 'narrow', 'big', 'sleepy', 'closed', 'flick', 'lashed'], brows = ['thin', 'thick', 'arched', 'flat', 'angled'];
+const { glyphs, aliases } = buildGlyphSet(); const part = n => [...glyphs, ...aliases].find(g => g.name === n);
+const eyes = ['round', 'almond', 'narrow', 'big', 'sleepy', 'closed', 'flick', 'lashed', 'doe', 'doelash', 'cat', 'sparkle', 'lashlong', 'lashbottom', 'flutter', 'dolly'], brows = ['thin', 'thick', 'arched', 'flat', 'angled', 'soft', 'bushy', 'sad', 'short', 'none'];
 const INK = [28, 22, 30], SKIN = [232, 188, 150];
 function blit(img, W, g, x, y, s, ink, paper) { for (let r = 0; r < CH; r++) for (let c = 0; c < CW; c++) { const col = (g.rows[r] >> (7 - c)) & 1 ? ink : paper; for (let dy = 0; dy < s; dy++) for (let dx = 0; dx < s; dx++) { const o = ((y + r * s + dy) * W + x + c * s + dx) * 3; img[o] = col[0]; img[o + 1] = col[1]; img[o + 2] = col[2]; } } }
 // sheet 1

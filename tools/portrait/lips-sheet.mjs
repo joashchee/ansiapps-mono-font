@@ -2,7 +2,7 @@
 // Looking at the lips and the larger eyes: (1) each of the five lips (with a small nose above it, as in a nose-and-mouth part) in the dark line
 // colour, a rose and a red, on skin; (2) faces assembled from parts with doe and cat eyes, the lips in rose or red and a pink blush: hints of makeup.
 // The nose-and-mouth cell has one ink, so the nose line takes the lip colour too.   usage: node tools/portrait/lips-sheet.mjs
-// writes portrait/lips-sheet.png and portrait/lips-in-context.png
+// writes portrait/lips-sheet.png and portrait/lips-in-context.png; with the argument `lashes`, portrait/lashes-in-context.png (the long, lower and fluttering lashes and the extra brows)
 import fs from 'node:fs';
 import path from 'node:path';
 import { buildGlyphSet } from '../lib/glyphset.mjs';
@@ -17,13 +17,20 @@ const SKIN = [232, 188, 150], BACK = [60, 70, 95], shade = (c, k) => c.map(v => 
 const RED = [194, 59, 75], ROSE = [208, 106, 122], BERRY = [154, 48, 80], BLUSH = [232, 138, 138];
 const mode = c => { const m = new Map(); for (let k = 0; k < CW * CH; k++) { const key = [c.px[k * 3], c.px[k * 3 + 1], c.px[k * 3 + 2]].join(','); m.set(key, (m.get(key) || 0) + 1); } return [...m.entries()].sort((a, b) => b[1] - a[1])[0][0].split(',').map(Number); };
 function blit(img, W, g, x, y, s, ink, paper) { for (let r = 0; r < CH; r++) for (let c = 0; c < CW; c++) { const col = g && (g.rows[r] >> (7 - c)) & 1 ? ink : paper; for (let dy = 0; dy < s; dy++) for (let dx = 0; dx < s; dx++) { const o = ((y + r * s + dy) * W + x + c * s + dx) * 3; img[o] = col[0]; img[o + 1] = col[1]; img[o + 2] = col[2]; } } }
+const LASHES = process.argv[2] === 'lashes';
 const lips = ['full', 'bow', 'cupid', 'smilefull', 'heart'], inks = [['line', shade(SKIN, 0.5)], ['rose', ROSE], ['red', RED], ['berry', BERRY]];
 { const s = 3, pad = 8, cw = CW * s * 2 + pad, ch = CH * s + pad, W = lips.length * cw + pad, H = inks.length * ch + pad, img = new Uint8Array(W * H * 3).fill(60);
   inks.forEach(([, ink], i) => lips.forEach((l, j) => { for (const [k, side] of ['L', 'R'].entries()) blit(img, W, part(`portrait.nosemouth.small_${l}.${side}`), pad + j * cw + k * CW * s, pad + i * ch, s, ink, SKIN); }));
   fs.writeFileSync(path.join(ROOT, 'portrait', 'lips-sheet.png'), pngRGB(W, H, img)); }
 { const hand = loadHand(), pick = ['kai', 'rex', 'pip', 'omar', 'tomas', 'sol'], portraits = pick.map(n => hand.find(h => h.name.startsWith(n))).filter(Boolean);
   const bridgeFor = { small: 'shade_long', wide: 'wide', pointed: 'shade', upturned: 'dot' };
-  const combos = [
+  const combos = LASHES ? [
+    { hair: 'dome', hs: 'long', eye: 'lashlong_soft', nm: 'small_full', lip: RED, chin: 'round', cheek: 'w4', mark: 'blush', jaw: 'oval' },
+    { hair: 'round', hs: 'wave', eye: 'dolly_soft', nm: 'small_heart', lip: ROSE, chin: 'soft', cheek: 'w3', mark: 'blush', jaw: 'heart' },
+    { hair: 'flat', hs: 'straight', eye: 'lashbottom_short', nm: 'upturned_bow', lip: BERRY, chin: 'pointed', cheek: 't3_5', mark: 'cheekbone', jaw: 'narrow' },
+    { hair: 'round', hs: 'curly', eye: 'flutter_arched', nm: 'small_smilefull', lip: RED, chin: 'round', cheek: 'w3', mark: 'blush', jaw: 'round' },
+    { hair: 'tall', hs: 'puff', eye: 'doe_sad', nm: 'pointed_cupid', lip: ROSE, chin: 'soft', cheek: 't2_4', mark: 'dimple', jaw: 'heart' },
+    { hair: 'dome', hs: 'flip', eye: 'dolly_none', nm: 'small_smile', lip: ROSE, chin: 'soft', cheek: 'w4', mark: 'blush', jaw: 'round' }] : [
     { hair: 'dome', hs: 'long', eye: 'doelash_thin', nm: 'small_full', lip: RED, chin: 'round', cheek: 'w4', mark: 'blush', jaw: 'oval' },
     { hair: 'round', hs: 'wave', eye: 'doe_arched', nm: 'small_heart', lip: ROSE, chin: 'soft', cheek: 'w3', mark: 'blush', jaw: 'heart' },
     { hair: 'flat', hs: 'straight', eye: 'cat_thin', nm: 'upturned_bow', lip: BERRY, chin: 'pointed', cheek: 't3_5', mark: 'cheekbone', jaw: 'narrow' },
@@ -47,5 +54,5 @@ const lips = ['full', 'bow', 'cupid', 'smilefull', 'heart'], inks = [['line', sh
         fill(px, nm, 2, part(`portrait.nosemouth.${cb.nm}.${side}`), lip, skin); fill(px, chinCol, 3, part(`portrait.chin.${cb.chin}.${side}`), shade(skin, 0.72), skin);
         fill(px, jaA, 3, part(`portrait.jaw.${cb.jaw}_a.${side}`), skin, S_JAW[cb.hs] ? hh : back); fill(px, jaB, 3, part(`portrait.jaw.${cb.jaw}_b.${side}`), skin, S_JAW[cb.hs] ? hh : back); }
       put(px, gap + (j + 1) * (P + gap), oy); }); });
-  fs.writeFileSync(path.join(ROOT, 'portrait', 'lips-in-context.png'), pngRGB(W, H, img)); }
-console.log('wrote portrait/lips-sheet.png and portrait/lips-in-context.png');
+  fs.writeFileSync(path.join(ROOT, 'portrait', LASHES ? 'lashes-in-context.png' : 'lips-in-context.png'), pngRGB(W, H, img)); }
+console.log('wrote portrait/lips-sheet.png and portrait/' + (LASHES ? 'lashes-in-context.png' : 'lips-in-context.png'));

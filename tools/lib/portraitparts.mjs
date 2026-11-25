@@ -21,14 +21,27 @@ export function parseLayers(text, file = '?') {
 }
 const paint = (rows, layer) => { layer.rows.forEach((s, i) => { let v = 0; for (let c = 0; c < 8; c++) if (s[c] === '#') v |= 0x80 >> c; rows[layer.top + i] |= v; }); };
 
-/** The eye products: every eye layer x brow layer, left parts first (U+F0C00...), then the mirrored right parts. */
-export function eyeParts(base = 0xF0C00) {
+/**
+ * The eye products: every eye layer x brow layer, left parts first, then the mirrored right parts. The first set (the eight original eyes and the four larger ones with the five
+ * original brows: 60 products) keeps its code points at U+F0C00; every other combination (the lash eyes and the extra brows) is a second set at U+F1200, in a block of its own.
+ */
+export const EYE_SET_ONE = { eyes: ['round', 'almond', 'narrow', 'big', 'sleepy', 'closed', 'flick', 'lashed', 'doe', 'doelash', 'cat', 'sparkle'], brows: ['thin', 'thick', 'arched', 'flat', 'angled'] };
+export function eyeParts() {
   const layers = parseLayers(fs.readFileSync(path.join(ROOT, 'src', 'portrait', 'eyes.layers'), 'utf8'), 'src/portrait/eyes.layers');
-  const eyes = layers.filter(l => l.kind === 'eye'), brows = layers.filter(l => l.kind === 'brow'), out = [], left = [];
-  for (const e of eyes) for (const b of brows) { const rows = emptyRows(); paint(rows, e); paint(rows, b); left.push({ id: `${e.name}_${b.name}`, rows }); }
-  left.forEach((p, i) => out.push(makeGlyph(base + i, p.rows, { name: `portrait.eye.${p.id}.L`, source: 'portrait:eyes' })));
-  left.forEach((p, i) => out.push(makeGlyph(base + left.length + i, mirror(p.rows), { name: `portrait.eye.${p.id}.R`, source: 'portrait:eyes' })));
-  return out;
+  const eyes = layers.filter(l => l.kind === 'eye'), brows = layers.filter(l => l.kind === 'brow'), byName = (list, n) => list.find(l => l.name === n);
+  const make = pairs => pairs.map(([e, b]) => { const rows = emptyRows(); paint(rows, e); paint(rows, b); return { id: `${e.name}_${b.name}`, rows }; });
+  const one = make(EYE_SET_ONE.eyes.flatMap(e => EYE_SET_ONE.brows.map(b => [byName(eyes, e), byName(brows, b)])));
+  const two = make(eyes.flatMap(e => brows.map(b => [e, b])).filter(([e, b]) => !(EYE_SET_ONE.eyes.includes(e.name) && EYE_SET_ONE.brows.includes(b.name))));
+  // a product whose picture equals one already made (not its own mirror partner) is an alias of it: the sad brow is the angled brow on the other eye
+  const glyphs = [], aliases = [], same = (a, b) => a.length === b.length && a.every((v, k) => v === b[k]);
+  const add = (name, rows, base, n) => { const mate = name.replace(/\.R$/, '.L'), e = glyphs.find(g => same(g.rows, rows) && !(name.endsWith('.R') && g.name === mate));
+    if (e) aliases.push({ name, cp: e.cp, rows, joiner: false, alias: true }); else glyphs.push(makeGlyph(base + n.i++, rows, { name, source: 'portrait:eyes' })); };
+  for (const [list, base] of [[one, 0xF0C00], [two, 0xF1200]]) {
+    const n = { i: 0 };
+    for (const p of list) add(`portrait.eye.${p.id}.L`, p.rows, base, n);
+    for (const p of list) add(`portrait.eye.${p.id}.R`, mirror(p.rows), base, n);
+  }
+  return { glyphs, aliases };
 }
 
 /** 16 x 16 tiles drawn as text (src/portrait/nose.tiles): every tile becomes a left and a right part, named portrait.<family>.<id>.L and .R. */

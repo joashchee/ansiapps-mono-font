@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 2026-11-25: the maintainer approved the more lash and brow forms.
+
+- 2026-11-25: more lash and brow forms drafted (pending approval): four eye layers (`lashlong`, `lashbottom`, `flutter`, `dolly`) and five brow layers (`soft`, `bushy`, `sad`, `short`, `none`) in `src/portrait/eyes.layers`; with the existing ones that is 16 eyes x 10 brows = 160 products. The original 60 keep U+F0C00 and the 100 new products (with mirrors) are at U+F1200; 12 products are aliases because the sad brow is the angled brow on the other eye (`eyeParts` now returns glyphs and aliases). The Font Browser report is unchanged and passing with the larger option lists (16 eyes, 10 brows). `portrait/eyes-sheet.png` is now 16 x 10; `portrait/lashes-in-context.png` (`tools/portrait/lips-sheet.mjs lashes`). 2,914 glyphs, 0 FAIL, 29 tests pass; one provenance row pending.
+
 - 2026-11-25: the Font Browser Portrait page built (`tools/font-browser/Portrait.swift`, `scripts/build-font-browser.sh`): a builder with a slot for each part family and for the skin, hair and lip colours and the backdrop, the 64 x 64 portrait drawn at 5x from the font's glyphs, live join conflicts and the hair-against-skin colour difference; Left and Right change a slot and skip options that would not join ("only compatible parts", on by default); A random, X reset, Y more (soft random, adjust the hair colour, save a PNG to `build/portrait-N.png`). A `Portrait joins` page lists the sidecar's compatibility matrix. `fonts/portrait-glyphs.json` now carries each part's join lists (`joins`, 262 kB). The report has a `portrait` section tested headlessly (the default, 300 seeded random recipes and every step through every slot have no conflict; the hair colour rule holds; every name in a join list is a part); `--shot Portrait out.png --seed N`. Compiles; 72 PASS, 0 FAIL. The window is untested by a person.
 
 - 2026-11-25: the maintainer approved the lips and the larger eyes ("the color on the lips definitely helps a lot") and chose to keep the one-ink nose-and-mouth cell and recommend muted inks (option 1 in `docs/PORTRAIT-PARTS.md`).

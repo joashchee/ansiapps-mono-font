@@ -40,12 +40,12 @@ export function buildGlyphSet() {
     put(a, 3, 0); put(b, 8, 4); for (let y = 3; y <= 12; y++) r[y] |= 0x80 >> Math.round(6 - (y - 3) * 6 / 9); add(makeGlyph(cp, r, { source: 'build:fractions' })); };
   frac(0x215B, 1, 8); frac(0x215C, 3, 8); frac(0x215D, 5, 8); frac(0x215E, 7, 8); frac(0xBC, 1, 4); frac(0xBD, 1, 2); frac(0xBE, 3, 4);
   for (const g of uiGlyphs()) add(g);
-  for (const g of eyeParts()) add(g);
+  const eyes = eyeParts(); for (const g of eyes.glyphs) add(g);
   for (const g of tileParts()) add(g);
   for (const g of allNosemouthParts()) add(g);
   for (const g of chinParts()) add(g);
   for (const g of jawParts()) add(g);
-  const aliases = [];
+  const aliases = [...eyes.aliases];
   for (const set of [cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts]) { const r = set([...byCp.values()]); for (const g of r.glyphs) add(g); aliases.push(...r.aliases); }
   for (const [cp, src] of HOMOGLYPHS) if (!byCp.has(cp) && byCp.get(src)) add(makeGlyph(cp, byCp.get(src).rows, { source: 'build:homoglyph', name: cp === 0xF001 ? 'WGL4 FI LIGATURE' : cp === 0xF002 ? 'WGL4 FL LIGATURE' : undefined }));
   // dotless j, and letters that do not fit a composition (drawn here from the brief)
