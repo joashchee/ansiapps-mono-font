@@ -63,10 +63,11 @@ export function runChecks() {
   line(advOk ? 'PASS' : 'FAIL', 'advance is exactly 8 pixels (512 units) in every glyph');
 
   sec('collisions');
-  const seen = new Map(); const dups = []; const regAlias = [];
-  for (const g of real) { if (!inkCount(g)) continue; const k = Buffer.from(g.rows).toString('hex'); if (seen.has(k)) { const a = seen.get(k); if (a.cp >= 0x10F000 || g.cp >= 0x10F000) { regAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } if (!(a.source.startsWith('compose') && g.source.startsWith('compose')) && !(HOMOGLYPH_CPS.has(a.cp) && HOMOGLYPH_CPS.has(g.cp)) && !ALIASES.some(([x, y]) => x === a.cp && y === g.cp)) dups.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); } else seen.set(k, g); }
+  const seen = new Map(); const dups = []; const regAlias = []; const fragAlias = [];
+  for (const g of real) { if (!inkCount(g)) continue; const k = Buffer.from(g.rows).toString('hex'); if (seen.has(k)) { const a = seen.get(k); if (a.cp >= 0x10F000 || g.cp >= 0x10F000) { regAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } const frag = c => c >= 0xF0928 && c <= 0xF09FF; if (frag(a.cp) || frag(g.cp)) { fragAlias.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); continue; } /* a tile fragment may equal another piece: identical pieces are expected */ if (!(a.source.startsWith('compose') && g.source.startsWith('compose')) && !(HOMOGLYPH_CPS.has(a.cp) && HOMOGLYPH_CPS.has(g.cp)) && !ALIASES.some(([x, y]) => x === a.cp && y === g.cp)) dups.push(`${hexcp(a.cp)}=${hexcp(g.cp)}`); } else seen.set(k, g); }
   line(dups.length ? 'FAIL' : 'PASS', dups.length ? `duplicate bitmaps: ${dups.join(' ')}` : 'no two glyphs share a bitmap (documented aliases aside)');
   if (regAlias.length) line('INFO', `registry names that share one picture with another name (allowed: the registry names a role, not a shape): ${regAlias.join(' ')}`);
+  if (fragAlias.length) line("INFO", `tile fragments that equal another glyph or fragment (allowed: a piece of a picture): ${fragAlias.length} pairs`);
   // text running together: no horizontal ink run reaches both col 0 of a glyph and col 7 of the previous
   const touch = real.filter(g => !g.joiner && !inBlock(g.cp, JOINER_BLOCKS) && g.rows.some(v => (v & 0x80) && (v & 0x01)));
   line(touch.length ? 'FAIL' : 'PASS', touch.length ? `would touch themselves in a row: ${touch.map(g => hexcp(g.cp)).join(' ')}` : 'no text glyph touches its neighbour');
