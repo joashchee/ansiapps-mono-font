@@ -17,6 +17,10 @@ export const HOMOGLYPHS = [
   [0x2126, 0x3A9], [0x2206, 0x394], [0x220F, 0x3A0], [0x2211, 0x3A3],
 ];
 HOMOGLYPHS.push([0x387, 0xB7]);
+// Phase 2: letters that look the same in another script, and Cyrillic and Latin letters that are another letter's copy
+HOMOGLYPHS.push([0x4AE, 0x59], [0x4AF, 0x79], [0x4BA, 0x48], [0x4BB, 0x68], [0x4C0, 0x49], [0x4CF, 0x6C], [0x474, 0x56], [0x475, 0x76],
+  [0x3F3, 0x6A], [0x3F2, 0x43], [0x3F9, 0x43], [0x3F4, 0x398], [0x3F5, 0x3B5], [0x3F8, 0x3C1], [0x3FD, 0x3FF],
+  [0x251, 0x3B1], [0x263, 0x3B3], [0x25B, 0x3B5], [0x269, 0x3B9]);
 export const HOMOGLYPH_CPS = new Set([...HOMOGLYPHS.flat(), 0x138, 0x77, 0x3C9]); // kra is the Cyrillic ka; omega is w
 
 export const VERSION = '0.1.0-draft';
@@ -55,9 +59,11 @@ export function buildGlyphSet() {
   for (let cp = 0x100; cp <= 0x17F; cp++) wanted.push(cp);
   for (let cp = 0x1FA; cp <= 0x1FF; cp++) wanted.push(cp);
   for (let cp = 0x384; cp <= 0x3CE; cp++) wanted.push(cp);
-  for (let cp = 0x400; cp <= 0x45F; cp++) wanted.push(cp);
+  for (let cp = 0x400; cp <= 0x4FF; cp++) wanted.push(cp);
+  for (let cp = 0x180; cp <= 0x24F; cp++) wanted.push(cp);
+  for (let cp = 0x1E00; cp <= 0x1EFF; cp++) wanted.push(cp);
   for (const cp of [0x1E80, 0x1E81, 0x1E82, 0x1E83, 0x1E84, 0x1E85, 0x1EF2, 0x1EF3]) wanted.push(cp);
-  const { glyphs, missing } = composeAccents(byCp, wanted.filter(cp => !byCp.has(cp) && unicodeNames()[cp.toString(16).toUpperCase().padStart(4, '0')]));
+  const { glyphs, missing } = composeAccents(byCp, [...new Set(wanted)].filter(cp => !byCp.has(cp) && unicodeNames()[cp.toString(16).toUpperCase().padStart(4, '0')]));
   for (const g of glyphs) add(g);
   // stroke letters: overlays on drawn bases
   const overlay = (cp, base, px) => { if (byCp.has(cp) || !byCp.get(base)) return; const r = Array.from(byCp.get(base).rows); for (const [y, x] of px) r[y] |= 0x80 >> x; add(makeGlyph(cp, r, { source: 'compose:overlay' })); };
@@ -73,6 +79,26 @@ export function buildGlyphSet() {
   overlay(0x0167, 0x74, [[9, 0], [9, 2]]);                                   // ŧ
   overlay(0x014B, 0x6E, [[13, 6], [14, 1], [14, 2], [14, 3], [14, 4], [14, 5]]); // ŋ
   overlay(0x014A, 0x4E, [[13, 6], [14, 1], [14, 2], [14, 3], [14, 4], [14, 5]]); // Ŋ
+  // Phase 2: tails, bars, and turned or mirrored letters (rows are mirrored left to right within the cell, or rotated half a turn)
+  const rev8 = v => { let r = 0; for (let i = 0; i < 8; i++) if (v & (1 << i)) r |= 0x80 >> i; return r; };
+  const turn = (cp, base, sum, rot, shl = 0) => { if (byCp.has(cp) || !byCp.get(base)) return; const src = byCp.get(base).rows; const r = emptyRows(); for (let y = 0; y < 16; y++) { const t = rot ? sum - y : y; if (t >= 0 && t < 16) r[t] = (rev8(src[y]) << shl) & 0xFF; } add(makeGlyph(cp, r, { source: 'compose:turn' })); };
+  turn(0x259, 0x65, 17, true);    // ə turned e
+  turn(0x18F, 0x45, 15, true);    // Ə turned E
+  turn(0x250, 0x61, 17, true);    // ɐ turned a
+  turn(0x28C, 0x76, 17, true);    // ʌ turned v
+  turn(0x254, 0x63, 0, false);    // ɔ open o: c mirrored
+  turn(0x186, 0x43, 0, false);    // Ɔ open O: C mirrored
+  turn(0x190, 0x33, 0, false, 1);    // Ɛ open E: 3 mirrored
+  const tail = [[13, 6], [14, 6], [14, 5]];
+  for (const [cp, base] of [[0x49A, 0x41A], [0x49B, 0x43A], [0x4A2, 0x41D], [0x4A3, 0x43D], [0x496, 0x416], [0x497, 0x436], [0x4B2, 0x425], [0x4B3, 0x445], [0x4B6, 0x427], [0x4B7, 0x447]]) overlay(cp, base, tail);
+  overlay(0x492, 0x413, [[7, 0], [7, 2]]);                     // Ғ
+  overlay(0x493, 0x433, [[8, 0], [8, 2]]);                     // ғ
+  overlay(0x4E8, 0x41E, [[7, 2], [7, 3], [7, 4], [7, 5], [8, 2], [8, 3], [8, 4], [8, 5]]);   // Ө
+  overlay(0x4E9, 0x43E, [[8, 2], [8, 3], [8, 4], [8, 5]]);     // ө
+  overlay(0x4D8, 0x18F, []); overlay(0x4D9, 0x259, []);        // Ә ә (the same letters as Ə ə)
+  overlay(0x472, 0x4E8, []); overlay(0x473, 0x4E9, []);        // Ѳ ѳ
+  overlay(0x4B0, 0x4AE, [[8, 2], [8, 3], [8, 4]]);             // Ұ
+  overlay(0x4B1, 0x4AF, [[9, 2], [9, 3], [9, 4]]);             // ұ
   const stillMissing = missing.filter(([cp]) => !byCp.has(cp));
   const notdef = makeGlyph(-1, (() => { const r = emptyRows(); for (let y = 3; y <= 12; y++) r[y] = (y === 3 || y === 12) ? 0b11111100 : 0b10000100; return r; })(), { name: '.notdef', source: 'build:notdef' });
   const list = [...byCp.values()].sort((a, b) => a.cp - b.cp);

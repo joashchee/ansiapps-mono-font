@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-11-25: Phase 2 batch 1 drafted (pending approval): the accent composer gained hook above, double grave, inverted breve, dot below, macron below and horn, and now covers Latin Extended-B, Latin Extended Additional and Cyrillic U+0400-04FF by decomposition; tailed and barred Cyrillic letters, turned and mirrored letters (ə ɐ ʌ ɔ Ɔ Ɛ Ə), Ѣ ѣ Ʒ ʒ ʃ ʔ ɪ ʊ drawn, and same-letter copies (Ү Һ Ѵ and others). The name list now includes IPA and Greek Extended. 2,031 glyphs, 0 FAIL, 8 tests pass; 357 compositions still not made (two or more marks, or a descender under a below mark).
+
 - 2026-11-25: Plane 15 tile block U+F0900-F09D7 drafted (`src/glyphs/game-tiles.glyphs`): 24 square tiles (L and R fragments), 16 large tiles (TL T1 T2 TR over BL B1 B2 BR, drawn as 16 x 16 sprites doubled) and 40 single-cell fallbacks reduced from the tile pictures; fragments are joiners. The collision check now treats a tile fragment equal to another piece as INFO (4 pairs), not a failure. 1761 glyphs, 0 FAIL, 8 tests pass; one provenance row pending. Every Plane 15 glyph the game lists now exists.
 
 - 2026-11-25: Plane 15 single-cell game glyphs finished in draft: player and humanoids (U+F0300), animals and monsters (F0400), undead, constructs and elementals (F0500), items and equipment (F0600), effects and hazards (F0700) and status marks (F0800), 232 glyphs in six `src/glyphs/game-*.glyphs` files, named by game ID. All 325 single-cell IDs exist now; six provenance rows pending. 1545 glyphs, 0 FAIL, 8 tests pass. Tiles (block F0900) are left.

@@ -18,6 +18,12 @@ const MARK = {
   0x0327: { below: ['...#...', '..##...'] },                                              // cedilla
   0x0328: { below: ['....#..', '....##.'] },                                              // ogonek
   0x0312: { low: ['..##...', '..#....'], cap: ['..##...', '..#....'] },                    // turned comma above (g with cedilla above)
+  0x0309: { cap: ['..##...', '...#...'], low: ['..##...', '...#...'] },                    // hook above
+  0x030F: { cap: ['..#.#..', '...#.#.'], low: ['..#.#..', '...#.#.'] },                    // double grave
+  0x0311: { cap: ['..###..', '.#...#.'], low: ['..###..', '.#...#.'] },                    // inverted breve
+  0x0323: { below: ['...#...', '.......'] },                                              // dot below
+  0x0331: { below: ['.#####.', '.......'] },                                              // macron below
+  0x031B: { horn: true },                                                               // horn: a pixel up and right of the letter
   0x0326: { below: ['...#...', '..#....'] },                                              // comma below
 };
 
@@ -53,6 +59,7 @@ export function composeAccents(base /* Map cp->glyph */, wanted) {
     if (!bg) { missing.push([cp, 'no base U+' + b.toString(16)]); continue; }
     let rows = Array.from(bg.rows);
     const mk = MARK[m];
+    if (mk.horn) { rows[isCap ? 2 : 4] |= 0x80 >> 6; out.push(makeGlyph(cp, rows, { source: 'compose' })); continue; }
     if (mk.below) {
       // below marks go in rows 13-14, clear of descenders
       if (rows[13] || rows[14]) {

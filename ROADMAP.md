@@ -53,8 +53,8 @@ has the principles each item serves.
   Also drafted 2026-11-25: Cyrillic U+0400-045F and `Ґ ґ`, Greek tonos and
   dialytika letters and the missing capitals and lower case, the Latin gaps (`ĳ Ĳ ŀ Ŀ ŉ ſ`, tall
   letters with marks, `ģ`), spacing modifiers, typographic punctuation, `€ ℅ ℓ № ™ ℮`, eighths,
-  `fi fl`. WGL4 is 652 of 654 (missing `Ǻ ǻ`, which need three stacked marks). Left: Cyrillic
-  beyond WGL4, Greek Extended, Latin Extended-B, IPA, Vietnamese, the rest of currency, math and
+  `fi fl`. WGL4 is 652 of 654 (missing `Ǻ ǻ`, which need three stacked marks). Phase 2 batch 1 (2026-11-25, approved): 2,031 glyphs now; single-mark accents across Latin Extended-B, Latin Extended Additional and Cyrillic U+0400-04FF, tailed and barred Cyrillic letters, turned and mirrored IPA letters. Left: Cyrillic
+  historic letters and the ones with two marks, Greek Extended, the rest of Latin Extended-B and IPA, Vietnamese with two marks (357 compositions are not made), the rest of currency, math and
   arrows (41 more drafted 2026-11-25: diagonal and double arrows, set and logic signs, rupee, ruble, won, Powerline U+E0A0-E0A2; approved 2026-11-25), file-tree glyphs, and a look at the new letters (Љ Њ ℓ ſ ľ ť ℅ № ‰ are the roughest).
 - [ ] [M] Symbols for Legacy Computing: sextants (60 of 60) and one-eighth bars (12) are
   drafted (bands of 5, 6 and 5 rows). Left: octants (Unicode 16; blocked on adding its
