@@ -27,7 +27,7 @@ HOMOGLYPHS.push([0x4AE, 0x59], [0x4AF, 0x79], [0x4BA, 0x48], [0x4BB, 0x68], [0x4
   [0x251, 0x3B1], [0x263, 0x3B3], [0x25B, 0x3B5], [0x269, 0x3B9]);
 export const HOMOGLYPH_CPS = new Set([...HOMOGLYPHS.flat(), 0x138, 0x77, 0x3C9]); // kra is the Cyrillic ka; omega is w
 
-export const VERSION = '0.2.1-draft';
+export const VERSION = '0.2.2-draft';
 
 export function buildGlyphSet() {
   const byCp = new Map();

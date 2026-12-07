@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 0.2.2 (2026-12-07)
+
+- 2026-12-07: checkpoint v0.2.2 (font 0.2.2-draft): the MIT licence and the copyright holder Joash Chee; fonts rebuilt at both sizes (only the version strings change).
 - 2026-12-07: the copyright holder is Joash Chee everywhere (`NOTICE`, the name table, the BDF and PCF copyright), matching `LICENSE-MIT`; it said ANSI Apps. Fonts rebuilt at both sizes (only the copyright strings change). 86 PASS 0 FAIL, 38 tests pass.
 
 - 2026-12-07: **the licence is MIT, for the font files and for the source** (was SIL OFL 1.1 for the fonts, MIT OR Apache-2.0 for the source): `OFL.txt` and `LICENSE-APACHE` removed, `NOTICE`, `package.json`, README, CLAUDE.md, the design brief, metrics and Font Browser docs updated; no reserved font name. The name table (copyright, licence description and URL), the BDF and PCF copyright and the 10 x 20 header now say MIT; the check and the Font Browser look for the MIT notice. Fonts rebuilt at both sizes (only the licence strings change). 86 PASS 0 FAIL, 38 tests pass. The repository is now public.

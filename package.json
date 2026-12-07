@@ -1,6 +1,6 @@
 {
   "name": "ansiapps-mono-font",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": true,
   "description": "Clean-room 8 x 16 monospace pixel font. Zero dependencies; Node 22+ (uses built-in zlib incl. brotli).",
   "license": "MIT",
