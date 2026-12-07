@@ -2,7 +2,7 @@
 
 Order is the order to do them in. Effort: **S** an hour or less, **M** a
 few hours to a day, **L** several days, **XL** a week or more. Moved here
-from BitArmy's roadmap (section 3b) on 2026-11-25. Docs and README refreshed 2026-11-26 (5,100 glyphs, 84 PASS 0 FAIL 10 SKIP, 37 tests). Every glyph batch approved 2026-12-03 (86 PASS 0 FAIL 8 SKIP, 37 tests). v0.2.0 checkpoint 2026-12-07. `docs/DESIGN-BRIEF.md`
+from BitArmy's roadmap (section 3b) on 2026-11-25. Docs and README refreshed 2026-11-26 (5,100 glyphs, 84 PASS 0 FAIL 10 SKIP, 37 tests). Every glyph batch approved 2026-12-03 (86 PASS 0 FAIL 8 SKIP, 37 tests). v0.2.0 and v0.2.1 checkpoints 2026-12-07. `docs/DESIGN-BRIEF.md`
 has the principles each item serves.
 
 - [ ] [S] Look at the approved metrics in the Font Browser and the specimen, then say

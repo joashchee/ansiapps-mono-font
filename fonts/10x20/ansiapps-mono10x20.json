@@ -1,4 +1,4 @@
-{"family":"ANSIapps Mono","version":"0.2.0-draft","cell":[10,20],"baseRow":15,"glyphs":[{"cp":0,"id":"uni0000","name":"NULL","rows":"000000000000000000000000000000000000000000000000000000000000","map":"text","source":"build:missing519"},
+{"family":"ANSIapps Mono","version":"0.2.1-draft","cell":[10,20],"baseRow":15,"glyphs":[{"cp":0,"id":"uni0000","name":"NULL","rows":"000000000000000000000000000000000000000000000000000000000000","map":"text","source":"build:missing519"},
 {"cp":32,"id":"uni0020","name":"SPACE","rows":"000000000000000000000000000000000000000000000000000000000000","map":"text","source":"build:space"},
 {"cp":33,"id":"uni0021","name":"EXCLAMATION MARK","rows":"000000000060060060060060060060060000000060060000000000000000","map":"text","source":"src/glyphs/ascii.glyphs"},
 {"cp":34,"id":"uni0022","name":"QUOTATION MARK","rows":"0000000000a00a00a0000000000000000000000000000000000000000000","map":"text","source":"src/glyphs/ascii.glyphs"},
