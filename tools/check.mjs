@@ -150,8 +150,8 @@ export function runChecks() {
   line(extra.length ? 'FAIL' : 'PASS', extra.length ? 'unexpected tables: ' + extra.join(' ') : `only the expected tables: ${Object.entries(t).map(([k, v]) => k + ' ' + v.length).join(', ')}`);
   line('PASS', 'GSUB and GPOS are absent: no ligature or contextual substitution');
   const nm = t.name.toString('latin1').replace(/\0/g, '');
-  line(nm.includes('SIL Open Font License') && nm.includes('Reserved Font Name') ? 'PASS' : 'FAIL', 'name table carries the OFL notice and the reserved font name');
-  line('INFO', `reserved font name: ${m.names.reservedFontName} (${m.names.status})`);
+  line(nm.includes('MIT License') && !nm.includes('Open Font License') ? 'PASS' : 'FAIL', 'name table carries the MIT licence notice');
+  line('INFO', `font name: ${m.names.working} (${m.names.status})`);
   line('SKIP', 'WOFF2 tables are the same payload as the TrueType (see the build test); real WOFF2 consumers untested');
 
   sec('portrait parts');

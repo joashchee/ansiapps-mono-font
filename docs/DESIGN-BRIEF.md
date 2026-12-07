@@ -70,10 +70,10 @@ guideline:
   flags near-identical bitmaps for review (some overlap is unavoidable for
   `-` or `l`; a shared whole design is not acceptable). The maintainer
   approves each batch.
-- **Licence.** The font files under SIL OFL 1.1 (the convention, fine to
-  embed in App Store and Play apps, no DRM clause), the source and tooling
-  under MIT OR Apache-2.0, a reserved font name chosen up front, and
-  nothing in it that depends on a CC BY-SA asset. `NOTICE` and the
+- **Licence.** MIT for the font files and for the source and tooling
+  (decided 2026-12-07, replacing SIL OFL 1.1 for the fonts and MIT OR
+  Apache-2.0 for the source; fine to embed in App Store and Play apps, no
+  DRM clause), and nothing in it that depends on a CC BY-SA asset. `NOTICE` and the
   provenance log ship with it.
 - **One source, every format.** A plain-text pixel source (reviewable in a
   diff), a build that emits outline OpenType (pixel-square outlines

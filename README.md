@@ -3,8 +3,8 @@
 An original, clean-room **monospace pixel font** (8 x 16, and a 10 x 20 size for r3i6nos's
 theme) for the ansiapps family and BitArmy: designed for readability, for code, with no visual
 collisions and the widest Unicode support a grid font can have. It is to replace R3i6nos Mono
-(CC BY-SA) everywhere. Private for now; font files are SIL OFL 1.1 and the source is
-MIT OR Apache-2.0. Family name: **ANSIapps Mono** (the reserved font name).
+(CC BY-SA) everywhere. The font and its source are MIT
+licensed. Family name: **ANSIapps Mono**.
 
 ## Status (2026-12-03)
 
@@ -55,5 +55,4 @@ node tools/build10x20.mjs        # the 10 x 20 size
 
 ## Licence
 
-Font files: SIL OFL 1.1 (`OFL.txt`, `NOTICE`). Source data and tooling: MIT OR Apache-2.0
-(`LICENSE-MIT`, `LICENSE-APACHE`).
+MIT, for the font files and for the source data and tooling (`LICENSE-MIT`, `NOTICE`).

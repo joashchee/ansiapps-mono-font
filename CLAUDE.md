@@ -27,9 +27,9 @@ other restrictive licence in it. So:
 
 ## Licence
 
-Font files: SIL OFL 1.1 (reserved font name chosen in the first roadmap
-item). Source data and tooling: MIT OR Apache-2.0. Tooling dependencies
-permissive only. Nothing here may depend on a CC BY-SA asset.
+MIT, for the font files and for the source data and tooling (decided
+2026-12-07; it was SIL OFL 1.1 for the fonts and MIT OR Apache-2.0 for the
+source). Tooling dependencies permissive only. Nothing here may depend on a CC BY-SA asset.
 
 ## Supply chain and security
 

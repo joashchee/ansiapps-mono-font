@@ -4,7 +4,7 @@ import { glyphId, VERSION } from './glyphset.mjs';
 const cat = (...a) => Buffer.concat(a);
 const hex2 = v => v.toString(16).toUpperCase().padStart(2, '0');
 const FAMILY = () => loadJSON('src/metrics.json').names.working;
-const COPY = () => `Copyright (c) 2026 ANSI Apps. SIL Open Font License 1.1. Reserved Font Name "${FAMILY()}".`;
+const COPY = () => `Copyright (c) 2026 ANSI Apps. MIT License.`;
 
 export function toBdf(glyphs) {
   const g = glyphs.filter(x => x.cp >= 0 || x.cp === -1);

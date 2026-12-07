@@ -3,7 +3,7 @@
   "version": "0.2.1",
   "private": true,
   "description": "Clean-room 8 x 16 monospace pixel font. Zero dependencies; Node 22+ (uses built-in zlib incl. brotli).",
-  "license": "MIT OR Apache-2.0",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "node tools/build.mjs",

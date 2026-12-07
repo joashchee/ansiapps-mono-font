@@ -216,7 +216,7 @@ func runChecks(_ repo: Repo, looked: Set<String>, progress: (String) -> Void) ->
     let extra = tabs.map { $0.0 }.filter { !expected.contains($0) }
     s.lines.append(Line(status: extra.isEmpty && !tabs.isEmpty ? .pass : .fail, text: "tables: " + tabs.map { "\($0.0) \($0.1)" }.joined(separator: ", ")))
     s.lines.append(Line(status: tabs.contains { $0.0 == "GSUB" || $0.0 == "GPOS" } ? .fail : .pass, text: "no GSUB or GPOS: no ligature or contextual substitution"))
-    if let nm = ttfTable(ttf, "name") { let t = String(decoding: nm.filter { $0 != 0 }, as: UTF8.self); s.lines.append(Line(status: t.contains("SIL Open Font License") && t.contains("Reserved Font Name") ? .pass : .fail, text: "name table has the OFL notice and the reserved font name")) }
+    if let nm = ttfTable(ttf, "name") { let t = String(decoding: nm.filter { $0 != 0 }, as: UTF8.self); s.lines.append(Line(status: t.contains("MIT License") && !t.contains("Open Font License") ? .pass : .fail, text: "name table has the MIT licence notice")) }
     S.append(s)
     // coverage
     progress("coverage")

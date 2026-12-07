@@ -454,7 +454,7 @@ final class Browser {
         switch d.kind {
         case .about:
             box(8, 4, 48, 14, "About", "A or B closes", "")
-            let lines = ["Font Browser for ANSIapps Mono", "Version 0.1 (draft), a maintainer tool.", "", "Looks at the font; says what was and was", "not looked at. Reads only this repository.", "", "Font: SIL OFL 1.1. Tooling: MIT or Apache-2.0.", "Colour themes and the input map are the", "r3i6nos ones (MIT). No other font was read."]
+            let lines = ["Font Browser for ANSIapps Mono", "Version 0.1 (draft), a maintainer tool.", "", "Looks at the font; says what was and was", "not looked at. Reads only this repository.", "", "Font and tooling: MIT.", "Colour themes and the input map are the", "r3i6nos ones (MIT). No other font was read."]
             for (i, t) in lines.enumerated() { c.text(10, 6 + i, t, w: 44, fg: 7) }
         case .keymap:
             let pages = keymapPages(); let pg = pages[d.pageNo]

@@ -7,7 +7,7 @@ has the principles each item serves.
 
 - [ ] [S] Look at the approved metrics in the Font Browser and the specimen, then say
   they are final or what to change (`docs/METRICS.md`). The metrics were approved for
-  visual inspection and the name `ANSIapps Mono` (the reserved font name) was confirmed,
+  visual inspection and the name `ANSIapps Mono` was confirmed,
   both 2026-11-25; the descender stays 2 rows unless the look says otherwise.
 - [x] The build and the checks, before any glyph (2026-11-25, `docs/BUILD.md`): pixel
   source, generator to TrueType, WOFF, WOFF2 (Node's brotli), BDF, PCF (BMP only),

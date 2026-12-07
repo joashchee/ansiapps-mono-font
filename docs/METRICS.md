@@ -35,8 +35,8 @@ Decisions the maintainer can reverse (each is one place in the source):
   geometric centre.
 - **Sextant bands are 5, 6 and 5 rows** (16 does not divide by 3).
 - **Braille dots are 2 x 2** in columns 1-2 and 5-6, rows 1-2, 5-6, 9-10 and 13-14.
-- **Name:** `ANSIapps Mono` is the font name and the reserved font name (confirmed 2026-11-25). The OFL
-  needs the reserved name fixed before release. Do not change it after the first
+- **Name:** `ANSIapps Mono` is the font name (confirmed 2026-11-25). The font is MIT licensed (since
+  2026-12-07), so there is no reserved font name. Do not change it after the first
   public release.
 
 Confusable minimum distance: **4 pixels** in the 8 x 16 source (a scale `k` makes it
