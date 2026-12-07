@@ -17,7 +17,7 @@ export const HOMOGLYPHS = [
   [0x391, 0x41], [0x392, 0x42], [0x395, 0x45], [0x396, 0x5A], [0x397, 0x48], [0x399, 0x49], [0x39A, 0x4B], [0x39C, 0x4D], [0x39D, 0x4E], [0x39F, 0x4F], [0x3A1, 0x50], [0x3A4, 0x54], [0x3A5, 0x59], [0x3A7, 0x58],
   [0x3A0, 0x41F],
   [0x3B9, 0x131], [0x3BA, 0x43A], [0x3BC, 0xB5], [0x3BD, 0x76], [0x3BF, 0x6F], [0x3C1, 0x70], [0x3C7, 0x78],
-  [0x201A, 0x2C], [0x2212, 0x2014], [0x2215, 0x2044], [0xF001, 0xFB01], [0xF002, 0xFB02],
+  [0x201A, 0x2C], [0x2212, 0x2014], [0x2215, 0x2044],
   [0x2126, 0x3A9], [0x2206, 0x394], [0x220F, 0x3A0], [0x2211, 0x3A3],
 ];
 HOMOGLYPHS.push([0x387, 0xB7]);
@@ -53,7 +53,7 @@ export function buildGlyphSet() {
   for (const g of jawParts()) add(g);
   const aliases = [...eyes.aliases];
   for (const set of [cheekParts, cheekEarParts, sideParts, hairParts, hairSideParts]) { const r = set([...byCp.values()]); for (const g of r.glyphs) add(g); aliases.push(...r.aliases); }
-  for (const [cp, src] of HOMOGLYPHS) if (!byCp.has(cp) && byCp.get(src)) add(makeGlyph(cp, byCp.get(src).rows, { source: 'build:homoglyph', name: cp === 0xF001 ? 'WGL4 FI LIGATURE' : cp === 0xF002 ? 'WGL4 FL LIGATURE' : undefined }));
+  for (const [cp, src] of HOMOGLYPHS) if (!byCp.has(cp) && byCp.get(src)) add(makeGlyph(cp, byCp.get(src).rows, { source: 'build:homoglyph' }));
   // dotless j, and letters that do not fit a composition (drawn here from the brief)
   { const j = byCp.get(0x6A); if (j && !byCp.has(0x237)) { const r = Array.from(j.rows); for (let y = 0; y < 5; y++) r[y] = 0; add(makeGlyph(0x237, r, { source: 'compose:dotless' })); } }
   const art = (cp, top, rows, source = 'build:ligatures') => { const r = emptyRows(); rows.forEach((s, i) => { r[top + i] = rowStr(s); }); add(makeGlyph(cp, r, { source })); };

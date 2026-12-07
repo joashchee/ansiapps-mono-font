@@ -320,7 +320,7 @@ export function rawCp437Glyphs(byCp) {
   const add = (cp, rows, extra) => out.push(makeGlyph(cp, rows, { source: SRC, ...extra }));
   const cp437 = loadJSON('data/cp437.json'), pics = loadJSON('data/cp437-pictures.json');
   for (let b = 0; b < 256; b++) {
-    const cp = 0xF000 + b; if (cp === 0xF001 || cp === 0xF002) continue;
+    const cp = 0xF000 + b; // every byte, U+F001 and U+F002 too: WGL4 lists them as fi and fl, but the raw addressing wins (asked by ansiapps-dos, 2026-12-07); the ligatures are at U+FB01, U+FB02
     const hx = b.toString(16).toUpperCase().padStart(2, '0');
     const u = pics[hx] ? parseInt(pics[hx], 16) : parseInt(cp437[hx], 16);
     const src = b === 0 ? emptyRows() : (byCp.get(u) ? Array.from(byCp.get(u).rows) : null);

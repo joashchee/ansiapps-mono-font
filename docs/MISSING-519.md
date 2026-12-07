@@ -17,7 +17,7 @@ builds outlines, halves and flips from this font's own glyphs.
 | Powerline | U+E0A3, U+E0B8-E0BF | diagonals from corner to corner of the cell (they tile) |
 | Legacy computing | U+1FB7C-1FB8B | rectangles |
 | Music | U+1D100-1D161 (the ones missing) | pixel tables |
-| Raw code page 437 | U+F000 + byte (U+F001, U+F002 are the fi and fl ligatures) | copies of this font's code page 437 glyphs, built last |
+| Raw code page 437 | U+F000 + byte, all 256 (U+F001 and U+F002 too, 2026-12-07: WGL4 footnotes them as fi and fl, but the raw addressing wins; the ligatures are at U+FB01, U+FB02) | copies of this font's code page 437 glyphs, built last |
 
 Drafted 2026-11-26, approved 2026-12-03 (`provenance/LOG.md`). Weak spots to look at first: the circled numbers (7 wide
 rings are narrow), `↺ ↻`, the sun, cloud, gear, clefs and the eighth and sixteenth rests. The 10 x 20 size carries all of
