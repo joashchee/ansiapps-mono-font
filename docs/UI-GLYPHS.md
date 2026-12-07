@@ -1,4 +1,6 @@
-# UI and status glyphs (draft)
+# UI and status glyphs
+
+Status 2026-12-03: the 72 first glyphs, the called names (batches 1 to 7) and the rest of the 884 registry names, drawn by code, are approved (`ROADMAP.md`, `provenance/LOG.md` batches R1 to R6).
 
 Under the R3i6nos Mono registry names (`data/registry-names.json`, all 884 names, names
 only) at their Plane 16 code points, so apps can swap fonts without code changes.
@@ -77,7 +79,7 @@ place is a 2 x 2 block and the others single dots; `ui.pill.line.*` and `ui.bar.
 share a picture, as do `ui.pill.solid.m` and `ui.bar.m.10` (the registry names a role,
 not a shape; `tools/check.mjs` lists them).
 
-## The replacement set (2026-11-25, pending approval)
+## The replacement set (2026-11-25, approved 2026-12-03)
 
 The font is to replace R3i6nos Mono entirely, so **every one of the 884 registry names has a glyph** (the check `R3i6nos Mono registry by code point` is 884 of 884).
 The 183 hand-drawn and approved names are kept as they are; the other 701 are drawn by code in `tools/lib/registryrest.mjs` and `tools/lib/rg/` (provenance

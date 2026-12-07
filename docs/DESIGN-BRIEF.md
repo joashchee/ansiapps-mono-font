@@ -10,9 +10,11 @@ fonts of the 1980s could not.
 Users: BitArmy (iOS and iPadOS first, `~/Coding/bitarmy`), r3i6nos,
 MyAiTwin and the rest of the ansiapps family.
 
-**Status: a brief and a first draft.** The metrics are proposed in `docs/METRICS.md`
-(`src/metrics.json`), the build and checks exist (`docs/BUILD.md`), and a draft of
-Phase 1 is drawn. Nothing is approved: every batch in `provenance/LOG.md` is pending.
+**Status (2026-12-03): drawn, every batch approved, untested with people.** The metrics are in
+`docs/METRICS.md` (`src/metrics.json`, approved for visual inspection), the build and checks
+exist (`docs/BUILD.md`), Phase 1 and most later batches are approved, and the font has 5,100
+glyphs in an 8 x 16 and a 10 x 20 size. The last batches (R1 to R6, the 519 code points and the
+10 x 20 size) were approved 2026-12-03 (`provenance/LOG.md`). Legibility is untested with real readers.
 
 Design principles, each with a check that fails the build, not a
 guideline:
@@ -92,9 +94,9 @@ shows contrast ratios and seams between cells of different backgrounds at
 integer scales; and the design principle that nothing important is carried
 by colour alone stands (a state also has a word or shape).
 
-## Metrics (to be fixed and approved)
+## Metrics (see `docs/METRICS.md`, which holds the approved numbers)
 
-Cell 8 x 16, advance 8. Proposed starting point: x-height 8 rows,
+Cell 8 x 16, advance 8. The starting point was: x-height 8 rows,
 capital height 10 rows, ascenders to 11, descenders 3 rows, accent room on
 capitals, rows 0 and 15 empty except for joining glyphs, one pixel of side
 bearing inside the 8. Verify by drawing the confusables first.

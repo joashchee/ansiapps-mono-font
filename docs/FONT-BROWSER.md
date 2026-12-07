@@ -118,7 +118,7 @@ already its screen, so the port is the same pages in C on r3i6nos's theme (`r3i6
 - The window of the Mac app and the port show the same pages, so a finding is a finding on
   either. Nothing of this is built or run on a unit.
 
-## Status (2026-11-25)
+## Status (2026-11-26, unchanged since 2026-11-25)
 
 Built: `tools/font-browser/` (Swift, AppKit and CoreText, no packages) and
 `scripts/build-font-browser.sh`. **Headless `--report` has been run** (in a sandbox, no

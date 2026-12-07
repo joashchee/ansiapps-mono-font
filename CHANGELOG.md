@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.0 (2026-12-07)
+
+- 2026-12-07: checkpoint v0.2.0: version 0.2.0 (font 0.2.0-draft) in `package.json` and `tools/lib/glyphset.mjs`; the specimen takes its version from the build and no longer says the glyphs are unapproved. Fonts rebuilt at both sizes (only the version strings change). 86 PASS 0 FAIL 8 SKIP, 37 tests pass; the Font Browser builds and its report is 75 PASS 0 FAIL.
+- 2026-12-03: the maintainer approved every pending glyph batch: registry batches R1 to R6, the 519 code points and the 10 x 20 size (`provenance/LOG.md`). The similarity scan has not been run on any batch.
+- 2026-11-26: docs refreshed: README rewritten (status, contents, outputs, links), status lines in the design brief, UI glyphs, portrait docs and Font Browser doc brought up to date, the build doc lists the registry, missing-519 and 10 x 20 modules and outputs. Checked: 5,100 glyphs, 84 PASS, 0 FAIL, 10 SKIP, 37 tests pass. No code or font change.
+
 - 2026-11-26: **the 519 missing code points drawn** (`tools/lib/missing.mjs`, `docs/MISSING-519.md`), pending approval: NUL, sub and superscripts, arrows, keyboard and media marks, control pictures, circled digits, geometric shapes, symbols and dingbats, Powerline U+E0A3 and U+E0B8-E0BF, the eighth blocks, musical symbols, and U+F000 + byte as copies of the font's own code page 437 glyphs. The font has 5,100 glyphs; the check passes (the raw code page 437 range and a few diagonal and hyphen pairs are declared aliases) and the 10 x 20 files carry them. Looked at as sheets, not on a device.
 - 2026-11-26: **10 x 20 TrueType, WOFF, WOFF2, PSF and Rust table** (`fonts/10x20/`), the same pixel-square outlines as the 8 x 16 font (1280 units to the em, 64 per pixel, advance 640, ascent 960, descent 320, family "ANSIapps Mono 10x20"); `buildSfnt` and the reader take a cell size, and the 8 x 16 files are byte for byte unchanged. 3 new tests read every glyph back from each file. Untested in a real engine (browser, FreeType, the Linux console).
 - 2026-11-25: **10 x 20 size for r3i6nos's theme** (`fonts/10x20/`, `docs/SIZE-10X20.md`), pending approval: every glyph carried from 8 x 16 by code (text by inserting lines so 1 pixel strokes stay 1 pixel, tiling glyphs by repeating lines so halves, box lines and seams stay exact); `ansiapps_mono10x20.h` is a drop-in for r3i6nos's `r3i6nos_mono10x20.h`, plus BDF and JSON; 5 tests. Untested in the theme or on a unit.

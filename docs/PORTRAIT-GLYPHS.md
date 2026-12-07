@@ -1,6 +1,6 @@
 # Portrait glyphs: a supplementary set for an ASCII portrait maker
 
-**Status: planned and approved (2026-11-25); nothing drawn. First gap analysis run 2026-11-25 (`docs/PORTRAIT-GAP-ANALYSIS.md`): it does not argue for all of the estimates below. Decided the same day: portraits are made by the Builder, not the Fitter (`docs/PORTRAIT-PARTS.md`, a proposed part list of about 215 glyphs).** The Plane 15
+**Status (2026-11-26): planned and approved (2026-11-25); about 440 glyphs now drawn and approved (eyes and brows, nose and mouth, chin, jaw, cheeks, sides, hair, lips; see `ROADMAP.md`), the low-eyes layout, headgear and accessories still to do. First gap analysis run 2026-11-25 (`docs/PORTRAIT-GAP-ANALYSIS.md`): it does not argue for all of the estimates below. Decided the same day: portraits are made by the Builder, not the Fitter (`docs/PORTRAIT-PARTS.md`, a proposed part list of about 215 glyphs).** The Plane 15
 blocks U+F0A00 to U+F10FF, stylised proportions, the colour model and the
 Text style are decided (section 7). Counts are estimates until the gap
 analysis (section 5) replaces them with a ranking.

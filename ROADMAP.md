@@ -2,7 +2,7 @@
 
 Order is the order to do them in. Effort: **S** an hour or less, **M** a
 few hours to a day, **L** several days, **XL** a week or more. Moved here
-from BitArmy's roadmap (section 3b) on 2026-11-25. `docs/DESIGN-BRIEF.md`
+from BitArmy's roadmap (section 3b) on 2026-11-25. Docs and README refreshed 2026-11-26 (5,100 glyphs, 84 PASS 0 FAIL 10 SKIP, 37 tests). Every glyph batch approved 2026-12-03 (86 PASS 0 FAIL 8 SKIP, 37 tests). v0.2.0 checkpoint 2026-12-07. `docs/DESIGN-BRIEF.md`
 has the principles each item serves.
 
 - [ ] [S] Look at the approved metrics in the Font Browser and the specimen, then say
@@ -44,17 +44,17 @@ has the principles each item serves.
   32 of 32, Braille 256 of 256 and 13 Geometric Shapes; the confusables were drawn first.
   Letters were redrawn 6 wide for more space between them (2026-11-25; look at Text and Scales). Left: the missing Latin letters (side marks for
   tall letters), the rest of the geometric shapes the UI uses, and fixes from looking.
-- [ ] [M] Registry coverage for adoption (the font is to replace R3i6nos Mono completely): **drafted 2026-11-25, all 884 of R3i6nos Mono's registry names now have a glyph** (the check
+- [ ] [M] Registry coverage for adoption (the font is to replace R3i6nos Mono completely): **drafted 2026-11-25, all approved by 2026-12-03, all 884 of R3i6nos Mono's registry names now have a glyph** (the check
   `R3i6nos Mono registry by code point` is 884/884, and the 141 ansiapps additions 141/141). 183 were hand-drawn and approved (batches 1 to 7 of the names the apps call, `docs/UI-GLYPHS.md`);
-  the other 701 are drawn by code and **pending approval** (`provenance/LOG.md`, batches R1 to R6, source `registry:rest`; `tools/lib/registryrest.mjs`, `tools/lib/rg/`): the gamepad
+  the other 701 are drawn by code and were **approved 2026-12-03** (`provenance/LOG.md`, batches R1 to R6, source `registry:rest`; `tools/lib/registryrest.mjs`, `tools/lib/rg/`): the gamepad
   (all 81 face buttons in one cell and 77 more as two-cell `.wide` names from U+10FEC0, shoulders, pills, triggers, d-pad, stick), 264 keycaps, the UI thumbs, rings and frame joins,
   the staff (notes, time signatures), music marks, knobs, waves, curves, piano cells, 23 `code.*`, 5 `sys.*`, 32 `icon.sys.*`, 19 `icon.app.*` and `icon.file.audio`. Names only, never shapes (rule one).
   Two approved things changed: the four hand-drawn two-cell face buttons were renamed `.wide` (a one-cell registry name cannot take a second cell), and `staff.note.q.4` was redrawn to match
-  the other 38 notes. Left: the maintainer looks at and approves batches R1 to R6 (look first at the weakest: the clefs, rests and notes on the staff, `icon.app.*`, the tiny `pad.btn`
-  caps in one cell, the eyes on `key.show` and `key.hide`, `mus.segno`), and the apps are not yet switched to this font (r3i6nos's `theme/font`); the registry's own
+  the other 38 notes. Left: hand-redraw whatever looks wrong in use (weakest: the clefs, rests and notes on the staff, `icon.app.*`, the tiny `pad.btn`
+  caps in one cell, the eyes on `key.show` and `key.hide`, `mus.segno`); the apps are not yet switched to this font (r3i6nos's `theme/font`); the registry's own
   semantics (which digit of `piano.*.<bits>` is which key, what `staff.note` position 0 to 12 means) were inferred from the names and are untested against the apps. The one-size marks (`mus.*`) have no wide or tall size.
-- [ ] [M] The 519 code points R3i6nos Mono had (`docs/MISSING-519.md`): **all drawn 2026-11-26, pending approval**. Left: the maintainer looks at them (weak: circled numbers, `↺ ↻`, sun, cloud, gear, clefs, rests) and approves the provenance row; hand-redraw what looks wrong; r3i6nos's `docs/ANSIAPPS-MONO-FONT.md` still lists them as missing and the 10 x 20 files as not made (its own repository).
-- [ ] [M] 10 x 20 size for r3i6nos's theme (`docs/SIZE-10X20.md`): **drafted 2026-11-25** (`fonts/10x20/`: theme header, BDF, JSON, plus TrueType, WOFF, WOFF2, PSF and Rust table added 2026-11-26; 8 tests). Left: the maintainer looks at it (Text, accented letters, Plane 15/16, `node tools/preview20.mjs`) and approves the provenance row; hand-redraw glyphs that look wrong; swap it into r3i6nos's `theme/font` and run on a unit (untested); the TrueType, PSF and Rust files loaded by a real engine (untested; only read back by our own reader); the confusables and metrics checks at 10 x 20.
+- [ ] [M] The 519 code points R3i6nos Mono had (`docs/MISSING-519.md`): **all drawn 2026-11-26, approved 2026-12-03**. Left: hand-redraw what looks wrong in use (weak: circled numbers, `↺ ↻`, sun, cloud, gear, clefs, rests); r3i6nos's `docs/ANSIAPPS-MONO-FONT.md` still lists them as missing and the 10 x 20 files as not made (its own repository).
+- [ ] [M] 10 x 20 size for r3i6nos's theme (`docs/SIZE-10X20.md`): **drafted 2026-11-25, approved 2026-12-03** (`fonts/10x20/`: theme header, BDF, JSON, plus TrueType, WOFF, WOFF2, PSF and Rust table added 2026-11-26; 8 tests). Left: hand-redraw glyphs that look wrong (Text, accented letters, Plane 15/16, `node tools/preview20.mjs`); swap it into r3i6nos's `theme/font` and run on a unit (untested); the TrueType, PSF and Rust files loaded by a real engine (untested; only read back by our own reader); the confusables and metrics checks at 10 x 20.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,
   the rest of the `code.*` and `sys.*` names, rings and the unnamed families (sliders, switches, wait frames and thin frames are drawn and approved: see the 138 called names above).

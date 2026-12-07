@@ -1,4 +1,4 @@
-# The Builder: the part list (proposed 2026-11-25, nothing drawn)
+# The Builder: the part list (proposed and approved 2026-11-25; most families drawn, see `ROADMAP.md`)
 
 **Decided by the maintainer, 2026-11-25: portraits are made by the Builder** (one designed part per
 slot, nothing fitted), not the Fitter. See `docs/PORTRAIT-GLYPHS.md` (sections 3, 4, 6) for the grid,
@@ -227,6 +227,6 @@ its compatible neighbours) measures that; it is built once parts exist.
 1. **The maintainer approves or edits this part list and the edge-profile classes.**
 2. **The edge-profile and Seams checks**, with a test that tiles every part against its neighbours (they
    must exist before contour parts are drawn, per the plan).
-3. **Draw the Eyes and brows layers first** (13 layers, 40 products, 80 glyphs with mirrors): done 2026-11-25, pending approval; `portrait/eyes-sheet.png` shows all 40 and `portrait/eyes-in-context.png` six hand-drawn portraits with their eyes replaced. The Font Browser's Game glyphs page lists them (U+F0C00 and on).
-4. **Nose tiles with their bridges: done 2026-11-25, pending approval** (`portrait/nose-sheet.png`, `portrait/nose-in-context.png`). **Then mouth tiles, jaw contours, hair and cheeks**, a batch per family, each approved before the next.
+3. **Draw the Eyes and brows layers first** (13 layers, 40 products, 80 glyphs with mirrors): done and approved 2026-11-25; `portrait/eyes-sheet.png` shows all 40 and `portrait/eyes-in-context.png` six hand-drawn portraits with their eyes replaced. The Font Browser's Game glyphs page lists them (U+F0C00 and on).
+4. **Nose tiles with their bridges: done and approved 2026-11-25** (`portrait/nose-sheet.png`, `portrait/nose-in-context.png`). **Then mouth tiles, jaw contours, hair and cheeks**, a batch per family, each approved before the next.
 5. **The Font Browser Portrait page**, then a Builder-restricted fit against the hand-drawn portraits as the hole check.

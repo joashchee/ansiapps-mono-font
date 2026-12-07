@@ -19,6 +19,6 @@ builds outlines, halves and flips from this font's own glyphs.
 | Music | U+1D100-1D161 (the ones missing) | pixel tables |
 | Raw code page 437 | U+F000 + byte (U+F001, U+F002 are the fi and fl ligatures) | copies of this font's code page 437 glyphs, built last |
 
-Drafted 2026-11-26, pending approval (`provenance/LOG.md`). Weak spots to look at first: the circled numbers (7 wide
+Drafted 2026-11-26, approved 2026-12-03 (`provenance/LOG.md`). Weak spots to look at first: the circled numbers (7 wide
 rings are narrow), `↺ ↻`, the sun, cloud, gear, clefs and the eighth and sixteenth rests. The 10 x 20 size carries all of
 them by the existing rules (U+F0B0-F0DF, the box and block copies, tile like the originals).
