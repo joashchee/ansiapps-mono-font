@@ -116,7 +116,7 @@ export function buildSfnt(glyphs, opt = {}) {
   const cmap = cat(u16(0), u16(recs.length), ...recs.map(([p, e, f]) => cat(u16(p), u16(e), u32(f === 4 ? o4 : o12))), f4, f12);
   // name
   const fam = opt.family || m.names.working, ps = opt.ps || fam.replace(/ /g, '') + '-Regular';
-  const strings = { 0: `Copyright (c) 2026 ANSI Apps.`, 1: fam, 2: 'Regular', 3: `${fam} ${VERSION}`, 4: fam, 5: `Version ${VERSION}`, 6: ps,
+  const strings = { 0: `Copyright (c) 2026 Joash Chee.`, 1: fam, 2: 'Regular', 3: `${fam} ${VERSION}`, 4: fam, 5: `Version ${VERSION}`, 6: ps,
     13: 'This font is licensed under the MIT License.', 14: 'https://opensource.org/license/mit' };
   const ids = Object.keys(strings).map(Number).sort((a, b) => a - b);
   let so = 0; const nrec = [], sdat = [];
