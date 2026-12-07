@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- 2026-12-07: the maintainer approved the U+F001 and U+F002 provenance row.
 - 2026-12-07: **U+F001 and U+F002 are now code page 437 bytes 1 and 2** (the white and black smiling faces), like the rest of U+F000 + byte; they were copies of the fi and fl ligatures because WGL4 footnotes those code points, which broke raw byte addressing (asked by ansiapps-dos). The ligatures stay at U+FB01 and U+FB02. `test/rawcp437.test.mjs` checks all 256 bytes against their code page 437 glyph. Fonts rebuilt at both sizes; 86 PASS 0 FAIL, 38 tests pass. Roadmap: the ANSIapps CP437 output (ansiapps-dos) and ansiapps-ui's browser look added.
 
 ## 0.2.0 (2026-12-07)
