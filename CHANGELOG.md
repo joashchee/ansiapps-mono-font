@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.3.0 (2026-12-11)
+
+- 2026-12-11: checkpoint v0.3.0 (font 0.3.0-draft): code page 437 for DOS at 8 x 16 and 10 x 20; fonts rebuilt at both sizes (only the version strings change).
+- 2026-12-11: **ANSIapps CP437 is built here** (`tools/buildcp437.mjs`, `fonts/cp437/`, `docs/CP437.md`; asked by ansiapps-dos): `.F16`, `.PSF` and `.BDF` at 8 x 16, the first two byte for byte what ansiapps-packages `c/dos/font` held. **New 10 x 20 set** (`.F20`, PSF, BDF; asked by NTT Tracker). No glyph changed. 41 tests pass, 86 PASS 0 FAIL.
+- 2026-12-11: the 8 x 16 web files looked at in Chrome 158 (asked by ansiapps-ui): WOFF2 and WOFF load, 5,098 of 5,099 glyphs pixel-exact (U+00AD is not drawn by browsers). Safari and Firefox not tried.
+
 ## 0.2.2 (2026-12-07)
 
 - 2026-12-07: checkpoint v0.2.2 (font 0.2.2-draft): the MIT licence and the copyright holder Joash Chee; fonts rebuilt at both sizes (only the version strings change).

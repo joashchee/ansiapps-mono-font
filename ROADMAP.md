@@ -2,7 +2,7 @@
 
 Order is the order to do them in. Effort: **S** an hour or less, **M** a
 few hours to a day, **L** several days, **XL** a week or more. Moved here
-from BitArmy's roadmap (section 3b) on 2026-11-25. Docs and README refreshed 2026-11-26 (5,100 glyphs, 84 PASS 0 FAIL 10 SKIP, 37 tests). Every glyph batch approved 2026-12-03 (86 PASS 0 FAIL 8 SKIP, 37 tests). v0.2.0 and v0.2.1 checkpoints 2026-12-07. `docs/DESIGN-BRIEF.md`
+from BitArmy's roadmap (section 3b) on 2026-11-25. Docs and README refreshed 2026-11-26 (5,100 glyphs, 84 PASS 0 FAIL 10 SKIP, 37 tests). Every glyph batch approved 2026-12-03 (86 PASS 0 FAIL 8 SKIP, 37 tests). v0.2.0 and v0.2.1 checkpoints 2026-12-07; v0.3.0 (code page 437 for DOS) 2026-12-11. `docs/DESIGN-BRIEF.md`
 has the principles each item serves.
 
 - [ ] [S] Look at the approved metrics in the Font Browser and the specimen, then say
@@ -25,9 +25,11 @@ has the principles each item serves.
   tool): four Cyrillic letters with grave (U+0400, U+040D, U+0450, U+045D) were missing and U+FFFD
   was extra; the list is now 655 entries. Microsoft states no total, and lists U+F001 and U+F002
   only as a legacy footnote (since 2026-12-07 they hold code page 437 bytes 1 and 2, the smiley faces, as ansiapps-dos asked; fi and fl stay at U+FB01, U+FB02). WGL4 coverage 653 of 655 (missing `Ǻ ǻ`).
-- [ ] [S] Open `fonts/specimen.html` in Safari, Chrome and Firefox and look at the
-  WOFF2 text blocks beside the canvas grid (the converter check says they should match).
-  ansiapps-ui asks for this before an app ships the 8 x 16 web files (hub, 2026-12-07).
+- [ ] [S] Open `fonts/specimen.html` in Safari and Firefox and look at the
+  WOFF2 text blocks beside the canvas grid. Waits on the maintainer. **Chrome done 2026-12-11**
+  (Chrome 158, macOS, 2x screen): WOFF2 and WOFF load, text, code and box blocks look right, and
+  5,098 of 5,099 glyphs drawn by Chrome at 16 px match the source pixels (the other is the soft
+  hyphen U+00AD, which browsers do not draw by design). ansiapps-ui asked for this.
 - [x] Font Browser skeleton, the Glyphs, Metrics, Formats and Tables pages, the report in
   the device-report grammar, a headless `--report` and `scripts/build-font-browser.sh`
   (2026-11-25, `docs/FONT-BROWSER.md`). The headless report was run in a sandbox:
@@ -56,7 +58,8 @@ has the principles each item serves.
   semantics (which digit of `piano.*.<bits>` is which key, what `staff.note` position 0 to 12 means) were inferred from the names and are untested against the apps. The one-size marks (`mus.*`) have no wide or tall size.
 - [ ] [M] The 519 code points R3i6nos Mono had (`docs/MISSING-519.md`): **all drawn 2026-11-26, approved 2026-12-03**. Left: hand-redraw what looks wrong in use (weak: circled numbers, `↺ ↻`, sun, cloud, gear, clefs, rests); r3i6nos's `docs/ANSIAPPS-MONO-FONT.md` still lists them as missing and the 10 x 20 files as not made (its own repository).
 - [x] U+F001 and U+F002 are code page 437 bytes 1 and 2 (the smiley faces), like the rest of U+F000 + byte, not the fi and fl ligatures (asked by ansiapps-dos; fixed 2026-12-07, `test/rawcp437.test.mjs` checks all 256 bytes).
-- [ ] [M] ANSIapps CP437 as an output of this font (asked by ansiapps-dos, 2026-12-07): the 256-glyph DOS set that ansiapps-packages `c/dos/font` makes today, made here instead from this font's own code page 437 glyphs, in the format `c/dos/font` emits. First find out where `c/dos/font` gets its shapes (if from another font, nothing of it comes here: rule one) and which format and file it emits; then ansiapps-packages switches to this output (its own sessions).
+- [x] ANSIapps CP437 as an output of this font (asked by ansiapps-dos; 2026-12-11, `docs/CP437.md`): `node tools/buildcp437.mjs` writes `fonts/cp437/` (`.F16`, `.PSF`, `.BDF`, licence). `c/dos/font` took its shapes from this font only, and the new `.F16` and `.PSF` match its files byte for byte. ansiapps-packages switching to them is its own sessions' work.
+- [x] A 10 x 20 code page 437 set for DOS (asked by NTT Tracker; 2026-12-11, `docs/CP437.md`): `fonts/cp437/ANSICP437.F20`, with PSF and BDF. Looked at as a sheet, untested in a DOS program; the shades show slightly uneven columns. Using it in ansiapps-packages `c/dos/gfx` is theirs.
 - [ ] [M] 10 x 20 size for r3i6nos's theme (`docs/SIZE-10X20.md`): **drafted 2026-11-25, approved 2026-12-03** (`fonts/10x20/`: theme header, BDF, JSON, plus TrueType, WOFF, WOFF2, PSF and Rust table added 2026-11-26; 8 tests). Left: hand-redraw glyphs that look wrong (Text, accented letters, Plane 15/16, `node tools/preview20.mjs`); swap it into r3i6nos's `theme/font` and run on a unit (untested); the TrueType, PSF and Rust files loaded by a real engine (untested; only read back by our own reader); the confusables and metrics checks at 10 x 20.
 - [ ] [M] The UI and status glyphs (`docs/UI-GLYPHS.md`): 72 drafted under the registry's
   names with a word for each (`data/ui-words.json`); left are sliders, rings, switches,

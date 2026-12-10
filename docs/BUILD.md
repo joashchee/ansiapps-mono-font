@@ -8,6 +8,7 @@ node tools/build.mjs        # fonts/ from src/ (TTF, WOFF, WOFF2, BDF, PCF, PSF,
 node tools/check.mjs        # the checks, in the device-report grammar, to stdout and build/font-report.txt
 node --test test/           # build is deterministic, fonts/ matches a fresh build, every format agrees
 node tools/build10x20.mjs      # fonts/10x20/ (header, BDF, TTF, WOFF, WOFF2, PSF, Rust table, JSON)
+node tools/buildcp437.mjs       # fonts/cp437/ (code page 437 for DOS, 8 x 16 and 10 x 20; docs/CP437.md)
 node tools/similarity.mjs other.bdf ...   # the maintainer's scan against other fonts (Claude does not run it)
 node tools/preview.mjs out.png 3 "text"    # a PNG of text or a range, for looking
 scripts/build-font-browser.sh              # the macOS Font Browser (swiftc, ad hoc signed)
@@ -46,6 +47,7 @@ is the word for each UI glyph.
 | `ansiapps-mono.json` | every glyph: code point, id, name, rows, source |
 | `portrait-glyphs.json` | the portrait parts' (aliases included) slot, family, edge classes and joiner flag, and the compatibility of neighbouring slots (a sidecar, never in a font table; empty until parts are drawn) |
 | `10x20/` | the 10 x 20 size (`docs/SIZE-10X20.md`) |
+| `cp437/` | code page 437 for DOS, 8 x 16 and 10 x 20 (`docs/CP437.md`) |
 | `specimen.html` | the glyphs at 1x to 6x, running text and code through the WOFF2, the confusables |
 
 ## What the checks say

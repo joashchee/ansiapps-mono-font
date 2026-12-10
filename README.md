@@ -10,7 +10,7 @@ licensed. Family name: **ANSIapps Mono**.
 
 **5,100 glyphs, all drawn, and every batch approved by the maintainer** (`provenance/LOG.md`,
 the last on 2026-12-03). The similarity scan has not been run. `node tools/check.mjs`: 86 PASS, 0 FAIL, 8 SKIP;
-37 tests pass. Nothing has been run in a real app, on a unit, or with real readers: legibility
+41 tests pass. Nothing has been run in a real app, on a unit, or with real readers: legibility
 and every other "looks right" claim is **untested** until people look.
 
 What is in it:
@@ -32,6 +32,7 @@ Outputs, checked in and reproducible byte for byte:
 |---|---|
 | `fonts/` | 8 x 16: TrueType, WOFF, WOFF2, BDF, PCF (BMP only), PSF, Rust table, JSON, the portrait sidecar and a specimen page |
 | `fonts/10x20/` | 10 x 20: the theme header `ansiapps_mono10x20.h`, BDF, TrueType, WOFF, WOFF2, PSF, Rust table, JSON |
+| `fonts/cp437/` | Code page 437 for DOS, 8 x 16 and 10 x 20: raw `.F16` and `.F20`, PSF, BDF ([`docs/CP437.md`](docs/CP437.md)) |
 
 ## Where to read
 
@@ -51,6 +52,7 @@ Node 22 or newer, no dependencies, no network, run on the maintainer's Mac:
 ```
 node tools/build.mjs && node tools/check.mjs && node --test test/
 node tools/build10x20.mjs        # the 10 x 20 size
+node tools/buildcp437.mjs        # code page 437 for DOS
 ```
 
 ## Licence
