@@ -13890,7 +13890,7 @@
   },
   {
    "name": "portrait.cheek.w2_a.R",
-   "codePoint": 9614,
+   "codePoint": 9610,
    "alias": true,
    "family": "cheek",
    "kind": "cheek.R.a",
@@ -13915,7 +13915,7 @@
   },
   {
    "name": "portrait.cheek.w3_a.R",
-   "codePoint": 9613,
+   "codePoint": 9611,
    "alias": true,
    "family": "cheek",
    "kind": "cheek.R.a",
@@ -13967,7 +13967,7 @@
   },
   {
    "name": "portrait.cheek.w5_a.R",
-   "codePoint": 9611,
+   "codePoint": 9613,
    "alias": true,
    "family": "cheek",
    "kind": "cheek.R.a",
@@ -14547,7 +14547,7 @@
   },
   {
    "name": "portrait.hairside.long_b.R",
-   "codePoint": 9614,
+   "codePoint": 9610,
    "alias": true,
    "family": "hairside",
    "kind": "hairside.R.b",
@@ -14585,7 +14585,7 @@
   },
   {
    "name": "portrait.hairside.straight_b.R",
-   "codePoint": 9613,
+   "codePoint": 9611,
    "alias": true,
    "family": "hairside",
    "kind": "hairside.R.b",

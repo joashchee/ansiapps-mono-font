@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-12-24: **the left eighth blocks are the right way round** (found by Pockette): U+2589 to U+258F had their widths reversed (U+2589, seven eighths, drew one; U+258F, one eighth, drew seven; U+258C, the half, was right), so a smooth bar jumped back and forth. Six glyphs change, in every file at both sizes; the five portrait parts that share these shapes (`portrait.cheek.w2_a.R`, `w3_a.R`, `w5_a.R`, `portrait.hairside.long_b.R`, `straight_b.R`) keep their look and now point at the code point with that width, so **the font and `portrait-glyphs.json` are taken together**. The build check now measures every eighth and a test checks their order. 86 PASS 0 FAIL, 42 tests pass. Not seen on a device.
+
 ## 0.3.0 (2026-12-11)
 
 - 2026-12-11: checkpoint v0.3.0 (font 0.3.0-draft): code page 437 for DOS at 8 x 16 and 10 x 20; fonts rebuilt at both sizes (only the version strings change).

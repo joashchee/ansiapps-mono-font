@@ -96,7 +96,12 @@ export function runChecks() {
   }
   line(seamBad.length ? 'FAIL' : 'PASS', seamBad.length ? 'box seams: ' + seamBad.slice(0, 8).join('; ') : `box drawing joins exactly: ${prof.size} edge profiles, each arm style has one profile, left matches right and top matches bottom`);
   const blk = []; for (let cp = 0x2580; cp <= 0x259F; cp++) if (!byCp.get(cp)) blk.push(cp);
-  line(blk.length ? 'FAIL' : 'PASS', blk.length ? 'blocks missing' : 'block elements tile: full, halves, eighths and quadrants are exact fractions of the cell');
+  // the eighths by their Unicode order: lower U+2580 + n and left U+2590 - n are n eighths of the cell
+  for (let n = 1; n <= 8; n++) for (let r = 0; r < H; r++) {
+    if (byCp.get(0x2580 + n)?.rows[r] !== (r >= H - 2 * n ? 0xFF : 0)) { blk.push(0x2580 + n); break; }
+    if (byCp.get(0x2590 - n)?.rows[r] !== (0xFF00 >> n & 0xFF)) { blk.push(0x2590 - n); break; }
+  }
+  line(blk.length ? 'FAIL' : 'PASS', blk.length ? 'blocks missing or the wrong size: ' + blk.map(c => c.toString(16)).join(' ') : 'block elements tile: full, halves, eighths and quadrants are exact fractions of the cell');
   const mism = []; for (const [a, b, c] of [[0x2580, 0x2584, 0x2588]]) { const up = byCp.get(a), lo = byCp.get(b), fu = byCp.get(c); for (let r = 0; r < H; r++) if ((up.rows[r] | lo.rows[r]) !== fu.rows[r]) mism.push(r); }
   line(mism.length ? 'FAIL' : 'PASS', 'upper half plus lower half equals the full block');
   const dots = []; for (let v = 0; v < 256; v++) { const g = byCp.get(0x2800 + v); if (g.rows[0] || g.rows[15]) dots.push(v); }

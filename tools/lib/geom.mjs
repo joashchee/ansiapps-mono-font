@@ -15,7 +15,7 @@ export function blockGlyphs() {
   const add = (cp, f) => { const rows = emptyRows(); f(rows); out.push(makeGlyph(cp, rows, { joiner: true, source: 'geom:blocks' })); };
   add(0x2580, r => rect(r, 0, 7, 0, 7));
   for (let i = 1; i <= 8; i++) add(0x2580 + i, r => rect(r, H - 2 * i, H - 1, 0, 7));      // lower i/8
-  for (let i = 1; i <= 7; i++) add(0x2590 - i, r => rect(r, 0, H - 1, 0, W - i - 1));      // left (8-i)/8
+  for (let i = 1; i <= 7; i++) add(0x2590 - i, r => rect(r, 0, H - 1, 0, i - 1));          // left i/8: U+258F is one eighth, U+2589 seven
   add(0x2590, r => rect(r, 0, H - 1, 4, 7));
   const shade = (cp, f) => add(cp, rows => { for (let r = 0; r < H; r++) for (let c = 0; c < W; c++) if (f(r, c)) set(rows, r, c); });
   shade(0x2591, (r, c) => (r % 4 === 0 && c % 4 === 0) || (r % 4 === 2 && c % 4 === 2)); // 12.5% ... light: sparse lattice

@@ -47,6 +47,15 @@ test('tiling glyphs: halves and quarters are exact, light box lines 1 pixel, hea
   const cross = by.get(0x253C); for (let y = 0; y < 20; y++) assert.ok(bit(cross, y, 4)); for (let c = 0; c < 10; c++) assert.ok(bit(cross, 9, c));
 });
 
+test('the eighth blocks grow in Unicode order: lower U+2581 to U+2588, left U+258F to U+2588', () => {
+  const ink = cp => by.get(cp).rows.reduce((n, _, y) => n + [...Array(10).keys()].filter(c => bit(by.get(cp), y, c)).length, 0);
+  for (let n = 2; n <= 8; n++) {
+    assert.ok(ink(0x2580 + n) > ink(0x2580 + n - 1), 'lower ' + n);
+    assert.ok(ink(0x2590 - n) > ink(0x2590 - n + 1), 'left ' + n);
+  }
+  for (let y = 0; y < 20; y++) assert.equal(bit(by.get(0x258F), y, 9), 0); // one eighth leaves the right of the cell empty
+});
+
 import { readFont } from '../tools/lib/sfntread.mjs';
 import { readSfnt } from '../tools/lib/sfnt.mjs';
 import { parsePsf20 } from '../tools/lib/scaledfmt.mjs';
